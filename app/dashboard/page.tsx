@@ -12,7 +12,7 @@
 
      const { data, error } = await supabase
        .from('user_progress')
-       .select('score, xp, completed_at, hsk_level, lesson_topic')
+       .select('score, xp, completed_at, hsk_level, lesson_topic, drill_type')
        .eq('user_id', user.id)
        .order('completed_at', { ascending: false })
 
@@ -22,6 +22,7 @@
        completed_at: String(row.completed_at),
        hsk_level: Number(row.hsk_level),
        lesson_topic: String(row.lesson_topic),
+       drill_type: String(row.drill_type ?? 'choice'),
      }))
 
      return (

@@ -5,7 +5,11 @@ import { useMemo, useState } from 'react'
 import LogoutButton from '@/components/LogoutButton'
 import MandarinAudioButton from '@/components/MandarinAudioButton'
 import { supabaseBrowser } from '@/lib/supabase/client'
-import { SAMPLE_VOCABULARY, type VocabularyItem } from '@/lib/mandarin-vocabulary'
+import {
+  COMMON_CHINESE_CHARACTERS,
+  HSK_VOCABULARY,
+  type VocabularyItem,
+} from '@/lib/mandarin-vocabulary'
 
 type PracticeMode = 'choice' | 'matching' | 'listening' | 'speaking' | 'writing'
 type WritingMode = 'sentence' | 'hanzi'
@@ -15,6 +19,7 @@ type ProgressRecord = {
   completed_at: string
   hsk_level: number
   lesson_topic: string
+  drill_type: string
 }
 type SessionResult = {
   score: number
@@ -22,6 +27,7 @@ type SessionResult = {
   completed_at: string
   hsk_level: number
   lesson_topic: string
+  drill_type: string
 }
 type Feedback = { correct: boolean; message: string }
 type Tile = { key: string; value: string }
@@ -106,7 +112,8 @@ export default function HskPractice({
   progressError: string | null
 }) {
   const [records, setRecords] = useState(initialProgress)
-  const [level, setLevel] = useState<1 | 2 | 3>(1)
+  const [level, setLevel] = useState<1 | 2 | 3 | 4 | 5>(1)
+  const [hskSearch, setHskSearch] = useState('')
   const [mode, setMode] = useState<PracticeMode>('choice')
   const [writingMode, setWritingMode] = useState<WritingMode>('sentence')
   const [questions, setQuestions] = useState<VocabularyItem[]>([])
@@ -125,10 +132,15 @@ export default function HskPractice({
   const [speechNotice, setSpeechNotice] = useState('')
 
   const currentWord = questions[questionIndex]
-  const bankWords = SAMPLE_VOCABULARY.filter((item) => item.hskLevel === level)
+  const bankWords = HSK_VOCABULARY.filter((item) => {
+    if (item.hskLevel !== level) return false
+    const query = hskSearch.trim().toLocaleLowerCase()
+    if (!query) return true
+    return `${item.hanzi} ${item.pinyin} ${item.meaning} ${item.partOfSpeech}`.toLocaleLowerCase().includes(query)
+  })
   const options = useMemo(() => {
     if (!currentWord) return []
-    const otherOptions = SAMPLE_VOCABULARY
+    const otherOptions = HSK_VOCABULARY
       .filter((item) => item.id !== currentWord.id)
       .filter((item) => mode === 'matching' ? item.pinyin !== currentWord.pinyin : item.meaning !== currentWord.meaning)
       .slice(0, 3)
@@ -156,6 +168,7 @@ export default function HskPractice({
       user_id: userId,
       hsk_level: session.hsk_level,
       lesson_topic: session.lesson_topic,
+      drill_type: session.drill_type,
       score: session.score,
       xp: session.xp,
       completed_at: session.completed_at,
@@ -179,6 +192,7 @@ export default function HskPractice({
       completed_at: new Date().toISOString(),
       hsk_level: level,
       lesson_topic: `HSK ${level} · ${MODE_TITLES[mode]}`,
+      drill_type: mode,
     }
     setResult(session)
     setIsPracticing(false)
@@ -186,7 +200,7 @@ export default function HskPractice({
   }
 
   const startPractice = (selectedMode: PracticeMode) => {
-    const levelWords = SAMPLE_VOCABULARY.filter((item) => item.hskLevel === level)
+    const levelWords = HSK_VOCABULARY.filter((item) => item.hskLevel === level)
     const newQuestions = shuffle(levelWords).slice(0, 5)
     setMode(selectedMode)
     setQuestions(newQuestions)
@@ -351,13 +365,15 @@ export default function HskPractice({
                     value={level}
                     onChange={(event) => {
                       const selectedLevel = Number(event.target.value)
-                      if (selectedLevel === 1 || selectedLevel === 2 || selectedLevel === 3) setLevel(selectedLevel)
+                      if (selectedLevel >= 1 && selectedLevel <= 5) setLevel(selectedLevel as 1 | 2 | 3 | 4 | 5)
                     }}
                     className="ml-3 rounded-xl border border-slate-200 bg-white px-3 py-2 text-emerald-950 outline-none focus:border-emerald-700"
                   >
                     <option value={1}>Level 1</option>
                     <option value={2}>Level 2</option>
                     <option value={3}>Level 3</option>
+                    <option value={4}>Level 4</option>
+                    <option value={5}>Level 5</option>
                   </select>
                 </label>
               </div>
@@ -382,7 +398,7 @@ export default function HskPractice({
               <p className="text-xs font-bold uppercase tracking-[0.2em] text-emerald-200">Jalur belajar</p>
               <h2 className="mt-3 font-serif text-2xl font-bold">Dari dasar ke lancar</h2>
               <div className="mt-6 space-y-4">
-                {[1, 2, 3].map((itemLevel) => (
+                {[1, 2, 3, 4, 5].map((itemLevel) => (
                   <div key={itemLevel} className="flex items-center gap-3">
                     <span className={`grid size-9 place-items-center rounded-full text-sm font-bold ${itemLevel <= level ? 'bg-[#e2a63b] text-emerald-950' : 'bg-white/10 text-white/60'}`}>{itemLevel}</span>
                     <div className="flex-1">
@@ -396,7 +412,7 @@ export default function HskPractice({
                 ))}
               </div>
               <p className="mt-6 border-t border-white/15 pt-5 text-xs leading-5 text-emerald-100/80">
-                Bank awal ini adalah contoh belajar. Model data mendukung level HSK 1–9 dan dapat diperluas dengan daftar kosakata berlisensi Anda.
+                Kosakata Level 1–5 dimuat lengkap dari daftar HSK 3.0. Level 6–9 siap ditambah ke struktur data yang sama.
               </p>
             </aside>
           </section>
@@ -534,13 +550,44 @@ export default function HskPractice({
         <section className="mt-10">
           <div className="flex flex-wrap items-end justify-between gap-3">
             <div>
+              <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#b44b35]">Karakter dasar</p>
+              <h2 className="mt-1 font-serif text-2xl font-bold text-emerald-950">100 karakter Mandarin paling umum</h2>
+            </div>
+            <span className="text-sm text-slate-500">{COMMON_CHINESE_CHARACTERS.length} karakter</span>
+          </div>
+          <div className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-4 xl:grid-cols-5">
+            {COMMON_CHINESE_CHARACTERS.map((character) => (
+              <article key={character.rank} className="rounded-2xl border border-emerald-950/10 bg-white p-4 text-center shadow-sm">
+                <span className="block text-xs font-bold text-slate-400">#{character.rank}</span>
+                <p className="mt-2 font-serif text-4xl text-emerald-950">{character.hanzi}</p>
+                <p className="mt-2 text-xs font-medium text-[#b44b35]">{character.pinyin}</p>
+                <p className="mt-1 line-clamp-2 text-xs leading-4 text-slate-500">{character.meaning}</p>
+                <MandarinAudioButton text={character.hanzi} className="mt-3 rounded-full bg-emerald-50 px-3 py-1.5 text-xs font-semibold text-emerald-900" />
+              </article>
+            ))}
+          </div>
+        </section>
+
+        <section className="mt-10">
+          <div className="flex flex-wrap items-end justify-between gap-3">
+            <div>
               <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#b44b35]">Bank kosakata</p>
               <h2 className="mt-1 font-serif text-2xl font-bold text-emerald-950">HSK {level} · kata untuk dipelajari</h2>
             </div>
-            <span className="text-sm text-slate-500">{bankWords.length} kata contoh</span>
+            <span className="text-sm text-slate-500">{bankWords.length} kata</span>
           </div>
+          <label className="relative mt-4 block max-w-md">
+            <span className="sr-only">Cari kosakata HSK</span>
+            <input
+              type="search"
+              value={hskSearch}
+              onChange={(event) => setHskSearch(event.target.value)}
+              placeholder="Cari Hanzi, Pinyin, arti, atau kelas kata..."
+              className="w-full rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm outline-none focus:border-emerald-700"
+            />
+          </label>
           <div className="mt-4 grid gap-3 md:grid-cols-2 xl:grid-cols-3">
-            {bankWords.map((item) => (
+            {bankWords.slice(0, 60).map((item) => (
               <article key={item.id} className="rounded-2xl border border-emerald-950/10 bg-white p-5 shadow-sm">
                 <div className="flex items-start justify-between gap-3">
                   <div>
@@ -555,7 +602,14 @@ export default function HskPractice({
               </article>
             ))}
           </div>
-          <p className="mt-3 text-xs leading-5 text-slate-500">Daftar ini berisi contoh awal, bukan daftar resmi lengkap HSK. Tipe data mendukung level 4–9 untuk penambahan kosakata berikutnya.</p>
+          {bankWords.length > 60 && (
+            <p className="mt-4 rounded-xl bg-slate-50 px-4 py-3 text-center text-xs text-slate-500">
+              Menampilkan 60 dari {bankWords.length} kata. Gunakan pencarian untuk membuka kata lain.
+            </p>
+          )}
+          {bankWords.length === 0 && (
+            <p className="mt-4 rounded-xl bg-slate-50 px-4 py-10 text-center text-sm text-slate-500">Tidak ada kosakata yang cocok.</p>
+          )}
         </section>
 
         <section className="mt-10">
@@ -575,6 +629,7 @@ export default function HskPractice({
                   <li key={`${record.completed_at}-${index}`} className="flex flex-wrap items-center justify-between gap-3 px-5 py-4">
                     <div>
                       <p className="font-semibold text-emerald-950">{record.lesson_topic}</p>
+                       <p className="mt-1 text-xs text-emerald-700">{MODE_TITLES[record.drill_type as PracticeMode] ?? record.drill_type}</p>
                       <p className="mt-1 text-xs text-slate-500">{new Date(record.completed_at).toLocaleString('id-ID')}</p>
                     </div>
                     <div className="text-right">

@@ -1,65 +1,16 @@
 'use client'
 
-import { useMemo, useState, useSyncExternalStore } from 'react'
+import { useMemo, useState } from 'react'
 import Link from 'next/link'
 import MandarinAudioButton from '@/components/MandarinAudioButton'
-import { importVocabularyHtml } from '@/lib/import-vocabulary-html'
-import { isVocabularyItem, SAMPLE_VOCABULARY, type VocabularyItem } from '@/lib/mandarin-vocabulary'
-
-const STORAGE_KEY = 'mandarin-flashcards-html-v1'
-const vocabularyListeners = new Set<() => void>()
-
-function subscribeToStoredVocabulary(listener: () => void) {
-  vocabularyListeners.add(listener)
-  window.addEventListener('storage', listener)
-  return () => {
-    vocabularyListeners.delete(listener)
-    window.removeEventListener('storage', listener)
-  }
-}
-
-function getStoredVocabulary() {
-  return window.localStorage.getItem(STORAGE_KEY)
-}
-
-function getServerVocabulary() {
-  return null
-}
-
-function notifyVocabularyChanged() {
-  vocabularyListeners.forEach((listener) => listener())
-}
+import { DEVELOPING_CHINESE_VOCABULARY, type VocabularyItem } from '@/lib/mandarin-vocabulary'
 
 export default function FlashcardLibrary({ isSignedIn }: { isSignedIn: boolean }) {
-  const storedVocabulary = useSyncExternalStore(
-    subscribeToStoredVocabulary,
-    getStoredVocabulary,
-    getServerVocabulary,
-  )
   const [lesson, setLesson] = useState<number | 'all'>('all')
   const [properOnly, setProperOnly] = useState(false)
   const [search, setSearch] = useState('')
   const [selected, setSelected] = useState<VocabularyItem | null>(null)
-  const [notice, setNotice] = useState('')
-  const [error, setError] = useState('')
-
-  const storedDeck = useMemo(() => {
-    if (!storedVocabulary) return { items: null, error: '' }
-    try {
-      const parsed: unknown = JSON.parse(storedVocabulary)
-      if (!Array.isArray(parsed) || !parsed.every(isVocabularyItem)) {
-        return { items: null, error: 'Data kosakata tersimpan tidak valid. Impor ulang berkas HTML Anda.' }
-      }
-      return { items: parsed.length > 0 ? parsed : null, error: '' }
-    } catch (caught) {
-      return {
-        items: null,
-        error: caught instanceof Error ? `Gagal membaca data tersimpan: ${caught.message}` : 'Gagal membaca data tersimpan.',
-      }
-    }
-  }, [storedVocabulary])
-  const vocabulary = storedDeck.items ?? SAMPLE_VOCABULARY
-  const isImported = Boolean(storedDeck.items)
+  const vocabulary = DEVELOPING_CHINESE_VOCABULARY
 
   const filtered = useMemo(() => {
     const query = search.trim().toLocaleLowerCase()
@@ -70,44 +21,6 @@ export default function FlashcardLibrary({ isSignedIn }: { isSignedIn: boolean }
       return `${item.hanzi} ${item.pinyin} ${item.meaning}`.toLocaleLowerCase().includes(query)
     })
   }, [lesson, properOnly, search, vocabulary])
-
-  const handleImport = async (event: React.ChangeEvent<HTMLInputElement>) => {
-    const file = event.target.files?.[0]
-    if (!file) return
-    setError('')
-    setNotice('')
-
-    if (file.size > 20 * 1024 * 1024) {
-      setError('Berkas terlalu besar. Batas ukuran adalah 20 MB.')
-      event.target.value = ''
-      return
-    }
-
-    try {
-      const imported = importVocabularyHtml(await file.text())
-      if (imported.length === 0) {
-        setError('Tidak menemukan kartu yang cocok. Gunakan berkas HTML flashcard dengan atribut kartu yang didukung.')
-        return
-      }
-      window.localStorage.setItem(STORAGE_KEY, JSON.stringify(imported))
-      notifyVocabularyChanged()
-      setLesson('all')
-      setProperOnly(false)
-      setSearch('')
-      setNotice(`${imported.length} kartu berhasil diimpor dan disimpan di browser ini.`)
-    } catch (caught) {
-      setError(caught instanceof Error ? `Gagal mengimpor: ${caught.message}` : 'Gagal mengimpor berkas.')
-    } finally {
-      event.target.value = ''
-    }
-  }
-
-  const restoreSample = () => {
-    window.localStorage.removeItem(STORAGE_KEY)
-    notifyVocabularyChanged()
-    setNotice('Contoh kosakata ditampilkan kembali.')
-    setError('')
-  }
 
   return (
     <main className="min-h-screen bg-[#f6f5ef] text-slate-800">
@@ -137,25 +50,10 @@ export default function FlashcardLibrary({ isSignedIn }: { isSignedIn: boolean }
               Kenali kata. Pahami makna. Mulai berbicara.
             </h1>
             <p className="mt-4 max-w-2xl text-base leading-7 text-slate-600">
-              Jelajahi kartu kosakata dengan pencarian, filter bab, dan audio pengucapan. Impor berkas HTML Anda untuk memuat seluruh dek secara lokal di browser.
+              Jelajahi kartu kosakata dengan pencarian, filter bab, dan audio pengucapan.
             </p>
           </div>
-          <div className="rounded-2xl border border-emerald-950/10 bg-white p-4 shadow-sm lg:min-w-72">
-            <p className="text-sm font-semibold text-emerald-950">Pakai koleksi Anda</p>
-            <label className="mt-3 block cursor-pointer rounded-xl border border-dashed border-emerald-900/30 bg-emerald-50/60 p-4 text-center text-sm font-medium text-emerald-900 transition hover:bg-emerald-50">
-              <span>{isImported ? 'Impor berkas HTML lain' : 'Pilih berkas flashcard HTML'}</span>
-              <input type="file" accept=".html,.htm,text/html" onChange={handleImport} className="sr-only" />
-            </label>
-            <p className="mt-2 text-xs leading-5 text-slate-500">Berkas diproses di browser dan tidak diunggah ke server.</p>
-            {isImported && (
-              <button type="button" onClick={restoreSample} className="mt-3 text-xs font-semibold text-[#a53e2b] underline underline-offset-2">
-                Kembali ke contoh
-              </button>
-            )}
-          </div>
         </div>
-        {notice && <p role="status" className="mt-5 rounded-xl bg-emerald-100 px-4 py-3 text-sm text-emerald-900">{notice}</p>}
-        {(error || storedDeck.error) && <p role="alert" className="mt-5 rounded-xl bg-red-50 px-4 py-3 text-sm text-red-800">{error || storedDeck.error}</p>}
       </section>
 
       <section className="mx-auto max-w-7xl px-4 pb-16 sm:px-6">
@@ -204,7 +102,7 @@ export default function FlashcardLibrary({ isSignedIn }: { isSignedIn: boolean }
 
           <div className="mb-4 mt-4 flex items-center justify-between text-sm text-slate-500">
             <span>{filtered.length} kartu</span>
-            <span>{isImported ? 'Dek impor Anda' : 'Contoh kosakata · level pemula'}</span>
+            <span>《发展汉语·初级综合》 · 434 kartu</span>
           </div>
 
           {filtered.length === 0 ? (
@@ -221,6 +119,18 @@ export default function FlashcardLibrary({ isSignedIn }: { isSignedIn: boolean }
                   onClick={() => setSelected(item)}
                   className="group min-h-48 rounded-2xl border border-emerald-950/10 bg-[#fbfcf9] p-5 text-left transition hover:-translate-y-0.5 hover:border-emerald-800/30 hover:bg-emerald-50/50 hover:shadow-md"
                 >
+                  {item.imageUrl && (
+                    <div className="mb-4 aspect-[4/3] overflow-hidden rounded-xl bg-slate-100">
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      <img
+                        src={item.imageUrl}
+                        alt={item.hanzi}
+                        loading="lazy"
+                        decoding="async"
+                        className="size-full object-cover"
+                      />
+                    </div>
+                  )}
                   <div className="flex items-start justify-between gap-3">
                     <span className="font-serif text-4xl font-semibold text-emerald-950">{item.hanzi}</span>
                     <span className="rounded-full bg-emerald-100 px-2.5 py-1 text-xs font-medium text-emerald-900">
@@ -255,6 +165,17 @@ export default function FlashcardLibrary({ isSignedIn }: { isSignedIn: boolean }
             <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#b44b35]">
               {selected.lesson ? `Bab ${selected.lesson}` : 'Kartu kosakata'}{selected.properNoun ? ' · Nama khusus' : ''}
             </p>
+            {selected.imageUrl && (
+              <div className="mt-5 aspect-[16/10] overflow-hidden rounded-2xl bg-slate-100">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src={selected.imageUrl}
+                  alt={selected.hanzi}
+                  decoding="async"
+                  className="size-full object-cover"
+                />
+              </div>
+            )}
             <h2 id="flashcard-title" className="mt-5 font-serif text-7xl font-semibold text-emerald-950">{selected.hanzi}</h2>
             <p className="mt-3 text-xl font-medium text-[#b44b35]">{selected.pinyin}</p>
             <p className="mt-2 text-lg text-slate-700">{selected.meaning}</p>
@@ -265,7 +186,7 @@ export default function FlashcardLibrary({ isSignedIn }: { isSignedIn: boolean }
         </div>
       )}
       <footer className="border-t border-emerald-950/10 px-4 py-6 text-center text-xs text-slate-500">
-        Kartu contoh disediakan untuk demo. Dek yang Anda impor tersimpan hanya di browser perangkat ini.
+        《发展汉语·初级综合》 · Kosakata Bab 1–20
       </footer>
     </main>
   )

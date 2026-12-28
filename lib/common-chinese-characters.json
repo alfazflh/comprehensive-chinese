@@ -1,0 +1,602 @@
+[
+  {
+    "rank": 1,
+    "hanzi": "的",
+    "pinyin": "de",
+    "meaning": "(possessive particle), of / really and truly / aim, clear"
+  },
+  {
+    "rank": 2,
+    "hanzi": "⼀",
+    "pinyin": "yī",
+    "meaning": "/ yì ／yí one / single / a(n)"
+  },
+  {
+    "rank": 3,
+    "hanzi": "是",
+    "pinyin": "shì",
+    "meaning": "is, are, am, yes to be"
+  },
+  {
+    "rank": 4,
+    "hanzi": "不",
+    "pinyin": "bù",
+    "meaning": "(negative prefix) no, not"
+  },
+  {
+    "rank": 5,
+    "hanzi": "了",
+    "pinyin": "le／liǎo",
+    "meaning": "know, to understand, to know"
+  },
+  {
+    "rank": 6,
+    "hanzi": "⼈",
+    "pinyin": "rén",
+    "meaning": "man, person, people"
+  },
+  {
+    "rank": 7,
+    "hanzi": "我",
+    "pinyin": "wǒ",
+    "meaning": "I, me, myself"
+  },
+  {
+    "rank": 8,
+    "hanzi": "在",
+    "pinyin": "zài",
+    "meaning": "(located) at, in, exist"
+  },
+  {
+    "rank": 9,
+    "hanzi": "有",
+    "pinyin": "yǒu",
+    "meaning": "to have, there is, there are, to exist, to be"
+  },
+  {
+    "rank": 10,
+    "hanzi": "他",
+    "pinyin": "tā",
+    "meaning": "he, him"
+  },
+  {
+    "rank": 11,
+    "hanzi": "这",
+    "pinyin": "zhè",
+    "meaning": "this/ these"
+  },
+  {
+    "rank": 12,
+    "hanzi": "为",
+    "pinyin": "wéi",
+    "meaning": "/ wèi act as, take…to be, to be, to do, to serve as, to become / because of, for, to"
+  },
+  {
+    "rank": 13,
+    "hanzi": "之",
+    "pinyin": "zhī",
+    "meaning": "him, her, it"
+  },
+  {
+    "rank": 14,
+    "hanzi": "⼤",
+    "pinyin": "dà",
+    "meaning": "big, huge, large, major, great, wide, deep, oldest, eldest / doctor"
+  },
+  {
+    "rank": 15,
+    "hanzi": "来",
+    "pinyin": "lái",
+    "meaning": "to come"
+  },
+  {
+    "rank": 16,
+    "hanzi": "以",
+    "pinyin": "yǐ",
+    "meaning": "to use, take, according to, because of, in order to"
+  },
+  {
+    "rank": 17,
+    "hanzi": "个",
+    "pinyin": "gè",
+    "meaning": "(a measure word), individual"
+  },
+  {
+    "rank": 18,
+    "hanzi": "中",
+    "pinyin": "zhōng",
+    "meaning": "within, among, in, middle, center, while (doing something), during"
+  },
+  {
+    "rank": 19,
+    "hanzi": "上",
+    "pinyin": "shàng",
+    "meaning": "above, on, over, top, (go) up, last, previous"
+  },
+  {
+    "rank": 20,
+    "hanzi": "们",
+    "pinyin": "men",
+    "meaning": "(plural marker for pronouns and a few animate nouns)"
+  },
+  {
+    "rank": 21,
+    "hanzi": "到",
+    "pinyin": "dào",
+    "meaning": "to (a place), until (a time), up to, to go, to arrive"
+  },
+  {
+    "rank": 22,
+    "hanzi": "说",
+    "pinyin": "shuō",
+    "meaning": "to speak, to say"
+  },
+  {
+    "rank": 23,
+    "hanzi": "国",
+    "pinyin": "guó",
+    "meaning": "country, state, nation"
+  },
+  {
+    "rank": 24,
+    "hanzi": "和",
+    "pinyin": "hé",
+    "meaning": "/ huò and, together, with, peace / harmony"
+  },
+  {
+    "rank": 25,
+    "hanzi": "地",
+    "pinyin": "dì",
+    "meaning": "/ de earth, ground, field, place, land / -ly"
+  },
+  {
+    "rank": 26,
+    "hanzi": "也",
+    "pinyin": "yě",
+    "meaning": "too, also, as well"
+  },
+  {
+    "rank": 27,
+    "hanzi": "⼦",
+    "pinyin": "zǐ",
+    "meaning": "child, son"
+  },
+  {
+    "rank": 28,
+    "hanzi": "时",
+    "pinyin": "shí",
+    "meaning": "time, when, hour, period, season"
+  },
+  {
+    "rank": 29,
+    "hanzi": "道",
+    "pinyin": "dào",
+    "meaning": "Tao (of Taoism), a measure word, to say, to speak, to talk"
+  },
+  {
+    "rank": 30,
+    "hanzi": "出",
+    "pinyin": "chū",
+    "meaning": "to go out, to come out, to occur, to produce, to go beyond, to rise, to occur"
+  },
+  {
+    "rank": 31,
+    "hanzi": "⽽",
+    "pinyin": "ér",
+    "meaning": "of state), (shows contrast)"
+  },
+  {
+    "rank": 32,
+    "hanzi": "要",
+    "pinyin": "yào",
+    "meaning": "/ yāo vital, to want, to be going to, must / demand, ask, request"
+  },
+  {
+    "rank": 33,
+    "hanzi": "于",
+    "pinyin": "yú",
+    "meaning": "at, in, in regard to"
+  },
+  {
+    "rank": 34,
+    "hanzi": "就",
+    "pinyin": "jiù",
+    "meaning": "at once, then, right away, only, just"
+  },
+  {
+    "rank": 35,
+    "hanzi": "下",
+    "pinyin": "xià",
+    "meaning": "below, under, (go) down, next (as opposed to previous/last)"
+  },
+  {
+    "rank": 36,
+    "hanzi": "得",
+    "pinyin": "dé",
+    "meaning": "/ de / děi obtain, get, gain, to have to, must, ought to, to need to"
+  },
+  {
+    "rank": 37,
+    "hanzi": "可",
+    "pinyin": "kě",
+    "meaning": "can, may, able to, certain(ly), (particle used for emphasis)"
+  },
+  {
+    "rank": 38,
+    "hanzi": "你",
+    "pinyin": "nǐ",
+    "meaning": "you"
+  },
+  {
+    "rank": 39,
+    "hanzi": "年",
+    "pinyin": "nián",
+    "meaning": "year"
+  },
+  {
+    "rank": 40,
+    "hanzi": "⽣",
+    "pinyin": "shēng",
+    "meaning": "to be born, to give birth, life, to grow"
+  },
+  {
+    "rank": 41,
+    "hanzi": "⾃",
+    "pinyin": "zì",
+    "meaning": "from, self, oneself, since"
+  },
+  {
+    "rank": 42,
+    "hanzi": "会",
+    "pinyin": "huì",
+    "meaning": "can, able, meet, meeting, society, union, party"
+  },
+  {
+    "rank": 43,
+    "hanzi": "那",
+    "pinyin": "nà",
+    "meaning": "that, those"
+  },
+  {
+    "rank": 44,
+    "hanzi": "后",
+    "pinyin": "hòu",
+    "meaning": "back, behind, rear, afterwards, after, later"
+  },
+  {
+    "rank": 45,
+    "hanzi": "能",
+    "pinyin": "néng",
+    "meaning": "can, may, capable, energy, able"
+  },
+  {
+    "rank": 46,
+    "hanzi": "对",
+    "pinyin": "duì",
+    "meaning": "answer, to reply, to direct (towards something), right"
+  },
+  {
+    "rank": 47,
+    "hanzi": "着",
+    "pinyin": "verb",
+    "meaning": "particle marking a continuing progress/state zhāo／zháo"
+  },
+  {
+    "rank": 48,
+    "hanzi": "事",
+    "pinyin": "shì",
+    "meaning": "matter, thing, item, work, affair"
+  },
+  {
+    "rank": 49,
+    "hanzi": "其",
+    "pinyin": "qí",
+    "meaning": "his, her, its, theirs, that, such, it (refers to something preceding it)"
+  },
+  {
+    "rank": 50,
+    "hanzi": "⾥",
+    "pinyin": "lǐ",
+    "meaning": "within, inside"
+  },
+  {
+    "rank": 51,
+    "hanzi": "所",
+    "pinyin": "suǒ",
+    "meaning": "actually，place"
+  },
+  {
+    "rank": 52,
+    "hanzi": "去",
+    "pinyin": "qù",
+    "meaning": "to go, to leave, to depart"
+  },
+  {
+    "rank": 53,
+    "hanzi": "⾏",
+    "pinyin": "háng",
+    "meaning": "/ xíng to do, to travel, temporary, to walk, to go, will do / behavior, conduct"
+  },
+  {
+    "rank": 54,
+    "hanzi": "过",
+    "pinyin": "guò",
+    "meaning": "(surname)"
+  },
+  {
+    "rank": 55,
+    "hanzi": "家",
+    "pinyin": "jiā",
+    "meaning": "home, family, a person engaged in a certain art or profession"
+  },
+  {
+    "rank": 56,
+    "hanzi": "⼗",
+    "pinyin": "shí",
+    "meaning": "ten"
+  },
+  {
+    "rank": 57,
+    "hanzi": "⽤",
+    "pinyin": "yòng",
+    "meaning": "to use"
+  },
+  {
+    "rank": 58,
+    "hanzi": "发",
+    "pinyin": "fā／fà",
+    "meaning": "to send out, to show (one‘s feeling), to issue, to develop / hair"
+  },
+  {
+    "rank": 59,
+    "hanzi": "天",
+    "pinyin": "tiān",
+    "meaning": "day, sky, heaven"
+  },
+  {
+    "rank": 60,
+    "hanzi": "如",
+    "pinyin": "rú",
+    "meaning": "as (if), such as"
+  },
+  {
+    "rank": 61,
+    "hanzi": "然",
+    "pinyin": "rán",
+    "meaning": "correct, right, so, thus, like this, -ly"
+  },
+  {
+    "rank": 62,
+    "hanzi": "作",
+    "pinyin": "zuò",
+    "meaning": "to regard as, to take (somebody) for, to do, to make"
+  },
+  {
+    "rank": 63,
+    "hanzi": "⽅",
+    "pinyin": "fāng",
+    "meaning": "square, quadrilateral, direction, just"
+  },
+  {
+    "rank": 64,
+    "hanzi": "成",
+    "pinyin": "chéng",
+    "meaning": "finish, complete, accomplish, become, turn into, win, succeed"
+  },
+  {
+    "rank": 65,
+    "hanzi": "者",
+    "pinyin": "zhě",
+    "meaning": "-ist, -er (person), person (who does something)"
+  },
+  {
+    "rank": 66,
+    "hanzi": "多",
+    "pinyin": "duō",
+    "meaning": "many, much, a lot of, numerous, multi-"
+  },
+  {
+    "rank": 67,
+    "hanzi": "⽇",
+    "pinyin": "rì",
+    "meaning": "day, sun, date, day of the month"
+  },
+  {
+    "rank": 68,
+    "hanzi": "都",
+    "pinyin": "dōu",
+    "meaning": "all, both (if two things are involved), entirely (due to)each, even, already"
+  },
+  {
+    "rank": 69,
+    "hanzi": "三",
+    "pinyin": "sān",
+    "meaning": "three"
+  },
+  {
+    "rank": 70,
+    "hanzi": "⼩",
+    "pinyin": "xiǎo",
+    "meaning": "small, tiny, few, young"
+  },
+  {
+    "rank": 71,
+    "hanzi": "军",
+    "pinyin": "jūn",
+    "meaning": "army, military, arms"
+  },
+  {
+    "rank": 72,
+    "hanzi": "⼆",
+    "pinyin": "èr",
+    "meaning": "two"
+  },
+  {
+    "rank": 73,
+    "hanzi": "⽆",
+    "pinyin": "wú",
+    "meaning": "-less, not to have, no, none, not, to lack, un-"
+  },
+  {
+    "rank": 74,
+    "hanzi": "同",
+    "pinyin": "tóng",
+    "meaning": "like, same, similar, together, alike, with"
+  },
+  {
+    "rank": 75,
+    "hanzi": "么",
+    "pinyin": "me",
+    "meaning": "(interrog. suff.)"
+  },
+  {
+    "rank": 76,
+    "hanzi": "经",
+    "pinyin": "jīng",
+    "meaning": "classics, sacred book, pass through, to undergo, scripture"
+  },
+  {
+    "rank": 77,
+    "hanzi": "法",
+    "pinyin": "fǎ",
+    "meaning": "law, method, way, Buddhist teaching"
+  },
+  {
+    "rank": 78,
+    "hanzi": "当",
+    "pinyin": "dāng",
+    "meaning": "/ dàng equal, same, obstruct, just at (a time or place), on the spot, right, just at / at or in the very same…, suitable, adequate, fitting, proper, replace, represent"
+  },
+  {
+    "rank": 79,
+    "hanzi": "起",
+    "pinyin": "qǐ",
+    "meaning": "qǐ：to rise, to raise, to get up"
+  },
+  {
+    "rank": 80,
+    "hanzi": "与",
+    "pinyin": "yú",
+    "meaning": "/ yǔ / yù (interrog. part.) / and, to give, together with / take part in"
+  },
+  {
+    "rank": 81,
+    "hanzi": "好",
+    "pinyin": "hǎo",
+    "meaning": "/ hào good, well / be fond of"
+  },
+  {
+    "rank": 82,
+    "hanzi": "看",
+    "pinyin": "kān",
+    "meaning": "/ kàn to look at"
+  },
+  {
+    "rank": 83,
+    "hanzi": "学",
+    "pinyin": "xué",
+    "meaning": "learn, study, science, -ology"
+  },
+  {
+    "rank": 84,
+    "hanzi": "进",
+    "pinyin": "jìn",
+    "meaning": "advance, enter, to come in"
+  },
+  {
+    "rank": 85,
+    "hanzi": "种",
+    "pinyin": "zhǒng",
+    "meaning": "/ zhòng kind, type, race (of people), seed, type / to grow, to plant"
+  },
+  {
+    "rank": 86,
+    "hanzi": "将",
+    "pinyin": "jiāng",
+    "meaning": "/ jiàng (will, shall, future tense), ready, prepared, to get, to use / a general"
+  },
+  {
+    "rank": 87,
+    "hanzi": "还",
+    "pinyin": "hái",
+    "meaning": "/ huán return"
+  },
+  {
+    "rank": 88,
+    "hanzi": "分",
+    "pinyin": "fēn",
+    "meaning": "/ fèn part"
+  },
+  {
+    "rank": 89,
+    "hanzi": "此",
+    "pinyin": "cǐ",
+    "meaning": "this, these"
+  },
+  {
+    "rank": 90,
+    "hanzi": "⼼",
+    "pinyin": "xīn",
+    "meaning": "heart, mind"
+  },
+  {
+    "rank": 91,
+    "hanzi": "前",
+    "pinyin": "qián",
+    "meaning": "before, in front, ago, former, previous, earlier, front"
+  },
+  {
+    "rank": 92,
+    "hanzi": "⾯",
+    "pinyin": "miàn",
+    "meaning": "face, side, surface, aspect, top, face, flour, noodles"
+  },
+  {
+    "rank": 93,
+    "hanzi": "⼜",
+    "pinyin": "yòu",
+    "meaning": "(once) again, also, both… and…, again"
+  },
+  {
+    "rank": 94,
+    "hanzi": "定",
+    "pinyin": "dìng",
+    "meaning": "to set, to fix, to determine, to decide, to order"
+  },
+  {
+    "rank": 95,
+    "hanzi": "见",
+    "pinyin": "jiàn / xiàn",
+    "meaning": "to see, to meet, to appear (to be something), to interview / appear"
+  },
+  {
+    "rank": 96,
+    "hanzi": "只",
+    "pinyin": "zhī／zhǐ",
+    "meaning": "only, just, but, measure word for one of a pair"
+  },
+  {
+    "rank": 97,
+    "hanzi": "主",
+    "pinyin": "zhǔ",
+    "meaning": "to own, to host, master, lord, primary"
+  },
+  {
+    "rank": 98,
+    "hanzi": "没",
+    "pinyin": "méi／mò",
+    "meaning": "(negative prefix for verbs), have not, not / sink, disappear"
+  },
+  {
+    "rank": 99,
+    "hanzi": "公",
+    "pinyin": "gōng",
+    "meaning": "just, honorable (designation), public, common"
+  },
+  {
+    "rank": 100,
+    "hanzi": "从",
+    "pinyin": "cóng",
+    "meaning": "from, since, obey, observe, follow"
+  }
+]

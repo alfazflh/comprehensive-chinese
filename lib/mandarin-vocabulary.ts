@@ -11,7 +11,27 @@ export type VocabularyItem = {
   lesson: number | null
   properNoun: boolean
   hskLevel: HskLevel | null
+  imageUrl?: string | null
 }
+
+import developingChineseVocabulary from '@/lib/developing-chinese-vocabulary.json'
+import hskVocabulary from '@/lib/hsk-vocabulary.json'
+import commonChineseCharacters from '@/lib/common-chinese-characters.json'
+
+export const DEVELOPING_CHINESE_VOCABULARY =
+  developingChineseVocabulary as VocabularyItem[]
+
+export const HSK_VOCABULARY = hskVocabulary as VocabularyItem[]
+
+export type CommonChineseCharacter = {
+  rank: number
+  hanzi: string
+  pinyin: string
+  meaning: string
+}
+
+export const COMMON_CHINESE_CHARACTERS =
+  commonChineseCharacters as CommonChineseCharacter[]
 
 export const SAMPLE_VOCABULARY: VocabularyItem[] = [
   { id: 's1-wo', hanzi: '我', pinyin: 'wǒ', meaning: 'saya', partOfSpeech: '代词', example: '我是学生。', sentenceTokens: ['我', '是', '学生。'], lesson: 1, properNoun: false, hskLevel: 1 },
@@ -40,20 +60,3 @@ export const SAMPLE_VOCABULARY: VocabularyItem[] = [
   { id: 's3-keneng', hanzi: '可能', pinyin: 'kěnéng', meaning: 'mungkin', partOfSpeech: '副词 / 形容词', example: '他可能今天来。', sentenceTokens: ['他', '可能', '今天', '来。'], lesson: 3, properNoun: false, hskLevel: 3 },
 ]
 
-export function isVocabularyItem(value: unknown): value is VocabularyItem {
-  if (!value || typeof value !== 'object') return false
-  const item = value as Record<string, unknown>
-  return (
-    typeof item.id === 'string' &&
-    typeof item.hanzi === 'string' &&
-    typeof item.pinyin === 'string' &&
-    typeof item.meaning === 'string' &&
-    typeof item.partOfSpeech === 'string' &&
-    typeof item.example === 'string' &&
-    Array.isArray(item.sentenceTokens) &&
-    item.sentenceTokens.every((token) => typeof token === 'string') &&
-    (typeof item.lesson === 'number' || item.lesson === null) &&
-    typeof item.properNoun === 'boolean' &&
-    (typeof item.hskLevel === 'number' || item.hskLevel === null)
-  )
-}
