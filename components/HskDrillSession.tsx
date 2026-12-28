@@ -1,13 +1,15 @@
 'use client'
 
-import { useEffect, useRef, useState } from 'react'
+import { useRef, useState } from 'react'
 import { supabaseBrowser } from '@/lib/supabase/client'
+import { HSK_GRAMMAR_QUESTIONS } from '@/lib/hsk-grammar'
 import {
   generateQuiz,
   type QuizMode,
   type QuizQuestion,
 } from '@/lib/quiz-generator'
 import { HSK_VOCABULARY } from '@/lib/mandarin-vocabulary'
+import { takeFreshQuestions } from '@/lib/quiz-rotation'
 
 type SavedProgress = {
   score: number
@@ -18,19 +20,6 @@ type SavedProgress = {
   drill_type: string
 }
 type Feedback = { correct: boolean; expected: string; submitted: string }
-type RecognitionResult = ArrayLike<{ transcript: string }> & { isFinal: boolean }
-type RecognitionEvent = { results: ArrayLike<RecognitionResult> }
-type Recognition = {
-  lang: string
-  interimResults: boolean
-  maxAlternatives: number
-  onresult: ((event: RecognitionEvent) => void) | null
-  onerror: ((event: { error: string }) => void) | null
-  onend: (() => void) | null
-  start: () => void
-  stop: () => void
-}
-type RecognitionConstructor = new () => Recognition
 type SessionSummary = SavedProgress & { correct: number; answered: number }
 
 const SESSION_LENGTH = 10
@@ -38,7 +27,6 @@ const MODE_OPTIONS: { value: QuizMode; title: string; description: string }[] = 
   { value: 'mixed', title: 'Campuran', description: 'Ganti-ganti tipe soal dalam satu sesi.' },
   { value: 'multiple-choice', title: 'Pilihan ganda', description: 'Arti, Hanzi, atau Pinyin.' },
   { value: 'listening', title: 'Listening', description: 'Dengarkan audio, lalu pilih jawaban.' },
-  { value: 'speaking', title: 'Speaking', description: 'Ucapkan Hanzi dan lihat kecocokan suara.' },
   { value: 'sentence-builder', title: 'Susun kalimat', description: 'Rangkai potongan kalimat Mandarin.' },
 ]
 const AVAILABLE_LEVELS: Set<number> = new Set(
@@ -50,26 +38,6 @@ function normalizeAnswer(value: string) {
     .normalize('NFC')
     .toLocaleLowerCase()
     .replace(/[\p{P}\p{S}\s]/gu, '')
-}
-
-function similarity(spoken: string, expected: string) {
-  const left = Array.from(normalizeAnswer(spoken))
-  const right = Array.from(normalizeAnswer(expected))
-  if (right.length === 0) return 0
-
-  let previous = Array.from({ length: right.length + 1 }, (_, index) => index)
-  for (let row = 1; row <= left.length; row += 1) {
-    const current = [row]
-    for (let column = 1; column <= right.length; column += 1) {
-      current[column] = Math.min(
-        current[column - 1] + 1,
-        previous[column] + 1,
-        previous[column - 1] + (left[row - 1] === right[column - 1] ? 0 : 1),
-      )
-    }
-    previous = current
-  }
-  return Math.round((1 - previous[right.length] / Math.max(left.length, right.length)) * 100)
 }
 
 function labelForMode(mode: QuizMode) {
@@ -92,7 +60,6 @@ export default function HskDrillSession({
   const [questions, setQuestions] = useState<QuizQuestion[]>([])
   const [questionIndex, setQuestionIndex] = useState(0)
   const [active, setActive] = useState(false)
-  const [isRecording, setIsRecording] = useState(false)
   const [hearts, setHearts] = useState(3)
   const [streak, setStreak] = useState(0)
   const [xp, setXp] = useState(0)
@@ -100,29 +67,21 @@ export default function HskDrillSession({
   const [answered, setAnswered] = useState(0)
   const [feedback, setFeedback] = useState<Feedback | null>(null)
   const [pickedTiles, setPickedTiles] = useState<number[]>([])
-  const [spokenText, setSpokenText] = useState('')
-  const [speechMatch, setSpeechMatch] = useState(0)
-  const [speechNotice, setSpeechNotice] = useState('')
   const [audioNotice, setAudioNotice] = useState('')
   const [generatorError, setGeneratorError] = useState('')
   const [summary, setSummary] = useState<SessionSummary | null>(null)
   const [saving, setSaving] = useState(false)
   const [saved, setSaved] = useState(false)
   const [saveError, setSaveError] = useState('')
-  const recognitionRef = useRef<Recognition | null>(null)
   const saveInFlight = useRef(false)
 
   const question = questions[questionIndex]
   const progress = questions.length
     ? Math.round(((questionIndex + (feedback ? 1 : 0)) / questions.length) * 100)
     : 0
-  useEffect(() => () => recognitionRef.current?.stop(), [])
-
-  const submitAnswer = (submitted: string, pronunciationScore?: number) => {
+  const submitAnswer = (submitted: string) => {
     if (feedback || !question) return
-    const correctAnswer = pronunciationScore === undefined
-      ? normalizeAnswer(submitted) === normalizeAnswer(question.answer)
-      : pronunciationScore >= 75
+    const correctAnswer = normalizeAnswer(submitted) === normalizeAnswer(question.answer)
     setFeedback({ correct: correctAnswer, expected: question.answer, submitted })
     setAnswered((current) => current + 1)
 
@@ -139,7 +98,31 @@ export default function HskDrillSession({
   const startSession = () => {
     setGeneratorError('')
     try {
-      const generated = generateQuiz(level, mode, SESSION_LENGTH)
+      const sentenceCount = mode === 'sentence-builder'
+        ? SESSION_LENGTH
+        : mode === 'mixed'
+          ? Math.max(1, Math.floor(SESSION_LENGTH / 4))
+          : 0
+      const wordCount = SESSION_LENGTH - sentenceCount
+      const words = wordCount
+        ? takeFreshQuestions(
+            userId,
+            level,
+            'vocabulary',
+            HSK_VOCABULARY.filter((item) => item.hskLevel === level),
+            wordCount,
+          )
+        : undefined
+      const sentences = sentenceCount
+        ? takeFreshQuestions(
+            userId,
+            level,
+            'grammar',
+            HSK_GRAMMAR_QUESTIONS.filter((item) => item.hskLevel === level),
+            sentenceCount,
+          )
+        : undefined
+      const generated = generateQuiz(level, mode, SESSION_LENGTH, words, sentences)
       setQuestions(generated)
       setQuestionIndex(0)
       setHearts(3)
@@ -149,9 +132,6 @@ export default function HskDrillSession({
       setAnswered(0)
       setFeedback(null)
       setPickedTiles([])
-      setSpokenText('')
-      setSpeechMatch(0)
-      setSpeechNotice('')
       setSummary(null)
       setSaved(false)
       setSaveError('')
@@ -212,13 +192,9 @@ export default function HskDrillSession({
       finishSession()
       return
     }
-    recognitionRef.current?.stop()
     setQuestionIndex((current) => current + 1)
     setFeedback(null)
     setPickedTiles([])
-    setSpokenText('')
-    setSpeechMatch(0)
-    setSpeechNotice('')
     setAudioNotice('')
   }
 
@@ -236,49 +212,6 @@ export default function HskDrillSession({
       .find((voice) => voice.lang.toLowerCase() === 'zh-cn') ?? null
     window.speechSynthesis.speak(utterance)
   }
-
-  const startSpeaking = () => {
-    const speechWindow = window as Window & {
-      SpeechRecognition?: RecognitionConstructor
-      webkitSpeechRecognition?: RecognitionConstructor
-    }
-    const RecognitionApi = speechWindow.SpeechRecognition ?? speechWindow.webkitSpeechRecognition
-    if (!RecognitionApi || question?.type !== 'speaking') {
-      setSpeechNotice('Browser ini belum mendukung pengenalan suara Mandarin. Coba Chrome atau Edge.')
-      return
-    }
-
-    recognitionRef.current?.stop()
-    const recognition = new RecognitionApi()
-    recognition.lang = 'zh-CN'
-    recognition.interimResults = true
-    recognition.maxAlternatives = 1
-    recognition.onresult = (event) => {
-      const result = event.results[event.results.length - 1]
-      const transcript = result?.[0]?.transcript ?? ''
-      setSpokenText(transcript)
-      const score = similarity(transcript, question.answer)
-      setSpeechMatch(score)
-      if (result?.isFinal) submitAnswer(transcript, score)
-    }
-    recognition.onerror = (event) => {
-      setIsRecording(false)
-      setSpeechNotice(`Pengenalan suara gagal (${event.error}). Periksa izin mikrofon, lalu coba lagi.`)
-    }
-    recognition.onend = () => {
-      recognitionRef.current = null
-      setIsRecording(false)
-      setSpeechNotice((current) =>
-        current === 'Mendengarkan, ucapkan kalimat Mandarin.' ? 'Rekaman selesai.' : current,
-      )
-    }
-    recognitionRef.current = recognition
-    setIsRecording(true)
-    setSpeechNotice('Mendengarkan, ucapkan kalimat Mandarin.')
-    recognition.start()
-  }
-
-  const stopSpeaking = () => recognitionRef.current?.stop()
 
   const answerOptions = question?.type === 'multiple-choice' || question?.type === 'listening'
     ? question.options
@@ -340,7 +273,7 @@ export default function HskDrillSession({
 
           <div className="lg:col-span-2">
             <p className="text-xs leading-5 text-slate-500">
-              Bank HSK berisi {HSK_VOCABULARY.length.toLocaleString('id-ID')} kosakata untuk Level 1–5. Soal disusun ulang setiap sesi; kalimat memakai contoh grammar terkurasi.
+              HSK {level} memiliki {HSK_VOCABULARY.filter((item) => item.hskLevel === level).length} soal kosakata dan {HSK_GRAMMAR_QUESTIONS.filter((item) => item.hskLevel === level).length} soal grammar.               Kata yang sudah keluar di browser ini diputar kembali setelah bank level habis.
             </p>
             {generatorError && <p role="alert" className="mt-3 rounded-xl bg-rose-50 p-3 text-sm text-rose-900">{generatorError}</p>}
             <button
@@ -405,26 +338,6 @@ export default function HskDrillSession({
                 </div>
                 <p className="mt-3 text-lg text-[#b44b35]">{question.pinyin}</p>
                 {audioNotice && <p role="status" className="mt-2 text-sm text-rose-800">{audioNotice}</p>}
-              </>
-            )}
-
-            {question.type === 'speaking' && (
-              <>
-                <p className="text-sm text-slate-500">Ucapkan target dalam bahasa Mandarin</p>
-                <h3 className="mt-3 font-serif text-5xl font-semibold text-emerald-950">{question.answer}</h3>
-                <p className="mt-2 text-lg text-[#b44b35]">{question.pinyin}</p>
-                <p className="mt-1 text-sm text-slate-600">{question.meaning}</p>
-                <button type="button" onClick={() => playSpeech(question.answer, 1)} className="mt-4 min-h-11 rounded-xl border border-emerald-900/20 px-4 py-2 font-semibold text-emerald-950 transition hover:bg-emerald-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-800">Putar contoh audio</button>
-                <div className="mt-4 flex flex-wrap justify-center gap-2">
-                  {isRecording ? (
-                    <button type="button" onClick={stopSpeaking} className="min-h-11 rounded-xl bg-rose-700 px-5 py-2 font-semibold text-white hover:bg-rose-800">Berhenti merekam</button>
-                  ) : (
-                    <button type="button" onClick={startSpeaking} disabled={Boolean(feedback)} className="min-h-11 rounded-xl bg-emerald-950 px-5 py-2 font-semibold text-white transition hover:bg-emerald-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-800 disabled:cursor-not-allowed disabled:opacity-50">Mulai bicara</button>
-                  )}
-                </div>
-                {spokenText && <p className="mt-3 text-sm text-slate-700">Terdengar: {spokenText}</p>}
-                {spokenText && <p className="mt-1 text-sm font-semibold text-emerald-800">Kecocokan: {speechMatch}%</p>}
-                {speechNotice && <p role="status" className="mt-2 text-sm text-slate-600">{speechNotice}</p>}
               </>
             )}
 

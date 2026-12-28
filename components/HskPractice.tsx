@@ -6,16 +6,16 @@ import LogoutButton from '@/components/LogoutButton'
 import MandarinAudioButton from '@/components/MandarinAudioButton'
 import HskDrillSession from '@/components/HskDrillSession'
 import { supabaseBrowser } from '@/lib/supabase/client'
-import type { QuizMode } from '@/lib/quiz-generator'
 import {
   COMMON_CHINESE_CHARACTERS,
   HSK_VOCABULARY,
   type VocabularyItem,
 } from '@/lib/mandarin-vocabulary'
 import { HSK_GRAMMAR_QUESTIONS, type HskGrammarQuestion } from '@/lib/hsk-grammar'
+import { takeFreshQuestions } from '@/lib/quiz-rotation'
 
-type PracticeMode = 'choice' | 'matching' | 'listening' | 'speaking' | 'writing' | 'grammar' | QuizMode
-type WritingMode = 'sentence' | 'hanzi'
+type PracticeMode = 'choice' | 'matching' | 'listening' | 'writing' | 'grammar'
+type WritingMode = 'word' | 'hanzi'
 type ProgressRecord = {
   score: number
   xp: number
@@ -34,35 +34,20 @@ type SessionResult = {
 }
 type Feedback = { correct: boolean; message: string }
 type Tile = { key: string; value: string }
-type RecognitionResultEvent = {
-  results: ArrayLike<ArrayLike<{ transcript: string }>>
-}
-type Recognition = {
-  lang: string
-  interimResults: boolean
-  maxAlternatives: number
-  onresult: ((event: RecognitionResultEvent) => void) | null
-  onerror: ((event: { error: string }) => void) | null
-  onend: (() => void) | null
-  start: () => void
-  stop: () => void
-}
-type RecognitionConstructor = new () => Recognition
-
 const MODE_DETAILS: { id: PracticeMode; title: string; description: string; icon: string }[] = [
   { id: 'choice', title: 'Pilihan ganda', description: 'Pilih arti yang tepat dari Hanzi.', icon: '字' },
-  { id: 'matching', title: 'Pencocokan', description: 'Pasangkan Hanzi dengan Pinyin.', icon: '对' },
+  { id: 'matching', title: 'Pencocokan', description: 'Pasangkan Hanzi dengan arti, tanpa Pinyin.', icon: '对' },
   { id: 'listening', title: 'Listening', description: 'Dengarkan kata lalu pilih maknanya.', icon: '听' },
-  { id: 'speaking', title: 'Speaking', description: 'Ucapkan kata dan cek hasil pengenalan.', icon: '说' },
-  { id: 'writing', title: 'Writing & Hanzi', description: 'Susun kalimat atau ingat karakter.', icon: '写' },
+  { id: 'writing', title: 'Writing & Hanzi', description: 'Susun Hanzi atau latih ingatan karakter.', icon: '写' },
   { id: 'grammar', title: 'Kalimat & Grammar', description: 'Lengkapi kalimat dan pahami polanya.', icon: '句' },
 ]
+const BANK_PAGE_SIZE = 60
 
-const MODE_TITLES: Record<PracticeMode, string> = {
+const MODE_TITLES: Record<string, string> = {
   choice: 'Pilihan ganda',
   matching: 'Pencocokan',
   listening: 'Listening',
-  speaking: 'Speaking',
+  speaking: 'Speaking (riwayat lama)',
   writing: 'Writing & Hanzi',
   grammar: 'Kalimat & Grammar',
   mixed: 'Campuran',
@@ -97,17 +82,6 @@ function calculateStreak(records: ProgressRecord[]) {
   return streak
 }
 
-function speechAccuracy(spoken: string, expected: string) {
-  const target = Array.from(expected.replace(/\s/g, ''))
-  const result = Array.from(spoken.replace(/\s/g, ''))
-  if (target.length === 0 || result.length === 0) return 0
-  const matchingCharacters = target.reduce(
-    (count, character, index) => count + (result[index] === character ? 1 : 0),
-    0,
-  )
-  return matchingCharacters / Math.max(target.length, result.length)
-}
-
 export default function HskPractice({
   userId,
   email,
@@ -122,9 +96,10 @@ export default function HskPractice({
   const [records, setRecords] = useState(initialProgress)
   const [level, setLevel] = useState<1 | 2 | 3 | 4 | 5>(1)
   const [hskSearch, setHskSearch] = useState('')
+  const [bankPage, setBankPage] = useState(0)
   const [mode, setMode] = useState<PracticeMode>('choice')
   const [showDynamicDrill, setShowDynamicDrill] = useState(false)
-  const [writingMode, setWritingMode] = useState<WritingMode>('sentence')
+  const [writingMode, setWritingMode] = useState<WritingMode>('word')
   const [questions, setQuestions] = useState<VocabularyItem[]>([])
   const [grammarQuestions, setGrammarQuestions] = useState<HskGrammarQuestion[]>([])
   const [questionIndex, setQuestionIndex] = useState(0)
@@ -139,24 +114,40 @@ export default function HskPractice({
   const [saved, setSaved] = useState(false)
   const [saving, setSaving] = useState(false)
   const [saveError, setSaveError] = useState('')
-  const [speechNotice, setSpeechNotice] = useState('')
+  const [questionBankError, setQuestionBankError] = useState('')
 
   const currentWord = questions[questionIndex]
   const currentGrammarQuestion = grammarQuestions[questionIndex]
+  const levelWords = useMemo(
+    () => HSK_VOCABULARY.filter((item) => item.hskLevel === level),
+    [level],
+  )
   const bankWords = HSK_VOCABULARY.filter((item) => {
     if (item.hskLevel !== level) return false
     const query = hskSearch.trim().toLocaleLowerCase()
     if (!query) return true
     return `${item.hanzi} ${item.pinyin} ${item.meaning} ${item.partOfSpeech}`.toLocaleLowerCase().includes(query)
   })
+  const bankGrammarQuestions = HSK_GRAMMAR_QUESTIONS.filter((item) => {
+    if (item.hskLevel !== level) return false
+    const query = hskSearch.trim().toLocaleLowerCase()
+    if (!query) return true
+    return `${item.sentence} ${item.pinyin} ${item.meaning} ${item.options.join(' ')} ${item.answer}`.toLocaleLowerCase().includes(query)
+  })
+  const visibleBankWords = bankWords.slice(bankPage * BANK_PAGE_SIZE, (bankPage + 1) * BANK_PAGE_SIZE)
+  const bankPageCount = Math.ceil(bankWords.length / BANK_PAGE_SIZE)
   const options = useMemo(() => {
     if (!currentWord || mode === 'grammar') return []
-    const otherOptions = HSK_VOCABULARY
-      .filter((item) => item.id !== currentWord.id)
-      .filter((item) => mode === 'matching' ? item.pinyin !== currentWord.pinyin : item.meaning !== currentWord.meaning)
-      .slice(0, 3)
+    const seenMeanings = new Set([currentWord.meaning])
+    const otherOptions: VocabularyItem[] = []
+    for (const item of shuffle(levelWords)) {
+      if (item.id === currentWord.id || seenMeanings.has(item.meaning)) continue
+      seenMeanings.add(item.meaning)
+      otherOptions.push(item)
+      if (otherOptions.length === 3) break
+    }
     return shuffle([...otherOptions, currentWord])
-  }, [currentWord, mode])
+  }, [currentWord, levelWords, mode])
   const answerOptions = mode === 'grammar' && currentGrammarQuestion
     ? currentGrammarQuestion.options.map((label) => ({
         id: label,
@@ -166,11 +157,9 @@ export default function HskPractice({
       }))
     : options.map((option) => ({
         id: option.id,
-        label: mode === 'matching' ? option.pinyin : option.meaning,
-        value: mode === 'matching' ? option.pinyin : option.meaning,
-        isCorrect: mode === 'matching'
-          ? option.pinyin === currentWord?.pinyin
-          : option.meaning === currentWord?.meaning,
+        label: option.meaning,
+        value: option.meaning,
+        isCorrect: option.meaning === currentWord?.meaning,
       }))
   const streak = calculateStreak(records)
   const totalXp = records.reduce((total, record) => total + record.xp, 0)
@@ -226,13 +215,21 @@ export default function HskPractice({
   }
 
   const startPractice = (selectedMode: PracticeMode) => {
-    const levelWords = HSK_VOCABULARY.filter((item) => item.hskLevel === level)
-    const newQuestions = selectedMode === 'grammar' ? [] : shuffle(levelWords).slice(0, 5)
-    const newGrammarQuestions = selectedMode === 'grammar'
-      ? shuffle(HSK_GRAMMAR_QUESTIONS.filter((item) => item.hskLevel === level))
-          .slice(0, 5)
-          .map((item) => ({ ...item, options: shuffle(item.options) }))
-      : []
+    setQuestionBankError('')
+    let newQuestions: VocabularyItem[]
+    let newGrammarQuestions: HskGrammarQuestion[]
+    try {
+      newQuestions = selectedMode === 'grammar'
+        ? []
+        : takeFreshQuestions(userId, level, 'vocabulary', levelWords, 5)
+      newGrammarQuestions = selectedMode === 'grammar'
+        ? takeFreshQuestions(userId, level, 'grammar', HSK_GRAMMAR_QUESTIONS.filter((item) => item.hskLevel === level), 5)
+            .map((item) => ({ ...item, options: shuffle(item.options) }))
+        : []
+    } catch (error) {
+      setQuestionBankError(error instanceof Error ? error.message : 'Soal belum bisa disiapkan.')
+      return
+    }
     setMode(selectedMode)
     setQuestions(newQuestions)
     setGrammarQuestions(newGrammarQuestions)
@@ -246,27 +243,22 @@ export default function HskPractice({
     setResult(null)
     setSaved(false)
     setSaveError('')
-    setSpeechNotice('')
-    setWritingMode('sentence')
+    setWritingMode('word')
     if (selectedMode === 'writing' && newQuestions[0]) {
-      setWordTiles(shuffle(newQuestions[0].sentenceTokens.map((value, index) => ({ key: String(index), value }))))
+      setWordTiles(shuffle(Array.from(newQuestions[0].hanzi).map((value, index) => ({ key: String(index), value }))))
     }
     setIsPracticing(true)
   }
 
-  const evaluateAnswer = (submitted: string, expected: string, accuracy?: number) => {
+  const evaluateAnswer = (submitted: string, expected: string) => {
     if (feedback || (!currentWord && !currentGrammarQuestion)) return
-    const correct = accuracy === undefined
-      ? submitted.trim().toLocaleLowerCase() === expected.trim().toLocaleLowerCase()
-      : accuracy >= 0.7
+    const correct = submitted.trim().toLocaleLowerCase() === expected.trim().toLocaleLowerCase()
     setAnswer(submitted)
     setFeedback({
       correct,
       message: correct
         ? 'Tepat! Bagus sekali.'
-        : accuracy === undefined
-          ? `Belum tepat. Jawaban: ${expected}`
-          : `Terdengar "${submitted}". Cocokkan lagi dengan ${expected}.`,
+        : `Belum tepat. Jawaban: ${expected}`,
     })
     if (correct) setScore((current) => current + 1)
     else setHearts((current) => Math.max(0, current - 1))
@@ -274,51 +266,16 @@ export default function HskPractice({
 
   const submitCurrentAnswer = () => {
     if (!currentWord) return
-    if (mode === 'writing' && writingMode === 'sentence') {
+    if (mode === 'writing' && writingMode === 'word') {
       const submitted = wordTiles
         .filter((tile) => pickedTileKeys.includes(tile.key))
         .map((tile) => tile.value)
         .join('')
-      evaluateAnswer(submitted, currentWord.sentenceTokens.join(''))
+      evaluateAnswer(submitted, currentWord.hanzi)
       return
     }
-    const expected = mode === 'matching'
-      ? currentWord.pinyin
-      : mode === 'writing'
-        ? currentWord.hanzi
-        : currentWord.meaning
+    const expected = mode === 'writing' ? currentWord.hanzi : currentWord.meaning
     evaluateAnswer(answer, expected)
-  }
-
-  const startSpeaking = () => {
-    const speechWindow = window as Window & {
-      SpeechRecognition?: RecognitionConstructor
-      webkitSpeechRecognition?: RecognitionConstructor
-    }
-    const RecognitionApi = speechWindow.SpeechRecognition ?? speechWindow.webkitSpeechRecognition
-    if (!RecognitionApi || !currentWord) {
-      setSpeechNotice('Browser ini belum mendukung SpeechRecognition. Coba Chrome/Edge versi terbaru.')
-      return
-    }
-
-    setSpeechNotice('Mendengarkan… ucapkan kata dalam Mandarin.')
-    const recognition = new RecognitionApi()
-    recognition.lang = 'zh-CN'
-    recognition.interimResults = false
-    recognition.maxAlternatives = 1
-    recognition.onresult = (event) => {
-      const spoken = event.results[0]?.[0]?.transcript ?? ''
-      const accuracy = speechAccuracy(spoken, currentWord.hanzi)
-      evaluateAnswer(spoken, currentWord.hanzi, accuracy)
-      setSpeechNotice(`Hasil pengenalan: ${spoken}`)
-    }
-    recognition.onerror = (event) => {
-      setSpeechNotice(`Pengenalan suara gagal: ${event.error}. Periksa izin mikrofon lalu coba lagi.`)
-    }
-    recognition.onend = () => {
-      setSpeechNotice((current) => current === 'Mendengarkan… ucapkan kata dalam Mandarin.' ? 'Audio selesai. Coba rekam lagi jika belum terdeteksi.' : current)
-    }
-    recognition.start()
   }
 
   const advance = () => {
@@ -331,11 +288,10 @@ export default function HskPractice({
     setQuestionIndex(nextIndex)
     setAnswer('')
     setFeedback(null)
-    setSpeechNotice('')
     setPickedTileKeys([])
-    if (mode === 'writing' && writingMode === 'sentence') {
+    if (mode === 'writing' && writingMode === 'word') {
       const nextWord = questions[nextIndex]
-      setWordTiles(shuffle(nextWord.sentenceTokens.map((value, index) => ({ key: String(index), value }))))
+      setWordTiles(shuffle(Array.from(nextWord.hanzi).map((value, index) => ({ key: String(index), value }))))
     }
   }
 
@@ -386,7 +342,7 @@ export default function HskPractice({
           <section className="mt-8 flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-emerald-950/10 bg-white p-5 shadow-sm">
             <div>
               <h2 className="font-serif text-xl font-bold text-emerald-950">Generator latihan dinamis</h2>
-              <p className="mt-1 text-sm text-slate-600">10 soal acak, termasuk listening, speaking, dan susun kalimat.</p>
+              <p className="mt-1 text-sm text-slate-600">10 soal acak dari bank HSK level terpilih.</p>
             </div>
             <button type="button" onClick={() => setShowDynamicDrill(true)} className="min-h-11 rounded-xl bg-emerald-950 px-5 py-2.5 font-semibold text-white transition hover:bg-emerald-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-800">
               Atur sesi
@@ -418,15 +374,18 @@ export default function HskPractice({
                     value={level}
                     onChange={(event) => {
                       const selectedLevel = Number(event.target.value)
-                      if (selectedLevel >= 1 && selectedLevel <= 5) setLevel(selectedLevel as 1 | 2 | 3 | 4 | 5)
+                      if (selectedLevel >= 1 && selectedLevel <= 5) {
+                        setLevel(selectedLevel as 1 | 2 | 3 | 4 | 5)
+                        setBankPage(0)
+                      }
                     }}
                     className="ml-3 rounded-xl border border-slate-200 bg-white px-3 py-2 text-emerald-950 outline-none focus:border-emerald-700"
                   >
-                    <option value={1}>Level 1</option>
-                    <option value={2}>Level 2</option>
-                    <option value={3}>Level 3</option>
-                    <option value={4}>Level 4</option>
-                    <option value={5}>Level 5</option>
+                    {[1, 2, 3, 4, 5].map((itemLevel) => (
+                      <option key={itemLevel} value={itemLevel}>
+                        Level {itemLevel} · {HSK_VOCABULARY.filter((item) => item.hskLevel === itemLevel).length + HSK_GRAMMAR_QUESTIONS.filter((item) => item.hskLevel === itemLevel).length} soal
+                      </option>
+                    ))}
                   </select>
                 </label>
               </div>
@@ -445,6 +404,11 @@ export default function HskPractice({
                   </button>
                 ))}
               </div>
+              {questionBankError && (
+                <p role="alert" className="mt-4 rounded-xl bg-rose-50 p-3 text-sm text-rose-900">
+                  Soal belum dapat dimulai: {questionBankError}
+                </p>
+              )}
             </div>
 
             <aside className="rounded-3xl bg-emerald-950 p-6 text-white shadow-sm">
@@ -493,16 +457,10 @@ export default function HskPractice({
                   <MandarinAudioButton text={currentWord.hanzi} className="mx-auto mt-5 rounded-2xl bg-emerald-900 px-7 py-4 text-base font-semibold text-white hover:bg-emerald-800" />
                   <p className="mt-3 text-lg text-[#b44b35]">{currentWord.pinyin}</p>
                 </>
-              ) : mode === 'speaking' ? (
-                <>
-                  <p className="text-sm text-slate-500">Ucapkan Hanzi berikut dalam bahasa Mandarin</p>
-                  <h2 className="mt-3 font-serif text-6xl font-semibold text-emerald-950">{currentWord.hanzi}</h2>
-                  <p className="mt-2 text-lg text-[#b44b35]">{currentWord.pinyin}</p>
-                </>
               ) : mode === 'writing' ? (
                 <>
-                  <p className="text-sm text-slate-500">{writingMode === 'sentence' ? 'Susun blok menjadi kalimat yang benar' : 'Ingat dan tulis karakter dari Pinyin dan arti'}</p>
-                  {writingMode === 'sentence' ? (
+                  <p className="text-sm text-slate-500">{writingMode === 'word' ? 'Susun karakter menjadi Hanzi yang benar' : 'Ingat dan tulis karakter dari Pinyin dan arti'}</p>
+                  {writingMode === 'word' ? (
                     <>
                       <p className="mt-3 text-lg text-emerald-950">{currentWord.meaning} · {currentWord.pinyin}</p>
                       <div className="mt-5 flex min-h-14 flex-wrap justify-center gap-2 rounded-xl border border-dashed border-emerald-900/20 p-3">
@@ -526,7 +484,7 @@ export default function HskPractice({
                     </>
                   )}
                   <div className="mt-5 flex justify-center gap-2">
-                    <button type="button" onClick={() => { setWritingMode('sentence'); setAnswer(''); setPickedTileKeys([]) }} className={`rounded-full px-3 py-1.5 text-xs font-semibold ${writingMode === 'sentence' ? 'bg-emerald-900 text-white' : 'bg-slate-100 text-slate-600'}`}>Susun kalimat</button>
+                    <button type="button" onClick={() => { setWritingMode('word'); setAnswer(''); setPickedTileKeys([]) }} className={`rounded-full px-3 py-1.5 text-xs font-semibold ${writingMode === 'word' ? 'bg-emerald-900 text-white' : 'bg-slate-100 text-slate-600'}`}>Susun Hanzi</button>
                     <button type="button" onClick={() => { setWritingMode('hanzi'); setAnswer(''); setPickedTileKeys([]) }} className={`rounded-full px-3 py-1.5 text-xs font-semibold ${writingMode === 'hanzi' ? 'bg-emerald-900 text-white' : 'bg-slate-100 text-slate-600'}`}>Kuis Hanzi</button>
                   </div>
                 </>
@@ -539,9 +497,9 @@ export default function HskPractice({
                 </>
               ) : (
                 <>
-                  <p className="text-sm text-slate-500">{mode === 'matching' ? 'Pilih Pinyin yang sesuai' : 'Pilih arti yang sesuai'}</p>
+                  <p className="text-sm text-slate-500">Pilih arti yang sesuai</p>
                   <h2 className="mt-3 font-serif text-6xl font-semibold text-emerald-950">{currentWord.hanzi}</h2>
-                  <p className="mt-2 text-lg text-[#b44b35]">{currentWord.pinyin}</p>
+                  {mode !== 'matching' && <p className="mt-2 text-lg text-[#b44b35]">{currentWord.pinyin}</p>}
                   {mode === 'choice' && <p className="mt-2 text-xs text-slate-400">Cari arti Indonesia dari kata ini</p>}
                 </>
               )}
@@ -557,9 +515,7 @@ export default function HskPractice({
                     onClick={() => {
                       const expected = mode === 'grammar'
                         ? currentGrammarQuestion?.answer
-                        : mode === 'matching'
-                          ? currentWord?.pinyin
-                          : currentWord?.meaning
+                        : currentWord?.meaning
                       if (expected !== undefined) evaluateAnswer(option.value, expected)
                     }}
                     className={`w-full cursor-pointer rounded-xl border px-4 py-4 text-left text-sm font-semibold transition duration-150 active:scale-[0.99] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-800 motion-reduce:transform-none motion-reduce:transition-none disabled:cursor-not-allowed ${feedback ? option.isCorrect ? 'border-emerald-500 bg-emerald-50 text-emerald-950' : answer === option.value ? 'border-rose-400 bg-rose-50 text-rose-900' : 'border-slate-100 bg-slate-50 text-slate-400' : 'border-slate-200 bg-white hover:-translate-y-0.5 hover:border-emerald-700 hover:bg-emerald-50 hover:shadow-sm'}`}
@@ -570,18 +526,9 @@ export default function HskPractice({
               </div>
             )}
 
-            {mode === 'speaking' && (
-              <div className="text-center">
-                <button type="button" onClick={startSpeaking} disabled={Boolean(feedback)} className="rounded-full bg-[#b44b35] px-6 py-3 font-semibold text-white transition hover:bg-[#9d3e2b] disabled:opacity-50">
-                  🎙 Mulai bicara
-                </button>
-                {speechNotice && <p role="status" className="mt-3 text-sm text-slate-600">{speechNotice}</p>}
-              </div>
-            )}
-
             {mode === 'writing' && !feedback && (
               <div className="mt-5 text-center">
-                <button type="button" onClick={submitCurrentAnswer} disabled={writingMode === 'sentence' ? pickedTileKeys.length === 0 : !answer.trim()} className="rounded-full bg-emerald-900 px-6 py-3 font-semibold text-white transition hover:bg-emerald-800 disabled:cursor-not-allowed disabled:opacity-40">
+                <button type="button" onClick={submitCurrentAnswer} disabled={writingMode === 'word' ? pickedTileKeys.length === 0 : !answer.trim()} className="rounded-full bg-emerald-900 px-6 py-3 font-semibold text-white transition hover:bg-emerald-800 disabled:cursor-not-allowed disabled:opacity-40">
                   Periksa jawaban
                 </button>
               </div>
@@ -648,26 +595,32 @@ export default function HskPractice({
         <section className="mt-10">
           <div className="flex flex-wrap items-end justify-between gap-3">
             <div>
-              <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#b44b35]">Bank kosakata</p>
-              <h2 className="mt-1 font-serif text-2xl font-bold text-emerald-950">HSK {level} · kata untuk dipelajari</h2>
+              <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#b44b35]">Bank soal</p>
+              <h2 className="mt-1 font-serif text-2xl font-bold text-emerald-950">HSK {level} · soal kosakata level ini</h2>
             </div>
-            <span className="text-sm text-slate-500">{bankWords.length} kata</span>
+            <span className="text-sm text-slate-500">{bankWords.length} kosakata · {bankGrammarQuestions.length} grammar</span>
           </div>
           <label className="relative mt-4 block max-w-md">
-            <span className="sr-only">Cari kosakata HSK</span>
+            <span className="sr-only">Cari soal HSK</span>
             <input
               type="search"
               value={hskSearch}
-              onChange={(event) => setHskSearch(event.target.value)}
-              placeholder="Cari Hanzi, Pinyin, arti, atau kelas kata..."
+              onChange={(event) => {
+                setHskSearch(event.target.value)
+                setBankPage(0)
+              }}
+              placeholder="Cari Hanzi, Pinyin, arti, atau soal grammar..."
               className="w-full rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm outline-none focus:border-emerald-700"
             />
           </label>
           <div className="mt-4 grid gap-3 md:grid-cols-2 xl:grid-cols-3">
-            {bankWords.slice(0, 60).map((item) => (
+            {visibleBankWords.map((item, index) => (
               <article key={item.id} className="rounded-2xl border border-emerald-950/10 bg-white p-5 shadow-sm transition duration-200 hover:-translate-y-0.5 hover:border-emerald-700/40 hover:shadow-md motion-reduce:transform-none motion-reduce:transition-none">
                 <div className="flex items-start justify-between gap-3">
                   <div>
+                    <p className="text-xs font-bold uppercase tracking-wide text-slate-400">
+                      Soal {bankPage * BANK_PAGE_SIZE + index + 1} · Apa arti Hanzi ini?
+                    </p>
                     <h3 className="font-serif text-3xl font-semibold text-emerald-950">{item.hanzi}</h3>
                     <p className="mt-1 font-medium text-[#b44b35]">{item.pinyin}</p>
                   </div>
@@ -679,13 +632,52 @@ export default function HskPractice({
               </article>
             ))}
           </div>
-          {bankWords.length > 60 && (
-            <p className="mt-4 rounded-xl bg-slate-50 px-4 py-3 text-center text-xs text-slate-500">
-              Menampilkan 60 dari {bankWords.length} kata. Gunakan pencarian untuk membuka kata lain.
-            </p>
+          {bankPageCount > 1 && (
+            <nav aria-label={`Halaman bank soal HSK ${level}`} className="mt-5 flex flex-wrap items-center justify-center gap-3">
+              <button
+                type="button"
+                onClick={() => setBankPage((current) => Math.max(0, current - 1))}
+                disabled={bankPage === 0}
+                className="min-h-11 rounded-xl border border-slate-200 px-4 py-2 text-sm font-semibold text-emerald-950 hover:bg-emerald-50 disabled:cursor-not-allowed disabled:opacity-50"
+              >
+                Sebelumnya
+              </button>
+              <span className="text-sm text-slate-600">
+                Menampilkan {bankPage * BANK_PAGE_SIZE + 1} sampai {Math.min((bankPage + 1) * BANK_PAGE_SIZE, bankWords.length)} dari {bankWords.length}
+              </span>
+              <button
+                type="button"
+                onClick={() => setBankPage((current) => Math.min(bankPageCount - 1, current + 1))}
+                disabled={bankPage >= bankPageCount - 1}
+                className="min-h-11 rounded-xl border border-slate-200 px-4 py-2 text-sm font-semibold text-emerald-950 hover:bg-emerald-50 disabled:cursor-not-allowed disabled:opacity-50"
+              >
+                Selanjutnya
+              </button>
+            </nav>
           )}
           {bankWords.length === 0 && (
             <p className="mt-4 rounded-xl bg-slate-50 px-4 py-10 text-center text-sm text-slate-500">Tidak ada kosakata yang cocok.</p>
+          )}
+          {bankGrammarQuestions.length > 0 && (
+            <div className="mt-8">
+              <h3 className="font-serif text-xl font-bold text-emerald-950">Soal kalimat & grammar HSK {level}</h3>
+              <div className="mt-3 grid gap-3 md:grid-cols-2">
+                {bankGrammarQuestions.map((question, index) => (
+                  <article key={question.id} className="rounded-2xl border border-emerald-950/10 bg-white p-5">
+                    <p className="text-xs font-bold uppercase tracking-wide text-slate-400">Grammar {index + 1}</p>
+                    <h4 className="mt-2 font-serif text-xl font-semibold text-emerald-950">{question.sentence}</h4>
+                    <p className="mt-2 text-sm text-[#b44b35]">{question.pinyin}</p>
+                    <p className="mt-1 text-sm text-slate-600">{question.meaning}</p>
+                    <p className="mt-3 text-sm text-slate-700">Pilihan: {question.options.join(' · ')}</p>
+                    <details className="mt-3 text-sm text-emerald-900">
+                      <summary className="font-semibold">Lihat jawaban dan penjelasan</summary>
+                      <p className="mt-2 font-semibold">Jawaban: {question.answer}</p>
+                      <p className="mt-1">{question.explanation}</p>
+                    </details>
+                  </article>
+                ))}
+              </div>
+            </div>
           )}
         </section>
 

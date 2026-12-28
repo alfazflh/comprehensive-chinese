@@ -1,11 +1,10 @@
-import { HSK_GRAMMAR_QUESTIONS } from '@/lib/hsk-grammar'
+import { HSK_GRAMMAR_QUESTIONS, type HskGrammarQuestion } from '@/lib/hsk-grammar'
 import { HSK_VOCABULARY, type VocabularyItem } from '@/lib/mandarin-vocabulary'
 
 export type QuizMode =
   | 'mixed'
   | 'multiple-choice'
   | 'listening'
-  | 'speaking'
   | 'sentence-builder'
 
 type VocabularyQuestion = {
@@ -30,10 +29,6 @@ export type ListeningQuestion = VocabularyQuestion & {
   options: string[]
 }
 
-export type SpeakingQuestion = VocabularyQuestion & {
-  type: 'speaking'
-}
-
 export type SentenceBuilderQuestion = {
   id: string
   type: 'sentence-builder'
@@ -49,16 +44,17 @@ export type SentenceBuilderQuestion = {
 export type QuizQuestion =
   | MultipleChoiceQuestion
   | ListeningQuestion
-  | SpeakingQuestion
   | SentenceBuilderQuestion
 
-const QUESTION_TYPES = ['multiple-choice', 'listening', 'speaking'] as const
+const QUESTION_TYPES = ['multiple-choice', 'listening'] as const
 const GRAMMAR_ANSWER_PINYIN: Record<string, string> = {
   是: 'shì',
   叫: 'jiào',
   吗: 'ma',
   在: 'zài',
   学习: 'xuéxí',
+  旅游: 'lǚyóu',
+  希望: 'xīwàng',
   老师: 'lǎoshī',
   几: 'jǐ',
   不: 'bù',
@@ -157,27 +153,16 @@ function createVocabularyQuestion(
     }
   }
 
-  if (type === 'listening') {
-    const answerKind = sample(['meaning', 'hanzi'] as const, 1)[0]
-    const answerField = answerKind
-    return {
-      id: `${type}:${word.id}:${answerKind}`,
-      type,
-      word,
-      audioText: word.example || word.hanzi,
-      answerKind,
-      answer: word[answerField],
-      options: getOptions(words, word[answerField], answerField),
-      pinyin: word.pinyin,
-      meaning: word.meaning,
-    }
-  }
-
+  const answerKind = sample(['meaning', 'hanzi'] as const, 1)[0]
+  const answerField = answerKind
   return {
-    id: `${type}:${word.id}`,
+    id: `${type}:${word.id}:${answerKind}`,
     type,
     word,
-    answer: word.hanzi,
+    audioText: word.example || word.hanzi,
+    answerKind,
+    answer: word[answerField],
+    options: getOptions(words, word[answerField], answerField),
     pinyin: word.pinyin,
     meaning: word.meaning,
   }
@@ -206,6 +191,8 @@ export function generateQuiz(
   level: number,
   mode: QuizMode,
   count: number,
+  selectedWords?: readonly VocabularyItem[],
+  selectedSentences?: readonly HskGrammarQuestion[],
 ): QuizQuestion[] {
   if (!Number.isInteger(level) || level < 1 || level > 9) {
     throw new RangeError('Level HSK harus berupa bilangan bulat dari 1 sampai 9.')
@@ -224,30 +211,45 @@ export function generateQuiz(
   const sentences = HSK_GRAMMAR_QUESTIONS.filter((item) => item.hskLevel === level)
 
   if (mode === 'sentence-builder') {
-    if (count > sentences.length) {
-      throw new RangeError(`HSK ${level} hanya memiliki ${sentences.length} soal susun kalimat.`)
+    const questions = selectedSentences ?? sample(sentences, count)
+    if (count > sentences.length || questions.length !== count || questions.some((item) => item.hskLevel !== level)) {
+      throw new RangeError(`HSK ${level} tidak memiliki ${count} soal susun kalimat unik.`)
     }
-    return sample(sentences, count).map((question) => createSentenceQuestion(question.id))
+    return questions.map((question) => createSentenceQuestion(question.id))
   }
 
   if (mode === 'mixed') {
     const sentenceCount = Math.max(1, Math.floor(count / 4))
     const wordCount = count - sentenceCount
-    if (wordCount > words.length || sentenceCount > sentences.length) {
+    const vocabularyQuestions = selectedWords ?? sample(words, wordCount)
+    const grammarQuestions = selectedSentences ?? sample(sentences, sentenceCount)
+    if (
+      wordCount > words.length ||
+      sentenceCount > sentences.length ||
+      vocabularyQuestions.length !== wordCount ||
+      vocabularyQuestions.some((item) => item.hskLevel !== level) ||
+      grammarQuestions.length !== sentenceCount ||
+      grammarQuestions.some((item) => item.hskLevel !== level)
+    ) {
       throw new RangeError(`Data HSK ${level} tidak cukup untuk membuat ${count} soal unik.`)
     }
-    const wordQuestions = sample(words, wordCount).map((word, index) =>
+    const wordQuestions = vocabularyQuestions.map((word, index) =>
       createVocabularyQuestion(word, words, QUESTION_TYPES[index % QUESTION_TYPES.length]),
     )
-    const sentenceQuestions = sample(sentences, sentenceCount).map((question) =>
+    const sentenceQuestions = grammarQuestions.map((question) =>
       createSentenceQuestion(question.id),
     )
     return shuffle([...wordQuestions, ...sentenceQuestions])
   }
 
-  if (count > words.length) {
+  const vocabularyQuestions = selectedWords ?? sample(words, count)
+  if (
+    count > words.length ||
+    vocabularyQuestions.length !== count ||
+    vocabularyQuestions.some((item) => item.hskLevel !== level)
+  ) {
     throw new RangeError(`Data HSK ${level} tidak cukup untuk membuat ${count} soal unik.`)
   }
 
-  return sample(words, count).map((word) => createVocabularyQuestion(word, words, mode))
+  return vocabularyQuestions.map((word) => createVocabularyQuestion(word, words, mode))
 }
