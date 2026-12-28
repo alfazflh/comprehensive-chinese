@@ -15,6 +15,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Kartu Mandarin · Latihan HSK 3.0",
   description: "Belajar kosakata Mandarin dengan flashcard dan latihan interaktif HSK.",
+  icons: { icon: "/icon.svg" },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

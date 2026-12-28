@@ -13,6 +13,21 @@
   --font-mono: var(--font-geist-mono);
 }
 
+@layer base {
+  :where(a[href], button:enabled, select:enabled, summary, input[type="checkbox"]:enabled, input[type="radio"]:enabled) {
+    cursor: pointer;
+  }
+
+  :where(button:disabled, select:disabled, input:disabled, textarea:disabled) {
+    cursor: not-allowed;
+  }
+
+  :where(a[href], button, select, input, textarea):focus-visible {
+    outline: 2px solid #14532d;
+    outline-offset: 2px;
+  }
+}
+
 body {
   background: var(--background);
   color: var(--foreground);

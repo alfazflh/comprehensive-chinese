@@ -4,7 +4,9 @@ import Link from 'next/link'
 import { useMemo, useState } from 'react'
 import LogoutButton from '@/components/LogoutButton'
 import MandarinAudioButton from '@/components/MandarinAudioButton'
+import HskDrillSession from '@/components/HskDrillSession'
 import { supabaseBrowser } from '@/lib/supabase/client'
+import type { QuizMode } from '@/lib/quiz-generator'
 import {
   COMMON_CHINESE_CHARACTERS,
   HSK_VOCABULARY,
@@ -12,7 +14,7 @@ import {
 } from '@/lib/mandarin-vocabulary'
 import { HSK_GRAMMAR_QUESTIONS, type HskGrammarQuestion } from '@/lib/hsk-grammar'
 
-type PracticeMode = 'choice' | 'matching' | 'listening' | 'speaking' | 'writing' | 'grammar'
+type PracticeMode = 'choice' | 'matching' | 'listening' | 'speaking' | 'writing' | 'grammar' | QuizMode
 type WritingMode = 'sentence' | 'hanzi'
 type ProgressRecord = {
   score: number
@@ -63,6 +65,9 @@ const MODE_TITLES: Record<PracticeMode, string> = {
   speaking: 'Speaking',
   writing: 'Writing & Hanzi',
   grammar: 'Kalimat & Grammar',
+  mixed: 'Campuran',
+  'multiple-choice': 'Pilihan ganda',
+  'sentence-builder': 'Susun kalimat',
 }
 
 function shuffle<T,>(items: T[]): T[] {
@@ -118,6 +123,7 @@ export default function HskPractice({
   const [level, setLevel] = useState<1 | 2 | 3 | 4 | 5>(1)
   const [hskSearch, setHskSearch] = useState('')
   const [mode, setMode] = useState<PracticeMode>('choice')
+  const [showDynamicDrill, setShowDynamicDrill] = useState(false)
   const [writingMode, setWritingMode] = useState<WritingMode>('sentence')
   const [questions, setQuestions] = useState<VocabularyItem[]>([])
   const [grammarQuestions, setGrammarQuestions] = useState<HskGrammarQuestion[]>([])
@@ -376,7 +382,28 @@ export default function HskPractice({
           ))}
         </section>
 
-        {!isPracticing && !result && (
+        {!isPracticing && !result && !showDynamicDrill && (
+          <section className="mt-8 flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-emerald-950/10 bg-white p-5 shadow-sm">
+            <div>
+              <h2 className="font-serif text-xl font-bold text-emerald-950">Generator latihan dinamis</h2>
+              <p className="mt-1 text-sm text-slate-600">10 soal acak, termasuk listening, speaking, dan susun kalimat.</p>
+            </div>
+            <button type="button" onClick={() => setShowDynamicDrill(true)} className="min-h-11 rounded-xl bg-emerald-950 px-5 py-2.5 font-semibold text-white transition hover:bg-emerald-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-800">
+              Atur sesi
+            </button>
+          </section>
+        )}
+
+        {showDynamicDrill && !isPracticing && !result && (
+          <HskDrillSession
+            userId={userId}
+            initialLevel={level}
+            onClose={() => setShowDynamicDrill(false)}
+            onProgressSaved={(session) => setRecords((current) => [session, ...current])}
+          />
+        )}
+
+        {!isPracticing && !result && !showDynamicDrill && (
           <section className="mt-8 grid gap-8 lg:grid-cols-[1fr_320px]">
             <div className="rounded-3xl border border-emerald-950/10 bg-white p-5 shadow-sm sm:p-8">
               <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
