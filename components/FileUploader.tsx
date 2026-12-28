@@ -5,9 +5,10 @@
 
     type FileItem = {
     name: string
-    id: string
-    created_at: string
+    id: string | null
+    created_at: string | null
     }
+
 
     export default function FileUploader({ userId }: { userId: string }) {
     const [uploading, setUploading] = useState(false)
