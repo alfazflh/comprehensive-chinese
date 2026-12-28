@@ -10,8 +10,9 @@ import {
   HSK_VOCABULARY,
   type VocabularyItem,
 } from '@/lib/mandarin-vocabulary'
+import { HSK_GRAMMAR_QUESTIONS, type HskGrammarQuestion } from '@/lib/hsk-grammar'
 
-type PracticeMode = 'choice' | 'matching' | 'listening' | 'speaking' | 'writing'
+type PracticeMode = 'choice' | 'matching' | 'listening' | 'speaking' | 'writing' | 'grammar'
 type WritingMode = 'sentence' | 'hanzi'
 type ProgressRecord = {
   score: number
@@ -52,6 +53,7 @@ const MODE_DETAILS: { id: PracticeMode; title: string; description: string; icon
   { id: 'listening', title: 'Listening', description: 'Dengarkan kata lalu pilih maknanya.', icon: '听' },
   { id: 'speaking', title: 'Speaking', description: 'Ucapkan kata dan cek hasil pengenalan.', icon: '说' },
   { id: 'writing', title: 'Writing & Hanzi', description: 'Susun kalimat atau ingat karakter.', icon: '写' },
+  { id: 'grammar', title: 'Kalimat & Grammar', description: 'Lengkapi kalimat dan pahami polanya.', icon: '句' },
 ]
 
 const MODE_TITLES: Record<PracticeMode, string> = {
@@ -60,6 +62,7 @@ const MODE_TITLES: Record<PracticeMode, string> = {
   listening: 'Listening',
   speaking: 'Speaking',
   writing: 'Writing & Hanzi',
+  grammar: 'Kalimat & Grammar',
 }
 
 function shuffle<T,>(items: T[]): T[] {
@@ -117,6 +120,7 @@ export default function HskPractice({
   const [mode, setMode] = useState<PracticeMode>('choice')
   const [writingMode, setWritingMode] = useState<WritingMode>('sentence')
   const [questions, setQuestions] = useState<VocabularyItem[]>([])
+  const [grammarQuestions, setGrammarQuestions] = useState<HskGrammarQuestion[]>([])
   const [questionIndex, setQuestionIndex] = useState(0)
   const [score, setScore] = useState(0)
   const [hearts, setHearts] = useState(3)
@@ -132,6 +136,7 @@ export default function HskPractice({
   const [speechNotice, setSpeechNotice] = useState('')
 
   const currentWord = questions[questionIndex]
+  const currentGrammarQuestion = grammarQuestions[questionIndex]
   const bankWords = HSK_VOCABULARY.filter((item) => {
     if (item.hskLevel !== level) return false
     const query = hskSearch.trim().toLocaleLowerCase()
@@ -139,20 +144,35 @@ export default function HskPractice({
     return `${item.hanzi} ${item.pinyin} ${item.meaning} ${item.partOfSpeech}`.toLocaleLowerCase().includes(query)
   })
   const options = useMemo(() => {
-    if (!currentWord) return []
+    if (!currentWord || mode === 'grammar') return []
     const otherOptions = HSK_VOCABULARY
       .filter((item) => item.id !== currentWord.id)
       .filter((item) => mode === 'matching' ? item.pinyin !== currentWord.pinyin : item.meaning !== currentWord.meaning)
       .slice(0, 3)
     return shuffle([...otherOptions, currentWord])
   }, [currentWord, mode])
+  const answerOptions = mode === 'grammar' && currentGrammarQuestion
+    ? currentGrammarQuestion.options.map((label) => ({
+        id: label,
+        label,
+        value: label,
+        isCorrect: label === currentGrammarQuestion.answer,
+      }))
+    : options.map((option) => ({
+        id: option.id,
+        label: mode === 'matching' ? option.pinyin : option.meaning,
+        value: mode === 'matching' ? option.pinyin : option.meaning,
+        isCorrect: mode === 'matching'
+          ? option.pinyin === currentWord?.pinyin
+          : option.meaning === currentWord?.meaning,
+      }))
   const streak = calculateStreak(records)
   const totalXp = records.reduce((total, record) => total + record.xp, 0)
   const averageScore = records.length
     ? Math.round(records.reduce((total, record) => total + record.score, 0) / records.length)
     : 0
   const correctAnswers = score
-  const questionCount = questions.length
+  const questionCount = mode === 'grammar' ? grammarQuestions.length : questions.length
   const progressPercent = questionCount ? Math.round((questionIndex / questionCount) * 100) : 0
 
   const unusedTiles = useMemo(
@@ -201,9 +221,15 @@ export default function HskPractice({
 
   const startPractice = (selectedMode: PracticeMode) => {
     const levelWords = HSK_VOCABULARY.filter((item) => item.hskLevel === level)
-    const newQuestions = shuffle(levelWords).slice(0, 5)
+    const newQuestions = selectedMode === 'grammar' ? [] : shuffle(levelWords).slice(0, 5)
+    const newGrammarQuestions = selectedMode === 'grammar'
+      ? shuffle(HSK_GRAMMAR_QUESTIONS.filter((item) => item.hskLevel === level))
+          .slice(0, 5)
+          .map((item) => ({ ...item, options: shuffle(item.options) }))
+      : []
     setMode(selectedMode)
     setQuestions(newQuestions)
+    setGrammarQuestions(newGrammarQuestions)
     setQuestionIndex(0)
     setScore(0)
     setHearts(3)
@@ -223,7 +249,7 @@ export default function HskPractice({
   }
 
   const evaluateAnswer = (submitted: string, expected: string, accuracy?: number) => {
-    if (feedback || !currentWord) return
+    if (feedback || (!currentWord && !currentGrammarQuestion)) return
     const correct = accuracy === undefined
       ? submitted.trim().toLocaleLowerCase() === expected.trim().toLocaleLowerCase()
       : accuracy >= 0.7
@@ -384,7 +410,7 @@ export default function HskPractice({
                     type="button"
                     key={practiceMode.id}
                     onClick={() => startPractice(practiceMode.id)}
-                    className={`rounded-2xl border p-4 text-left transition hover:-translate-y-0.5 hover:border-emerald-700/40 hover:shadow-md ${mode === practiceMode.id ? 'border-emerald-800 bg-emerald-50/60' : 'border-slate-200 bg-white'}`}
+                    className={`cursor-pointer rounded-2xl border p-4 text-left transition duration-200 hover:-translate-y-1 hover:border-emerald-700/50 hover:bg-emerald-50/50 hover:shadow-md active:translate-y-0 active:scale-[0.99] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-800 motion-reduce:transform-none motion-reduce:transition-none ${mode === practiceMode.id ? 'border-emerald-800 bg-emerald-50/60' : 'border-slate-200 bg-white'}`}
                   >
                     <span className="grid size-10 place-items-center rounded-xl bg-emerald-900 font-serif text-xl text-white">{practiceMode.icon}</span>
                     <span className="mt-3 block font-bold text-emerald-950">{practiceMode.title}</span>
@@ -418,7 +444,7 @@ export default function HskPractice({
           </section>
         )}
 
-        {isPracticing && currentWord && (
+        {isPracticing && (currentWord || currentGrammarQuestion) && (
           <section className="mx-auto mt-8 max-w-3xl rounded-3xl border border-emerald-950/10 bg-white p-5 shadow-sm sm:p-8">
             <div className="flex items-center justify-between gap-4">
               <div>
@@ -438,6 +464,7 @@ export default function HskPractice({
                 <>
                   <p className="text-sm text-slate-500">Dengarkan lalu pilih arti yang cocok</p>
                   <MandarinAudioButton text={currentWord.hanzi} className="mx-auto mt-5 rounded-2xl bg-emerald-900 px-7 py-4 text-base font-semibold text-white hover:bg-emerald-800" />
+                  <p className="mt-3 text-lg text-[#b44b35]">{currentWord.pinyin}</p>
                 </>
               ) : mode === 'speaking' ? (
                 <>
@@ -476,25 +503,41 @@ export default function HskPractice({
                     <button type="button" onClick={() => { setWritingMode('hanzi'); setAnswer(''); setPickedTileKeys([]) }} className={`rounded-full px-3 py-1.5 text-xs font-semibold ${writingMode === 'hanzi' ? 'bg-emerald-900 text-white' : 'bg-slate-100 text-slate-600'}`}>Kuis Hanzi</button>
                   </div>
                 </>
+              ) : mode === 'grammar' && currentGrammarQuestion ? (
+                <>
+                  <p className="text-sm font-semibold text-slate-500">Lengkapi bagian kosong dengan pilihan yang tepat</p>
+                  <h2 className="mt-4 font-serif text-3xl font-semibold leading-relaxed text-emerald-950 sm:text-4xl">{currentGrammarQuestion.sentence}</h2>
+                  <p className="mt-3 text-lg text-[#b44b35]">{currentGrammarQuestion.pinyin}</p>
+                  <p className="mt-3 text-sm text-slate-600">{currentGrammarQuestion.meaning}</p>
+                </>
               ) : (
                 <>
                   <p className="text-sm text-slate-500">{mode === 'matching' ? 'Pilih Pinyin yang sesuai' : 'Pilih arti yang sesuai'}</p>
                   <h2 className="mt-3 font-serif text-6xl font-semibold text-emerald-950">{currentWord.hanzi}</h2>
+                  <p className="mt-2 text-lg text-[#b44b35]">{currentWord.pinyin}</p>
                   {mode === 'choice' && <p className="mt-2 text-xs text-slate-400">Cari arti Indonesia dari kata ini</p>}
                 </>
               )}
             </div>
 
-            {(mode === 'choice' || mode === 'matching' || mode === 'listening') && !feedback && (
+            {(mode === 'choice' || mode === 'matching' || mode === 'listening' || mode === 'grammar') && (
               <div className="grid gap-3 sm:grid-cols-2">
-                {options.map((option) => (
+                {answerOptions.map((option) => (
                   <button
                     key={option.id}
                     type="button"
-                    onClick={() => evaluateAnswer(mode === 'matching' ? option.pinyin : option.meaning, mode === 'matching' ? currentWord.pinyin : currentWord.meaning)}
-                    className="rounded-xl border border-slate-200 bg-white px-4 py-3 text-left text-sm font-medium transition hover:border-emerald-700 hover:bg-emerald-50"
+                    disabled={Boolean(feedback)}
+                    onClick={() => {
+                      const expected = mode === 'grammar'
+                        ? currentGrammarQuestion?.answer
+                        : mode === 'matching'
+                          ? currentWord?.pinyin
+                          : currentWord?.meaning
+                      if (expected !== undefined) evaluateAnswer(option.value, expected)
+                    }}
+                    className={`w-full cursor-pointer rounded-xl border px-4 py-4 text-left text-sm font-semibold transition duration-150 active:scale-[0.99] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-800 motion-reduce:transform-none motion-reduce:transition-none disabled:cursor-not-allowed ${feedback ? option.isCorrect ? 'border-emerald-500 bg-emerald-50 text-emerald-950' : answer === option.value ? 'border-rose-400 bg-rose-50 text-rose-900' : 'border-slate-100 bg-slate-50 text-slate-400' : 'border-slate-200 bg-white hover:-translate-y-0.5 hover:border-emerald-700 hover:bg-emerald-50 hover:shadow-sm'}`}
                   >
-                    {mode === 'matching' ? option.pinyin : option.meaning}
+                    {option.label}
                   </button>
                 ))}
               </div>
@@ -521,6 +564,13 @@ export default function HskPractice({
               <div className={`mt-6 rounded-2xl p-4 ${feedback.correct ? 'bg-emerald-50 text-emerald-900' : 'bg-rose-50 text-rose-900'}`} role="status">
                 <p className="font-bold">{feedback.correct ? 'Benar! +10 XP' : 'Belum tepat'}</p>
                 <p className="mt-1 text-sm">{feedback.message}</p>
+                {mode === 'grammar' && currentGrammarQuestion && (
+                  <div className="mt-4 border-t border-emerald-900/10 pt-4">
+                    <p className="font-serif text-xl font-semibold">{currentGrammarQuestion.sentence.replace('___', currentGrammarQuestion.answer)}</p>
+                    <p className="mt-1 text-sm">{currentGrammarQuestion.explanation}</p>
+                    <MandarinAudioButton text={currentGrammarQuestion.sentence.replace('___', currentGrammarQuestion.answer)} className="mt-3 rounded-xl bg-white px-4 py-2 text-sm font-semibold text-emerald-900 hover:bg-emerald-100" />
+                  </div>
+                )}
                 <button type="button" onClick={advance} className="mt-4 rounded-full bg-emerald-900 px-5 py-2.5 text-sm font-semibold text-white hover:bg-emerald-800">
                   {hearts <= 0 || questionIndex >= questionCount - 1 ? 'Lihat hasil' : 'Lanjut →'}
                 </button>
@@ -557,7 +607,7 @@ export default function HskPractice({
           </div>
           <div className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-4 xl:grid-cols-5">
             {COMMON_CHINESE_CHARACTERS.map((character) => (
-              <article key={character.rank} className="rounded-2xl border border-emerald-950/10 bg-white p-4 text-center shadow-sm">
+              <article key={character.rank} className="rounded-2xl border border-emerald-950/10 bg-white p-4 text-center shadow-sm transition duration-200 hover:-translate-y-0.5 hover:border-emerald-700/40 hover:shadow-md motion-reduce:transform-none motion-reduce:transition-none">
                 <span className="block text-xs font-bold text-slate-400">#{character.rank}</span>
                 <p className="mt-2 font-serif text-4xl text-emerald-950">{character.hanzi}</p>
                 <p className="mt-2 text-xs font-medium text-[#b44b35]">{character.pinyin}</p>
@@ -588,7 +638,7 @@ export default function HskPractice({
           </label>
           <div className="mt-4 grid gap-3 md:grid-cols-2 xl:grid-cols-3">
             {bankWords.slice(0, 60).map((item) => (
-              <article key={item.id} className="rounded-2xl border border-emerald-950/10 bg-white p-5 shadow-sm">
+              <article key={item.id} className="rounded-2xl border border-emerald-950/10 bg-white p-5 shadow-sm transition duration-200 hover:-translate-y-0.5 hover:border-emerald-700/40 hover:shadow-md motion-reduce:transform-none motion-reduce:transition-none">
                 <div className="flex items-start justify-between gap-3">
                   <div>
                     <h3 className="font-serif text-3xl font-semibold text-emerald-950">{item.hanzi}</h3>
