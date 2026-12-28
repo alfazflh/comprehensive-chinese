@@ -1,27 +1,35 @@
     import { redirect } from 'next/navigation'
     import { supabaseServer } from '@/lib/supabase/server'
-    import FileUploader from '@/components/FileUploader'
-    import LogoutButton from '@/components/LogoutButton'
+    import HskPractice from '@/components/HskPractice'
 
     export const instant = false
 
     export default async function DashboardPage() {
-    const supabase = await supabaseServer()
-    const { data: { user } } = await supabase.auth.getUser()
+     const supabase = await supabaseServer()
+     const { data: { user } } = await supabase.auth.getUser()
 
-    if (!user) redirect('/login')
+     if (!user) redirect('/login')
 
-    return (
-        <main className="max-w-xl mx-auto mt-12 p-6 space-y-6">
-        <div className="flex justify-between items-center border-b pb-4">
-            <div>
-            <h1 className="text-xl font-bold">Dashboard</h1>
-            <p className="text-sm text-gray-500">{user.email}</p>
-            </div>
-            <LogoutButton />
-        </div>
+     const { data, error } = await supabase
+       .from('user_progress')
+       .select('score, xp, completed_at, hsk_level, lesson_topic')
+       .eq('user_id', user.id)
+       .order('completed_at', { ascending: false })
 
-        <FileUploader userId={user.id} />
-        </main>
-    )
+     const progress = (data ?? []).map((row) => ({
+       score: Number(row.score),
+       xp: Number(row.xp),
+       completed_at: String(row.completed_at),
+       hsk_level: Number(row.hsk_level),
+       lesson_topic: String(row.lesson_topic),
+     }))
+
+     return (
+       <HskPractice
+         userId={user.id}
+         email={user.email ?? ''}
+         initialProgress={progress}
+         progressError={error?.message ?? null}
+       />
+     )
     }
