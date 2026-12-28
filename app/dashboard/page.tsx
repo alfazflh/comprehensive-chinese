@@ -3,6 +3,8 @@
     import FileUploader from '@/components/FileUploader'
     import LogoutButton from '@/components/LogoutButton'
 
+    export const instant = false
+
     export default async function DashboardPage() {
     const supabase = await supabaseServer()
     const { data: { user } } = await supabase.auth.getUser()
