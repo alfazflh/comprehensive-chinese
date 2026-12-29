@@ -2,7 +2,7 @@
 
 import { useRef, useState } from 'react'
 import { useLanguage } from '@/components/LanguageProvider'
-import type { TranslationKey } from '@/lib/i18n'
+import type { Language, TranslationKey } from '@/lib/i18n'
 import { supabaseBrowser } from '@/lib/supabase/client'
 import { HSK_GRAMMAR_QUESTIONS } from '@/lib/hsk-grammar'
 import {
@@ -34,6 +34,13 @@ const MODE_OPTIONS: { value: QuizMode; titleKey: TranslationKey; descriptionKey:
 const AVAILABLE_LEVELS: Set<number> = new Set(
   HSK_VOCABULARY.flatMap((item) => item.hskLevel === null ? [] : [item.hskLevel]),
 )
+const HSK_MEANING_ID = new Map(
+  HSK_VOCABULARY.map((item) => [item.meaning, item.meaning_id ?? item.meaning]),
+)
+
+function localizeMeaning(meaning: string, language: Language) {
+  return language === 'id' ? HSK_MEANING_ID.get(meaning) ?? meaning : meaning
+}
 
 function normalizeAnswer(value: string) {
   return value
@@ -215,9 +222,18 @@ export default function HskDrillSession({
     window.speechSynthesis.speak(utterance)
   }
 
+  const optionsUseMeaning = question?.type === 'multiple-choice'
+    ? question.direction === 'hanzi-meaning'
+    : question?.type === 'listening' && question.answerKind === 'meaning'
   const answerOptions = question?.type === 'multiple-choice' || question?.type === 'listening'
-    ? question.options
+    ? question.options.map((value) => ({
+        value,
+        label: optionsUseMeaning ? localizeMeaning(value, language) : value,
+      }))
     : []
+  const feedbackAnswer = feedback && optionsUseMeaning
+    ? localizeMeaning(feedback.expected, language)
+    : feedback?.expected
   const selectedTileText = question?.type === 'sentence-builder'
     ? pickedTiles.map((index) => question.tiles[index]).join('')
     : ''
@@ -346,7 +362,9 @@ export default function HskDrillSession({
                       ? t('drill.promptPinyin')
                       : t('drill.promptMeaning')}
                 </p>
-                <h3 className="mt-3 font-serif text-4xl font-semibold text-emerald-950 sm:text-5xl">{question.prompt}</h3>
+                <h3 className="mt-3 font-serif text-4xl font-semibold text-emerald-950 sm:text-5xl">
+                  {question.direction === 'meaning-hanzi' ? localizeMeaning(question.prompt, language) : question.prompt}
+                </h3>
                 <p className="mt-2 text-lg text-[#b44b35]">{question.pinyin}</p>
               </>
             )}
@@ -367,7 +385,7 @@ export default function HskDrillSession({
               <>
                 <p className="text-sm text-slate-500">{t('drill.sentencePrompt')}</p>
                 <p className="mt-3 text-lg text-[#b44b35]">{question.promptPinyin}</p>
-                <p className="mt-1 text-sm text-slate-600">{question.meaning}</p>
+                <p className="mt-1 text-sm text-slate-600">{localizeMeaning(question.meaning, language)}</p>
                 <div className="mt-5 flex min-h-14 flex-wrap justify-center gap-2 rounded-xl border border-dashed border-emerald-900/25 p-3">
                   {pickedTiles.length === 0 && <span className="self-center text-sm text-slate-500">{t('drill.chooseCharacters')}</span>}
                   {pickedTiles.map((tileIndex) => (
@@ -390,17 +408,17 @@ export default function HskDrillSession({
           {answerOptions.length > 0 && (
             <div className="grid gap-3 sm:grid-cols-2">
               {answerOptions.map((option) => {
-                const isCorrectOption = option === question.answer
-                const isSelectedWrong = feedback?.submitted === option && !feedback.correct
+                const isCorrectOption = option.value === question.answer
+                const isSelectedWrong = feedback?.submitted === option.value && !feedback.correct
                 return (
                   <button
                     type="button"
-                    key={option}
+                    key={option.value}
                     disabled={Boolean(feedback)}
-                    onClick={() => submitAnswer(option)}
+                    onClick={() => submitAnswer(option.value)}
                     className={`min-h-12 cursor-pointer rounded-xl border px-4 py-3 text-left font-semibold transition hover:-translate-y-0.5 hover:border-emerald-700 hover:bg-emerald-50 hover:shadow-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-800 motion-reduce:transform-none motion-reduce:transition-none disabled:cursor-not-allowed ${feedback ? isCorrectOption ? 'border-emerald-500 bg-emerald-50 text-emerald-950' : isSelectedWrong ? 'border-rose-400 bg-rose-50 text-rose-900' : 'border-slate-100 bg-slate-50 text-slate-400' : 'border-slate-200 bg-white'}`}
                   >
-                    {option}
+                    {option.label}
                   </button>
                 )
               })}
@@ -418,8 +436,8 @@ export default function HskDrillSession({
               <p className="font-bold">{feedback.correct ? t('drill.answerCorrect', { xp: 10 + (streak > 1 ? 5 : 0) }) : t('drill.notCorrect')}</p>
               <p className="mt-1 text-sm">
                 {feedback.correct
-                  ? `${question.pinyin} · ${question.meaning}`
-                  : t('drill.correctAnswer', { answer: feedback.expected })}
+                  ? `${question.pinyin} · ${localizeMeaning(question.meaning, language)}`
+                  : t('drill.correctAnswer', { answer: feedbackAnswer ?? feedback.expected })}
               </p>
               {question.type === 'sentence-builder' && <p className="mt-2 text-sm">{question.explanation}</p>}
               <button type="button" onClick={advance} className="mt-4 min-h-11 rounded-xl bg-emerald-950 px-5 py-2.5 font-semibold text-white hover:bg-emerald-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-800">

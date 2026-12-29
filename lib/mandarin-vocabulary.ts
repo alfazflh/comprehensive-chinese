@@ -1,3 +1,5 @@
+import type { Language } from '@/lib/i18n'
+
 export type HskLevel = 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9
 
 export type VocabularyItem = {
@@ -5,6 +7,7 @@ export type VocabularyItem = {
   hanzi: string
   pinyin: string
   meaning: string
+  meaning_id?: string
   partOfSpeech: string
   example: string
   sentenceTokens: string[]
@@ -28,6 +31,14 @@ export type CommonChineseCharacter = {
   hanzi: string
   pinyin: string
   meaning: string
+  meaning_id?: string
+}
+
+export function getLocalizedMeaning(
+  item: { meaning: string; meaning_id?: string },
+  language: Language,
+) {
+  return language === 'id' ? item.meaning_id || item.meaning : item.meaning
 }
 
 export const COMMON_CHINESE_CHARACTERS =

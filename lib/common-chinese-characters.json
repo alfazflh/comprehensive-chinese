@@ -3,600 +3,700 @@
     "rank": 1,
     "hanzi": "的",
     "pinyin": "de",
-    "meaning": "(possessive particle), of / really and truly / aim, clear"
+    "meaning": "(possessive particle), of / really and truly / aim, clear",
+    "meaning_id": "(partikel posesif), dari / sungguh dan sungguh / bertujuan, jelas"
   },
   {
     "rank": 2,
     "hanzi": "⼀",
     "pinyin": "yī",
-    "meaning": "/ yì ／yí one / single / a(n)"
+    "meaning": "/ yì ／yí one / single / a(n)",
+    "meaning_id": "/ yì ／yí satu / tunggal / sebuah, suatu"
   },
   {
     "rank": 3,
     "hanzi": "是",
     "pinyin": "shì",
-    "meaning": "is, are, am, yes to be"
+    "meaning": "is, are, am, yes to be",
+    "meaning_id": "adalah, adalah, saya, ya menjadi"
   },
   {
     "rank": 4,
     "hanzi": "不",
     "pinyin": "bù",
-    "meaning": "(negative prefix) no, not"
+    "meaning": "(negative prefix) no, not",
+    "meaning_id": "(awalan negatif) tidak, tidak"
   },
   {
     "rank": 5,
     "hanzi": "了",
     "pinyin": "le／liǎo",
-    "meaning": "know, to understand, to know"
+    "meaning": "know, to understand, to know",
+    "meaning_id": "mengetahui, memahami, mengetahui"
   },
   {
     "rank": 6,
     "hanzi": "⼈",
     "pinyin": "rén",
-    "meaning": "man, person, people"
+    "meaning": "man, person, people",
+    "meaning_id": "manusia, orang, orang"
   },
   {
     "rank": 7,
     "hanzi": "我",
     "pinyin": "wǒ",
-    "meaning": "I, me, myself"
+    "meaning": "I, me, myself",
+    "meaning_id": "aku, aku, diriku sendiri"
   },
   {
     "rank": 8,
     "hanzi": "在",
     "pinyin": "zài",
-    "meaning": "(located) at, in, exist"
+    "meaning": "(located) at, in, exist",
+    "meaning_id": "(terletak) di, di, ada"
   },
   {
     "rank": 9,
     "hanzi": "有",
     "pinyin": "yǒu",
-    "meaning": "to have, there is, there are, to exist, to be"
+    "meaning": "to have, there is, there are, to exist, to be",
+    "meaning_id": "memiliki, ada, ada, ada, ada"
   },
   {
     "rank": 10,
     "hanzi": "他",
     "pinyin": "tā",
-    "meaning": "he, him"
+    "meaning": "he, him",
+    "meaning_id": "dia, dia"
   },
   {
     "rank": 11,
     "hanzi": "这",
     "pinyin": "zhè",
-    "meaning": "this/ these"
+    "meaning": "this/ these",
+    "meaning_id": "ini/ ini"
   },
   {
     "rank": 12,
     "hanzi": "为",
     "pinyin": "wéi",
-    "meaning": "/ wèi act as, take…to be, to be, to do, to serve as, to become / because of, for, to"
+    "meaning": "/ wèi act as, take…to be, to be, to do, to serve as, to become / because of, for, to",
+    "meaning_id": "/ kami bertindak sebagai, mengambil…menjadi, menjadi, melakukan, melayani sebagai, menjadi / karena, untuk, untuk"
   },
   {
     "rank": 13,
     "hanzi": "之",
     "pinyin": "zhī",
-    "meaning": "him, her, it"
+    "meaning": "him, her, it",
+    "meaning_id": "dia, dia, itu"
   },
   {
     "rank": 14,
     "hanzi": "⼤",
     "pinyin": "dà",
-    "meaning": "big, huge, large, major, great, wide, deep, oldest, eldest / doctor"
+    "meaning": "big, huge, large, major, great, wide, deep, oldest, eldest / doctor",
+    "meaning_id": "besar, besar, besar, mayor, hebat, lebar, dalam, tertua, tertua / dokter"
   },
   {
     "rank": 15,
     "hanzi": "来",
     "pinyin": "lái",
-    "meaning": "to come"
+    "meaning": "to come",
+    "meaning_id": "untuk datang"
   },
   {
     "rank": 16,
     "hanzi": "以",
     "pinyin": "yǐ",
-    "meaning": "to use, take, according to, because of, in order to"
+    "meaning": "to use, take, according to, because of, in order to",
+    "meaning_id": "untuk menggunakan, mengambil, menurut, karena, untuk"
   },
   {
     "rank": 17,
     "hanzi": "个",
     "pinyin": "gè",
-    "meaning": "(a measure word), individual"
+    "meaning": "(a measure word), individual",
+    "meaning_id": "(kata ukuran), individu"
   },
   {
     "rank": 18,
     "hanzi": "中",
     "pinyin": "zhōng",
-    "meaning": "within, among, in, middle, center, while (doing something), during"
+    "meaning": "within, among, in, middle, center, while (doing something), during",
+    "meaning_id": "di dalam, di antara, di, tengah, tengah, saat (melakukan sesuatu), selama"
   },
   {
     "rank": 19,
     "hanzi": "上",
     "pinyin": "shàng",
-    "meaning": "above, on, over, top, (go) up, last, previous"
+    "meaning": "above, on, over, top, (go) up, last, previous",
+    "meaning_id": "di atas, di, di atas, atas, (naik), terakhir, sebelumnya"
   },
   {
     "rank": 20,
     "hanzi": "们",
     "pinyin": "men",
-    "meaning": "(plural marker for pronouns and a few animate nouns)"
+    "meaning": "(plural marker for pronouns and a few animate nouns)",
+    "meaning_id": "(penanda jamak untuk kata ganti dan beberapa kata benda bernyawa)"
   },
   {
     "rank": 21,
     "hanzi": "到",
     "pinyin": "dào",
-    "meaning": "to (a place), until (a time), up to, to go, to arrive"
+    "meaning": "to (a place), until (a time), up to, to go, to arrive",
+    "meaning_id": "ke (suatu tempat), sampai (suatu waktu), sampai, pergi, tiba"
   },
   {
     "rank": 22,
     "hanzi": "说",
     "pinyin": "shuō",
-    "meaning": "to speak, to say"
+    "meaning": "to speak, to say",
+    "meaning_id": "untuk berbicara, untuk mengatakan"
   },
   {
     "rank": 23,
     "hanzi": "国",
     "pinyin": "guó",
-    "meaning": "country, state, nation"
+    "meaning": "country, state, nation",
+    "meaning_id": "negara, negara bagian, bangsa"
   },
   {
     "rank": 24,
     "hanzi": "和",
     "pinyin": "hé",
-    "meaning": "/ huò and, together, with, peace / harmony"
+    "meaning": "/ huò and, together, with, peace / harmony",
+    "meaning_id": "/ huò dan, bersama-sama, dengan, kedamaian / harmoni"
   },
   {
     "rank": 25,
     "hanzi": "地",
     "pinyin": "dì",
-    "meaning": "/ de earth, ground, field, place, land / -ly"
+    "meaning": "/ de earth, ground, field, place, land / -ly",
+    "meaning_id": "/ de bumi, tanah, ladang, tempat, tanah / -ly"
   },
   {
     "rank": 26,
     "hanzi": "也",
     "pinyin": "yě",
-    "meaning": "too, also, as well"
+    "meaning": "too, also, as well",
+    "meaning_id": "juga, juga, juga"
   },
   {
     "rank": 27,
     "hanzi": "⼦",
     "pinyin": "zǐ",
-    "meaning": "child, son"
+    "meaning": "child, son",
+    "meaning_id": "anak, nak"
   },
   {
     "rank": 28,
     "hanzi": "时",
     "pinyin": "shí",
-    "meaning": "time, when, hour, period, season"
+    "meaning": "time, when, hour, period, season",
+    "meaning_id": "waktu, kapan, jam, periode, musim"
   },
   {
     "rank": 29,
     "hanzi": "道",
     "pinyin": "dào",
-    "meaning": "Tao (of Taoism), a measure word, to say, to speak, to talk"
+    "meaning": "Tao (of Taoism), a measure word, to say, to speak, to talk",
+    "meaning_id": "Tao (dari Taoisme), kata ukur, mengatakan, berbicara, berbicara"
   },
   {
     "rank": 30,
     "hanzi": "出",
     "pinyin": "chū",
-    "meaning": "to go out, to come out, to occur, to produce, to go beyond, to rise, to occur"
+    "meaning": "to go out, to come out, to occur, to produce, to go beyond, to rise, to occur",
+    "meaning_id": "untuk keluar, keluar, terjadi, menghasilkan, melampaui, bangkit, terjadi"
   },
   {
     "rank": 31,
     "hanzi": "⽽",
     "pinyin": "ér",
-    "meaning": "of state), (shows contrast)"
+    "meaning": "of state), (shows contrast)",
+    "meaning_id": "negara bagian), (menunjukkan kontras)"
   },
   {
     "rank": 32,
     "hanzi": "要",
     "pinyin": "yào",
-    "meaning": "/ yāo vital, to want, to be going to, must / demand, ask, request"
+    "meaning": "/ yāo vital, to want, to be going to, must / demand, ask, request",
+    "meaning_id": "/ yāo vital, menginginkan, pergi, harus / menuntut, meminta, meminta"
   },
   {
     "rank": 33,
     "hanzi": "于",
     "pinyin": "yú",
-    "meaning": "at, in, in regard to"
+    "meaning": "at, in, in regard to",
+    "meaning_id": "di, di, sehubungan dengan"
   },
   {
     "rank": 34,
     "hanzi": "就",
     "pinyin": "jiù",
-    "meaning": "at once, then, right away, only, just"
+    "meaning": "at once, then, right away, only, just",
+    "meaning_id": "sekaligus, kemudian, segera, hanya saja"
   },
   {
     "rank": 35,
     "hanzi": "下",
     "pinyin": "xià",
-    "meaning": "below, under, (go) down, next (as opposed to previous/last)"
+    "meaning": "below, under, (go) down, next (as opposed to previous/last)",
+    "meaning_id": "di bawah, di bawah, (turun), berikutnya (sebagai lawan dari sebelumnya/terakhir)"
   },
   {
     "rank": 36,
     "hanzi": "得",
     "pinyin": "dé",
-    "meaning": "/ de / děi obtain, get, gain, to have to, must, ought to, to need to"
+    "meaning": "/ de / děi obtain, get, gain, to have to, must, ought to, to need to",
+    "meaning_id": "/ de / děi memperoleh, memperoleh, memperoleh, harus, harus, harus, perlu"
   },
   {
     "rank": 37,
     "hanzi": "可",
     "pinyin": "kě",
-    "meaning": "can, may, able to, certain(ly), (particle used for emphasis)"
+    "meaning": "can, may, able to, certain(ly), (particle used for emphasis)",
+    "meaning_id": "bisa, mungkin, mampu, pasti(ly), (partikel digunakan untuk penekanan)"
   },
   {
     "rank": 38,
     "hanzi": "你",
     "pinyin": "nǐ",
-    "meaning": "you"
+    "meaning": "you",
+    "meaning_id": "kamu"
   },
   {
     "rank": 39,
     "hanzi": "年",
     "pinyin": "nián",
-    "meaning": "year"
+    "meaning": "year",
+    "meaning_id": "tahun"
   },
   {
     "rank": 40,
     "hanzi": "⽣",
     "pinyin": "shēng",
-    "meaning": "to be born, to give birth, life, to grow"
+    "meaning": "to be born, to give birth, life, to grow",
+    "meaning_id": "dilahirkan, melahirkan, hidup, tumbuh"
   },
   {
     "rank": 41,
     "hanzi": "⾃",
     "pinyin": "zì",
-    "meaning": "from, self, oneself, since"
+    "meaning": "from, self, oneself, since",
+    "meaning_id": "dari, diri sendiri, diri sendiri, sejak itu"
   },
   {
     "rank": 42,
     "hanzi": "会",
     "pinyin": "huì",
-    "meaning": "can, able, meet, meeting, society, union, party"
+    "meaning": "can, able, meet, meeting, society, union, party",
+    "meaning_id": "bisa, mampu, bertemu, rapat, masyarakat, serikat pekerja, pesta"
   },
   {
     "rank": 43,
     "hanzi": "那",
     "pinyin": "nà",
-    "meaning": "that, those"
+    "meaning": "that, those",
+    "meaning_id": "itu, itu"
   },
   {
     "rank": 44,
     "hanzi": "后",
     "pinyin": "hòu",
-    "meaning": "back, behind, rear, afterwards, after, later"
+    "meaning": "back, behind, rear, afterwards, after, later",
+    "meaning_id": "kembali, di belakang, belakang, setelah itu, setelah, nanti"
   },
   {
     "rank": 45,
     "hanzi": "能",
     "pinyin": "néng",
-    "meaning": "can, may, capable, energy, able"
+    "meaning": "can, may, capable, energy, able",
+    "meaning_id": "bisa, mungkin, mampu, energi, mampu"
   },
   {
     "rank": 46,
     "hanzi": "对",
     "pinyin": "duì",
-    "meaning": "answer, to reply, to direct (towards something), right"
+    "meaning": "answer, to reply, to direct (towards something), right",
+    "meaning_id": "menjawab, membalas, mengarahkan (menuju sesuatu), benar"
   },
   {
     "rank": 47,
     "hanzi": "着",
     "pinyin": "verb",
-    "meaning": "particle marking a continuing progress/state zhāo／zháo"
+    "meaning": "particle marking a continuing progress/state zhāo／zháo",
+    "meaning_id": "partikel yang menandai kemajuan berkelanjutan/keadaan zhāo／zháo"
   },
   {
     "rank": 48,
     "hanzi": "事",
     "pinyin": "shì",
-    "meaning": "matter, thing, item, work, affair"
+    "meaning": "matter, thing, item, work, affair",
+    "meaning_id": "materi, benda, barang, pekerjaan, perselingkuhan"
   },
   {
     "rank": 49,
     "hanzi": "其",
     "pinyin": "qí",
-    "meaning": "his, her, its, theirs, that, such, it (refers to something preceding it)"
+    "meaning": "his, her, its, theirs, that, such, it (refers to something preceding it)",
+    "meaning_id": "miliknya, dia, itu, milik mereka, itu, itu (mengacu pada sesuatu yang mendahuluinya)"
   },
   {
     "rank": 50,
     "hanzi": "⾥",
     "pinyin": "lǐ",
-    "meaning": "within, inside"
+    "meaning": "within, inside",
+    "meaning_id": "di dalam, di dalam"
   },
   {
     "rank": 51,
     "hanzi": "所",
     "pinyin": "suǒ",
-    "meaning": "actually，place"
+    "meaning": "actually，place",
+    "meaning_id": "sebenarnya, tempat"
   },
   {
     "rank": 52,
     "hanzi": "去",
     "pinyin": "qù",
-    "meaning": "to go, to leave, to depart"
+    "meaning": "to go, to leave, to depart",
+    "meaning_id": "pergi, pergi, berangkat"
   },
   {
     "rank": 53,
     "hanzi": "⾏",
     "pinyin": "háng",
-    "meaning": "/ xíng to do, to travel, temporary, to walk, to go, will do / behavior, conduct"
+    "meaning": "/ xíng to do, to travel, temporary, to walk, to go, will do / behavior, conduct",
+    "meaning_id": "/ xíng melakukan, bepergian, sementara, berjalan, pergi, akan melakukan / berperilaku, berperilaku"
   },
   {
     "rank": 54,
     "hanzi": "过",
     "pinyin": "guò",
-    "meaning": "(surname)"
+    "meaning": "(surname)",
+    "meaning_id": "(nama keluarga)"
   },
   {
     "rank": 55,
     "hanzi": "家",
     "pinyin": "jiā",
-    "meaning": "home, family, a person engaged in a certain art or profession"
+    "meaning": "home, family, a person engaged in a certain art or profession",
+    "meaning_id": "rumah, keluarga, seseorang yang terlibat dalam seni atau profesi tertentu"
   },
   {
     "rank": 56,
     "hanzi": "⼗",
     "pinyin": "shí",
-    "meaning": "ten"
+    "meaning": "ten",
+    "meaning_id": "sepuluh"
   },
   {
     "rank": 57,
     "hanzi": "⽤",
     "pinyin": "yòng",
-    "meaning": "to use"
+    "meaning": "to use",
+    "meaning_id": "untuk digunakan"
   },
   {
     "rank": 58,
     "hanzi": "发",
     "pinyin": "fā／fà",
-    "meaning": "to send out, to show (one‘s feeling), to issue, to develop / hair"
+    "meaning": "to send out, to show (one‘s feeling), to issue, to develop / hair",
+    "meaning_id": "mengutus, memperlihatkan (perasaan seseorang), mengeluarkan, mengembangkan / menata rambut"
   },
   {
     "rank": 59,
     "hanzi": "天",
     "pinyin": "tiān",
-    "meaning": "day, sky, heaven"
+    "meaning": "day, sky, heaven",
+    "meaning_id": "hari, langit, surga"
   },
   {
     "rank": 60,
     "hanzi": "如",
     "pinyin": "rú",
-    "meaning": "as (if), such as"
+    "meaning": "as (if), such as",
+    "meaning_id": "sebagai (jika), seperti"
   },
   {
     "rank": 61,
     "hanzi": "然",
     "pinyin": "rán",
-    "meaning": "correct, right, so, thus, like this, -ly"
+    "meaning": "correct, right, so, thus, like this, -ly",
+    "meaning_id": "benar, benar, jadi, jadi, seperti ini, -ly"
   },
   {
     "rank": 62,
     "hanzi": "作",
     "pinyin": "zuò",
-    "meaning": "to regard as, to take (somebody) for, to do, to make"
+    "meaning": "to regard as, to take (somebody) for, to do, to make",
+    "meaning_id": "menganggap sebagai, mengambil (seseorang) untuk, melakukan, membuat"
   },
   {
     "rank": 63,
     "hanzi": "⽅",
     "pinyin": "fāng",
-    "meaning": "square, quadrilateral, direction, just"
+    "meaning": "square, quadrilateral, direction, just",
+    "meaning_id": "persegi, segi empat, arah, adil"
   },
   {
     "rank": 64,
     "hanzi": "成",
     "pinyin": "chéng",
-    "meaning": "finish, complete, accomplish, become, turn into, win, succeed"
+    "meaning": "finish, complete, accomplish, become, turn into, win, succeed",
+    "meaning_id": "menyelesaikan, menyelesaikan, mencapai, menjadi, berubah menjadi, menang, berhasil"
   },
   {
     "rank": 65,
     "hanzi": "者",
     "pinyin": "zhě",
-    "meaning": "-ist, -er (person), person (who does something)"
+    "meaning": "-ist, -er (person), person (who does something)",
+    "meaning_id": "-ist, -er (orang), orang (yang melakukan sesuatu)"
   },
   {
     "rank": 66,
     "hanzi": "多",
     "pinyin": "duō",
-    "meaning": "many, much, a lot of, numerous, multi-"
+    "meaning": "many, much, a lot of, numerous, multi-",
+    "meaning_id": "banyak, banyak, banyak, banyak, banyak"
   },
   {
     "rank": 67,
     "hanzi": "⽇",
     "pinyin": "rì",
-    "meaning": "day, sun, date, day of the month"
+    "meaning": "day, sun, date, day of the month",
+    "meaning_id": "hari, matahari, tanggal, hari dalam sebulan"
   },
   {
     "rank": 68,
     "hanzi": "都",
     "pinyin": "dōu",
-    "meaning": "all, both (if two things are involved), entirely (due to)each, even, already"
+    "meaning": "all, both (if two things are involved), entirely (due to)each, even, already",
+    "meaning_id": "semua, keduanya (jika ada dua hal yang terlibat), seluruhnya (karena) masing-masing, bahkan sudah"
   },
   {
     "rank": 69,
     "hanzi": "三",
     "pinyin": "sān",
-    "meaning": "three"
+    "meaning": "three",
+    "meaning_id": "tiga"
   },
   {
     "rank": 70,
     "hanzi": "⼩",
     "pinyin": "xiǎo",
-    "meaning": "small, tiny, few, young"
+    "meaning": "small, tiny, few, young",
+    "meaning_id": "kecil, kecil, sedikit, muda"
   },
   {
     "rank": 71,
     "hanzi": "军",
     "pinyin": "jūn",
-    "meaning": "army, military, arms"
+    "meaning": "army, military, arms",
+    "meaning_id": "tentara, militer, senjata"
   },
   {
     "rank": 72,
     "hanzi": "⼆",
     "pinyin": "èr",
-    "meaning": "two"
+    "meaning": "two",
+    "meaning_id": "dua"
   },
   {
     "rank": 73,
     "hanzi": "⽆",
     "pinyin": "wú",
-    "meaning": "-less, not to have, no, none, not, to lack, un-"
+    "meaning": "-less, not to have, no, none, not, to lack, un-",
+    "meaning_id": "-kurang, tidak memiliki, tidak, tidak ada, tidak, kekurangan, tidak-"
   },
   {
     "rank": 74,
     "hanzi": "同",
     "pinyin": "tóng",
-    "meaning": "like, same, similar, together, alike, with"
+    "meaning": "like, same, similar, together, alike, with",
+    "meaning_id": "seperti, sama, serupa, bersama-sama, serupa, dengan"
   },
   {
     "rank": 75,
     "hanzi": "么",
     "pinyin": "me",
-    "meaning": "(interrog. suff.)"
+    "meaning": "(interrog. suff.)",
+    "meaning_id": "(interogasi. suff.)"
   },
   {
     "rank": 76,
     "hanzi": "经",
     "pinyin": "jīng",
-    "meaning": "classics, sacred book, pass through, to undergo, scripture"
+    "meaning": "classics, sacred book, pass through, to undergo, scripture",
+    "meaning_id": "klasik, kitab suci, melewati, menjalani, kitab suci"
   },
   {
     "rank": 77,
     "hanzi": "法",
     "pinyin": "fǎ",
-    "meaning": "law, method, way, Buddhist teaching"
+    "meaning": "law, method, way, Buddhist teaching",
+    "meaning_id": "hukum, metode, cara, ajaran Buddha"
   },
   {
     "rank": 78,
     "hanzi": "当",
     "pinyin": "dāng",
-    "meaning": "/ dàng equal, same, obstruct, just at (a time or place), on the spot, right, just at / at or in the very same…, suitable, adequate, fitting, proper, replace, represent"
+    "meaning": "/ dàng equal, same, obstruct, just at (a time or place), on the spot, right, just at / at or in the very same…, suitable, adequate, fitting, proper, replace, represent",
+    "meaning_id": "/ dàng sama, sama, menghalangi, tepat di (waktu atau tempat), di tempat, tepat, tepat di / di atau di tempat yang sama…, cocok, memadai, pas, pantas, menggantikan, mewakili"
   },
   {
     "rank": 79,
     "hanzi": "起",
     "pinyin": "qǐ",
-    "meaning": "qǐ：to rise, to raise, to get up"
+    "meaning": "qǐ：to rise, to raise, to get up",
+    "meaning_id": "qǐ：bangkit, angkat, bangun"
   },
   {
     "rank": 80,
     "hanzi": "与",
     "pinyin": "yú",
-    "meaning": "/ yǔ / yù (interrog. part.) / and, to give, together with / take part in"
+    "meaning": "/ yǔ / yù (interrog. part.) / and, to give, together with / take part in",
+    "meaning_id": "/ yǔ / yù (interog. part.) / dan, memberi, bersama dengan / mengambil bagian dalam"
   },
   {
     "rank": 81,
     "hanzi": "好",
     "pinyin": "hǎo",
-    "meaning": "/ hào good, well / be fond of"
+    "meaning": "/ hào good, well / be fond of",
+    "meaning_id": "/ hào bagus, baiklah / sukai"
   },
   {
     "rank": 82,
     "hanzi": "看",
     "pinyin": "kān",
-    "meaning": "/ kàn to look at"
+    "meaning": "/ kàn to look at",
+    "meaning_id": "/ kan untuk melihat"
   },
   {
     "rank": 83,
     "hanzi": "学",
     "pinyin": "xué",
-    "meaning": "learn, study, science, -ology"
+    "meaning": "learn, study, science, -ology",
+    "meaning_id": "belajar, belajar, sains, -ologi"
   },
   {
     "rank": 84,
     "hanzi": "进",
     "pinyin": "jìn",
-    "meaning": "advance, enter, to come in"
+    "meaning": "advance, enter, to come in",
+    "meaning_id": "maju, masuk, masuk"
   },
   {
     "rank": 85,
     "hanzi": "种",
     "pinyin": "zhǒng",
-    "meaning": "/ zhòng kind, type, race (of people), seed, type / to grow, to plant"
+    "meaning": "/ zhòng kind, type, race (of people), seed, type / to grow, to plant",
+    "meaning_id": "/ zhòng jenis, jenis, ras (manusia), benih, jenis / tumbuh, menanam"
   },
   {
     "rank": 86,
     "hanzi": "将",
     "pinyin": "jiāng",
-    "meaning": "/ jiàng (will, shall, future tense), ready, prepared, to get, to use / a general"
+    "meaning": "/ jiàng (will, shall, future tense), ready, prepared, to get, to use / a general",
+    "meaning_id": "/ jiàng (akan, akan, masa depan), siap, bersiap, mendapatkan, menggunakan / umum"
   },
   {
     "rank": 87,
     "hanzi": "还",
     "pinyin": "hái",
-    "meaning": "/ huán return"
+    "meaning": "/ huán return",
+    "meaning_id": "/ huan kembali"
   },
   {
     "rank": 88,
     "hanzi": "分",
     "pinyin": "fēn",
-    "meaning": "/ fèn part"
+    "meaning": "/ fèn part",
+    "meaning_id": "/ bagian fen"
   },
   {
     "rank": 89,
     "hanzi": "此",
     "pinyin": "cǐ",
-    "meaning": "this, these"
+    "meaning": "this, these",
+    "meaning_id": "ini, ini"
   },
   {
     "rank": 90,
     "hanzi": "⼼",
     "pinyin": "xīn",
-    "meaning": "heart, mind"
+    "meaning": "heart, mind",
+    "meaning_id": "hati, pikiran"
   },
   {
     "rank": 91,
     "hanzi": "前",
     "pinyin": "qián",
-    "meaning": "before, in front, ago, former, previous, earlier, front"
+    "meaning": "before, in front, ago, former, previous, earlier, front",
+    "meaning_id": "sebelumnya, di depan, lalu, dahulu, sebelumnya, tadi, depan"
   },
   {
     "rank": 92,
     "hanzi": "⾯",
     "pinyin": "miàn",
-    "meaning": "face, side, surface, aspect, top, face, flour, noodles"
+    "meaning": "face, side, surface, aspect, top, face, flour, noodles",
+    "meaning_id": "muka, samping, permukaan, aspek, atas, muka, tepung, mie"
   },
   {
     "rank": 93,
     "hanzi": "⼜",
     "pinyin": "yòu",
-    "meaning": "(once) again, also, both… and…, again"
+    "meaning": "(once) again, also, both… and…, again",
+    "meaning_id": "(sekali) lagi, juga, keduanya… dan…, lagi"
   },
   {
     "rank": 94,
     "hanzi": "定",
     "pinyin": "dìng",
-    "meaning": "to set, to fix, to determine, to decide, to order"
+    "meaning": "to set, to fix, to determine, to decide, to order",
+    "meaning_id": "mengatur, memperbaiki, menentukan, memutuskan, memesan"
   },
   {
     "rank": 95,
     "hanzi": "见",
     "pinyin": "jiàn / xiàn",
-    "meaning": "to see, to meet, to appear (to be something), to interview / appear"
+    "meaning": "to see, to meet, to appear (to be something), to interview / appear",
+    "meaning_id": "melihat, bertemu, tampil (menjadi sesuatu), mewawancarai/muncul"
   },
   {
     "rank": 96,
     "hanzi": "只",
     "pinyin": "zhī／zhǐ",
-    "meaning": "only, just, but, measure word for one of a pair"
+    "meaning": "only, just, but, measure word for one of a pair",
+    "meaning_id": "hanya, hanya, tetapi, mengukur kata untuk salah satu pasangan"
   },
   {
     "rank": 97,
     "hanzi": "主",
     "pinyin": "zhǔ",
-    "meaning": "to own, to host, master, lord, primary"
+    "meaning": "to own, to host, master, lord, primary",
+    "meaning_id": "untuk memiliki, menjadi tuan rumah, menguasai, tuan, utama"
   },
   {
     "rank": 98,
     "hanzi": "没",
     "pinyin": "méi／mò",
-    "meaning": "(negative prefix for verbs), have not, not / sink, disappear"
+    "meaning": "(negative prefix for verbs), have not, not / sink, disappear",
+    "meaning_id": "(awalan negatif untuk kata kerja), belum, belum/tenggelam, hilang"
   },
   {
     "rank": 99,
     "hanzi": "公",
     "pinyin": "gōng",
-    "meaning": "just, honorable (designation), public, common"
+    "meaning": "just, honorable (designation), public, common",
+    "meaning_id": "adil, terhormat (sebutan), umum, umum"
   },
   {
     "rank": 100,
     "hanzi": "从",
     "pinyin": "cóng",
-    "meaning": "from, since, obey, observe, follow"
+    "meaning": "from, since, obey, observe, follow",
+    "meaning_id": "dari, sejak, taat, amati, ikuti"
   }
 ]

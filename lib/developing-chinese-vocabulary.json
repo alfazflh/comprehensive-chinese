@@ -10,7 +10,8 @@
     "lesson": 1,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/RWwab2rIkoz0mexbNzrcu93ynue"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/RWwab2rIkoz0mexbNzrcu93ynue",
+    "meaning_id": "kamu"
   },
   {
     "id": "imported-1-好",
@@ -23,7 +24,8 @@
     "lesson": 1,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/MRYQb8zCHozTuYxJb9ycdlwunbe"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/MRYQb8zCHozTuYxJb9ycdlwunbe",
+    "meaning_id": "baik / baik"
   },
   {
     "id": "imported-2-您",
@@ -36,7 +38,8 @@
     "lesson": 1,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/N1AOb5lr0odLKlxKStTcOgfqnje"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/N1AOb5lr0odLKlxKStTcOgfqnje",
+    "meaning_id": "kamu (sopan)"
   },
   {
     "id": "imported-3-零",
@@ -49,7 +52,8 @@
     "lesson": 1,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/TRRNbYWoVotIp7xb1qwcYWQJnES"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/TRRNbYWoVotIp7xb1qwcYWQJnES",
+    "meaning_id": "nol"
   },
   {
     "id": "imported-4-一",
@@ -62,7 +66,8 @@
     "lesson": 1,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/OquKbKEH9om7aKxfjZVc8aKpnNb"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/OquKbKEH9om7aKxfjZVc8aKpnNb",
+    "meaning_id": "satu"
   },
   {
     "id": "imported-5-二",
@@ -75,7 +80,8 @@
     "lesson": 1,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/MhwlbD4AUoWIvQx1fi5cu8ihnUb"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/MhwlbD4AUoWIvQx1fi5cu8ihnUb",
+    "meaning_id": "dua"
   },
   {
     "id": "imported-6-三",
@@ -88,7 +94,8 @@
     "lesson": 1,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/ROYHbeMlloXoyix1biOcwwzknPd"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/ROYHbeMlloXoyix1biOcwwzknPd",
+    "meaning_id": "tiga"
   },
   {
     "id": "imported-7-四",
@@ -101,7 +108,8 @@
     "lesson": 1,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/XpxDbycphojJqKx7ZqscYRtFnWf"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/XpxDbycphojJqKx7ZqscYRtFnWf",
+    "meaning_id": "empat"
   },
   {
     "id": "imported-8-五",
@@ -114,7 +122,8 @@
     "lesson": 1,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/C08bbPlOqoCEp2xc754cGdsRned"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/C08bbPlOqoCEp2xc754cGdsRned",
+    "meaning_id": "lima"
   },
   {
     "id": "imported-9-六",
@@ -127,7 +136,8 @@
     "lesson": 1,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/QBVJbpPRWoRqsWxjevucBiOsnWb"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/QBVJbpPRWoRqsWxjevucBiOsnWb",
+    "meaning_id": "enam"
   },
   {
     "id": "imported-10-七",
@@ -140,7 +150,8 @@
     "lesson": 1,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/HOh8b7OpZogL3Qxfd5YcsPBPnac"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/HOh8b7OpZogL3Qxfd5YcsPBPnac",
+    "meaning_id": "tujuh"
   },
   {
     "id": "imported-11-八",
@@ -153,7 +164,8 @@
     "lesson": 1,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/YjY7b5vpuo0ERAxYaV2cikZYnVe"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/YjY7b5vpuo0ERAxYaV2cikZYnVe",
+    "meaning_id": "delapan"
   },
   {
     "id": "imported-12-九",
@@ -166,7 +178,8 @@
     "lesson": 1,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/HCfIbbk5eoKQyuxZZq0cYZ1BnWh"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/HCfIbbk5eoKQyuxZZq0cYZ1BnWh",
+    "meaning_id": "sembilan"
   },
   {
     "id": "imported-13-十",
@@ -179,7 +192,8 @@
     "lesson": 1,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/GLYKbIua2oFNyzxiMBWc8JwRnDf"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/GLYKbIua2oFNyzxiMBWc8JwRnDf",
+    "meaning_id": "sepuluh"
   },
   {
     "id": "imported-14-马丁",
@@ -192,7 +206,8 @@
     "lesson": 1,
     "properNoun": true,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/QUm9bIq0ioX36ZxbczYcNfvpnMt"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/QUm9bIq0ioX36ZxbczYcNfvpnMt",
+    "meaning_id": "Martin (nama)"
   },
   {
     "id": "imported-15-林娜",
@@ -205,7 +220,8 @@
     "lesson": 1,
     "properNoun": true,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/PDr4bjCopoOT7QxknOjciBz2nTe"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/PDr4bjCopoOT7QxknOjciBz2nTe",
+    "meaning_id": "Lin Na (nama)"
   },
   {
     "id": "imported-16-早上",
@@ -218,7 +234,8 @@
     "lesson": 2,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/InpubUIfHofsaexbnj7cH6pmnFf"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/InpubUIfHofsaexbnj7cH6pmnFf",
+    "meaning_id": "pagi"
   },
   {
     "id": "imported-17-早上好",
@@ -231,7 +248,8 @@
     "lesson": 2,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/VE4gbVeWJonxy1x6tVxcwv2Rnec"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/VE4gbVeWJonxy1x6tVxcwv2Rnec",
+    "meaning_id": "selamat pagi"
   },
   {
     "id": "imported-18-是",
@@ -244,7 +262,8 @@
     "lesson": 2,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/MMyObhOEsoHDjKxHLMKcq2LUn7v"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/MMyObhOEsoHDjKxHLMKcq2LUn7v",
+    "meaning_id": "menjadi (adalah)"
   },
   {
     "id": "imported-19-哪",
@@ -257,7 +276,8 @@
     "lesson": 2,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/EmhBbTFkfoQ0uQxWG9PchFURnid"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/EmhBbTFkfoQ0uQxWG9PchFURnid",
+    "meaning_id": "yang"
   },
   {
     "id": "imported-20-国",
@@ -270,7 +290,8 @@
     "lesson": 2,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/KfCwbKORooTGN0xnEnycgXzBnTc"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/KfCwbKORooTGN0xnEnycgXzBnTc",
+    "meaning_id": "negara"
   },
   {
     "id": "imported-21-人",
@@ -283,7 +304,8 @@
     "lesson": 2,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/X3uQb4MnVor4HvxrhaCczS43n5b"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/X3uQb4MnVor4HvxrhaCczS43n5b",
+    "meaning_id": "orang / orang"
   },
   {
     "id": "imported-22-我",
@@ -296,7 +318,8 @@
     "lesson": 2,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Oh2MbmHRao0nbhxyW5xcZcmbnGc"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Oh2MbmHRao0nbhxyW5xcZcmbnGc",
+    "meaning_id": "I / saya"
   },
   {
     "id": "imported-23-呢",
@@ -309,7 +332,8 @@
     "lesson": 2,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/B5Txb1lKboZnGQxM1epcl3finSh"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/B5Txb1lKboZnGQxM1epcl3finSh",
+    "meaning_id": "(partikel kalimat)"
   },
   {
     "id": "imported-24-他",
@@ -322,7 +346,8 @@
     "lesson": 2,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/BvNNbhFqIopL7pxrQZ8cZAAFnYf"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/BvNNbhFqIopL7pxrQZ8cZAAFnYf",
+    "meaning_id": "dia / dia"
   },
   {
     "id": "imported-25-美国",
@@ -335,7 +360,8 @@
     "lesson": 2,
     "properNoun": true,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Oa6zbKZvioVCY3xxSrycqVssn3f"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Oa6zbKZvioVCY3xxSrycqVssn3f",
+    "meaning_id": "Amerika / AS"
   },
   {
     "id": "imported-26-韩国",
@@ -348,7 +374,8 @@
     "lesson": 2,
     "properNoun": true,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/ZWSybYTYaopEcnxWSpScmBf5nyg"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/ZWSybYTYaopEcnxWSpScmBf5nyg",
+    "meaning_id": "Korea (Korea Selatan)"
   },
   {
     "id": "imported-27-日本",
@@ -361,7 +388,8 @@
     "lesson": 2,
     "properNoun": true,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/LZl5b3VWyoLE6FxFcDyc34jmnEg"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/LZl5b3VWyoLE6FxFcDyc34jmnEg",
+    "meaning_id": "Jepang"
   },
   {
     "id": "imported-28-崔浩",
@@ -374,7 +402,8 @@
     "lesson": 2,
     "properNoun": true,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/EbGaboInSoOiIDxxnTgcasYinQb"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/EbGaboInSoOiIDxxnTgcasYinQb",
+    "meaning_id": "Cui Hao (nama)"
   },
   {
     "id": "imported-29-请问",
@@ -387,7 +416,8 @@
     "lesson": 3,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Qp5dbTbfuoapRYxRD0ec5knQn2f"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Qp5dbTbfuoapRYxRD0ec5knQn2f",
+    "meaning_id": "bolehkah saya bertanya/permisi"
   },
   {
     "id": "imported-30-请",
@@ -400,7 +430,8 @@
     "lesson": 3,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/RCbMbGiNkof55txi8JjcXEevnTc"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/RCbMbGiNkof55txi8JjcXEevnTc",
+    "meaning_id": "tolong"
   },
   {
     "id": "imported-31-问",
@@ -413,7 +444,8 @@
     "lesson": 3,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Wqqtb3grsoEGjGxhwwxcqS53nXd"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Wqqtb3grsoEGjGxhwwxcqS53nXd",
+    "meaning_id": "untuk bertanya"
   },
   {
     "id": "imported-32-叫",
@@ -426,7 +458,8 @@
     "lesson": 3,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/NV2xbc5HEonW3UxtHGpc7jdRnhe"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/NV2xbc5HEonW3UxtHGpc7jdRnhe",
+    "meaning_id": "untuk dipanggil/diberi nama"
   },
   {
     "id": "imported-33-什么",
@@ -439,7 +472,8 @@
     "lesson": 3,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/OdaYbnSNfoJgDaxxeS0cSGMMnhg"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/OdaYbnSNfoJgDaxxeS0cSGMMnhg",
+    "meaning_id": "apa"
   },
   {
     "id": "imported-34-名字",
@@ -452,7 +486,8 @@
     "lesson": 3,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Wk2zbTMVbowrxHxwiCQcN2CvnSe"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Wk2zbTMVbowrxHxwiCQcN2CvnSe",
+    "meaning_id": "nama"
   },
   {
     "id": "imported-35-姓",
@@ -465,7 +500,8 @@
     "lesson": 3,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/DKInbkcqWoXYLLxUrwlcaB3qnUb"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/DKInbkcqWoXYLLxUrwlcaB3qnUb",
+    "meaning_id": "nama keluarga / nama keluarga"
   },
   {
     "id": "imported-36-认识",
@@ -478,7 +514,8 @@
     "lesson": 3,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/LVhsbkMzloDiq4xggKmc8tOUnpf"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/LVhsbkMzloDiq4xggKmc8tOUnpf",
+    "meaning_id": "untuk mengetahui (seseorang)"
   },
   {
     "id": "imported-37-很",
@@ -491,7 +528,8 @@
     "lesson": 3,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/PtfAbY014ocL49xnBBWc84pJnAh"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/PtfAbY014ocL49xnBBWc84pJnAh",
+    "meaning_id": "sangat"
   },
   {
     "id": "imported-38-高兴",
@@ -504,7 +542,8 @@
     "lesson": 3,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/TaTXbPZUFoekVAxLmTxclbU2nue"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/TaTXbPZUFoekVAxLmTxclbU2nue",
+    "meaning_id": "senang / senang"
   },
   {
     "id": "imported-39-也",
@@ -517,7 +556,8 @@
     "lesson": 3,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/H6Fbb3ooZoQaHhxFvmCcIhkDnfb"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/H6Fbb3ooZoQaHhxFvmCcIhkDnfb",
+    "meaning_id": "juga"
   },
   {
     "id": "imported-40-老师",
@@ -530,7 +570,8 @@
     "lesson": 3,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/B32WbMmfUoNuabxKYTMcnhAanWd"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/B32WbMmfUoNuabxKYTMcnhAanWd",
+    "meaning_id": "guru"
   },
   {
     "id": "imported-41-贵姓",
@@ -543,7 +584,8 @@
     "lesson": 3,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/SUNNbGQWZoZ8XWx5szZcoMPInLf"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/SUNNbGQWZoZ8XWx5szZcoMPInLf",
+    "meaning_id": "bolehkah saya menanyakan nama keluarga Anda"
   },
   {
     "id": "imported-42-留学生",
@@ -556,7 +598,8 @@
     "lesson": 4,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Go2BbGi1AokWKWxMXyRcYTdMnEf"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Go2BbGi1AokWKWxMXyRcYTdMnEf",
+    "meaning_id": "pelajar internasional"
   },
   {
     "id": "imported-43-她",
@@ -569,7 +612,8 @@
     "lesson": 4,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/XwqebYQjJoSkb9xnaKTcsdkfnBg"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/XwqebYQjJoSkb9xnaKTcsdkfnBg",
+    "meaning_id": "dia / dia"
   },
   {
     "id": "imported-44-学习",
@@ -582,7 +626,8 @@
     "lesson": 4,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/MqaPbrImaoiBMkxsWcEcfI8Znid"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/MqaPbrImaoiBMkxsWcEcfI8Znid",
+    "meaning_id": "untuk belajar"
   },
   {
     "id": "imported-45-他们",
@@ -595,7 +640,8 @@
     "lesson": 4,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/IwObbEoUkorAbox9Bp6cfVtAnjf"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/IwObbEoUkorAbox9Bp6cfVtAnjf",
+    "meaning_id": "mereka / mereka"
   },
   {
     "id": "imported-46-们",
@@ -608,7 +654,8 @@
     "lesson": 4,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/L3Pqbpbg9oEGoCxrR4KcfUQkn7b"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/L3Pqbpbg9oEGoCxrR4KcfUQkn7b",
+    "meaning_id": "(akhiran jamak)"
   },
   {
     "id": "imported-47-一起",
@@ -621,7 +668,8 @@
     "lesson": 4,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/FQ8NbV0ncolJ4pxu0B7cGiccnOj"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/FQ8NbV0ncolJ4pxu0B7cGiccnOj",
+    "meaning_id": "bersama-sama"
   },
   {
     "id": "imported-48-上课",
@@ -634,7 +682,8 @@
     "lesson": 4,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/QCc7bcJS5okCMUxXCKicpbnFn2e"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/QCc7bcJS5okCMUxXCKicpbnFn2e",
+    "meaning_id": "untuk memiliki kelas"
   },
   {
     "id": "imported-49-说",
@@ -647,7 +696,8 @@
     "lesson": 4,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/KJolbEsBoo1uxbxFshWcxgxfnkf"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/KJolbEsBoo1uxbxFshWcxgxfnkf",
+    "meaning_id": "untuk berbicara / mengatakan"
   },
   {
     "id": "imported-50-吧",
@@ -660,7 +710,8 @@
     "lesson": 4,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/SdTRbeukEolCOexWWLgc3wgPnzc"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/SdTRbeukEolCOexWWLgc3wgPnzc",
+    "meaning_id": "(partikel saran)"
   },
   {
     "id": "imported-51-不",
@@ -673,7 +724,8 @@
     "lesson": 4,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/CW9RbVBK2o2beRxY28IcOMA9nNb"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/CW9RbVBK2o2beRxY28IcOMA9nNb",
+    "meaning_id": "tidak / tidak"
   },
   {
     "id": "imported-52-谁",
@@ -686,7 +738,8 @@
     "lesson": 4,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/XQLQbroRBoMjM7xylfncc3ypnte"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/XQLQbroRBoMjM7xylfncc3ypnte",
+    "meaning_id": "siapa"
   },
   {
     "id": "imported-53-同学",
@@ -699,7 +752,8 @@
     "lesson": 4,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/HWNrb9VJSoM2DQxglWccURy3nzh"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/HWNrb9VJSoM2DQxglWccURy3nzh",
+    "meaning_id": "teman sekelas"
   },
   {
     "id": "imported-54-汉语",
@@ -712,7 +766,8 @@
     "lesson": 4,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Gh9WbAdGjoMAdNxHgaFcEKSAnrb"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Gh9WbAdGjoMAdNxHgaFcEKSAnrb",
+    "meaning_id": "Cina (bahasa)"
   },
   {
     "id": "imported-55-英语",
@@ -725,7 +780,8 @@
     "lesson": 4,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Cxszb6bddo7V27xzXO9cL53KnXd"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Cxszb6bddo7V27xzXO9cL53KnXd",
+    "meaning_id": "Inggris (bahasa)"
   },
   {
     "id": "imported-56-法语",
@@ -738,7 +794,8 @@
     "lesson": 4,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/UVnnb5BNoocHffxSk7gcgedVnFc"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/UVnnb5BNoocHffxSk7gcgedVnFc",
+    "meaning_id": "Perancis (bahasa)"
   },
   {
     "id": "imported-57-家",
@@ -751,7 +808,8 @@
     "lesson": 5,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/ByxCbiclgoBscexCs8vcOVtpnDd"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/ByxCbiclgoBscexCs8vcOVtpnDd",
+    "meaning_id": "keluarga / rumah"
   },
   {
     "id": "imported-58-有",
@@ -764,7 +822,8 @@
     "lesson": 5,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/II50buZ9qoixOEx8pYfcqVqNnsh"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/II50buZ9qoixOEx8pYfcqVqNnsh",
+    "meaning_id": "untuk memiliki; ada"
   },
   {
     "id": "imported-59-没有",
@@ -777,7 +836,8 @@
     "lesson": 5,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Aq1ubpoONolfisxa0WqcYtDgnfh"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Aq1ubpoONolfisxa0WqcYtDgnfh",
+    "meaning_id": "tidak punya; tidak ada"
   },
   {
     "id": "imported-60-口",
@@ -790,7 +850,8 @@
     "lesson": 5,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/XJqFbodUaoMFqwxxP0mcqkCzn4d"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/XJqFbodUaoMFqwxxP0mcqkCzn4d",
+    "meaning_id": "(MW untuk anggota keluarga)"
   },
   {
     "id": "imported-61-爸爸",
@@ -803,7 +864,8 @@
     "lesson": 5,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/NfpPbYVUvoDGwAxUbHhcOfHKnpg"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/NfpPbYVUvoDGwAxUbHhcOfHKnpg",
+    "meaning_id": "ayah / ayah"
   },
   {
     "id": "imported-62-妈妈",
@@ -816,7 +878,8 @@
     "lesson": 5,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Y8MjbtV37o86K9xpGQEcHFxVnkg"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Y8MjbtV37o86K9xpGQEcHFxVnkg",
+    "meaning_id": "ibu / ibu"
   },
   {
     "id": "imported-63-哥哥",
@@ -829,7 +892,8 @@
     "lesson": 5,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/KZYubvZwPosef8xrnnDcNEd7n5d"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/KZYubvZwPosef8xrnnDcNEd7n5d",
+    "meaning_id": "kakak laki-laki"
   },
   {
     "id": "imported-64-和",
@@ -842,7 +906,8 @@
     "lesson": 5,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/GC9fbGtyIop0ezxjs6HcfS5Nnox"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/GC9fbGtyIop0ezxjs6HcfS5Nnox",
+    "meaning_id": "dan"
   },
   {
     "id": "imported-65-职员",
@@ -855,7 +920,8 @@
     "lesson": 5,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/PKnabSBbeoIbY2xSh87c32wCnLd"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/PKnabSBbeoIbY2xSh87c32wCnLd",
+    "meaning_id": "pekerja kantor/staf"
   },
   {
     "id": "imported-66-都",
@@ -868,7 +934,8 @@
     "lesson": 5,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/JFgBbDqq6oM0Cjx9XlEc53b7nIf"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/JFgBbDqq6oM0Cjx9XlEc53b7nIf",
+    "meaning_id": "semua / keduanya"
   },
   {
     "id": "imported-67-大学生",
@@ -881,7 +948,8 @@
     "lesson": 5,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/XBZCb69DSobot2xjT9KcHB4GnEe"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/XBZCb69DSobot2xjT9KcHB4GnEe",
+    "meaning_id": "mahasiswa"
   },
   {
     "id": "imported-68-几",
@@ -894,7 +962,8 @@
     "lesson": 5,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/YjMWbl9PnoeWS7x8RHdc976MnQO"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/YjMWbl9PnoeWS7x8RHdc976MnQO",
+    "meaning_id": "berapa banyak"
   },
   {
     "id": "imported-69-多少",
@@ -907,7 +976,8 @@
     "lesson": 5,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/TT0LbunyOoxXLZxSDMvcTd8Lnig"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/TT0LbunyOoxXLZxSDMvcTd8Lnig",
+    "meaning_id": "berapa banyak/berapa"
   },
   {
     "id": "imported-70-做",
@@ -920,7 +990,8 @@
     "lesson": 5,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/LM4zb3e6KoHLjDxJK8fcO2nKnke"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/LM4zb3e6KoHLjDxJK8fcO2nKnke",
+    "meaning_id": "untuk melakukan"
   },
   {
     "id": "imported-71-工作",
@@ -933,7 +1004,8 @@
     "lesson": 5,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Vx9vbqNtNoSlJaxgpwJcBdv5ncg"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Vx9vbqNtNoSlJaxgpwJcBdv5ncg",
+    "meaning_id": "pekerjaan / pekerjaan"
   },
   {
     "id": "imported-72-律师",
@@ -946,7 +1018,8 @@
     "lesson": 5,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/ZC86bzYoyosSW2xmjcSc2khJnYc"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/ZC86bzYoyosSW2xmjcSc2khJnYc",
+    "meaning_id": "pengacara"
   },
   {
     "id": "imported-73-医生",
@@ -959,7 +1032,8 @@
     "lesson": 5,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/J07Xbx9V8oKb7txnr8EcamDNn6d"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/J07Xbx9V8oKb7txnr8EcamDNn6d",
+    "meaning_id": "dokter"
   },
   {
     "id": "imported-74-你们",
@@ -972,7 +1046,8 @@
     "lesson": 5,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/WSGbbdsmjoWbP7xtkfGcMQF7nmd"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/WSGbbdsmjoWbP7xtkfGcMQF7nmd",
+    "meaning_id": "kamu (jamak)"
   },
   {
     "id": "imported-75-班",
@@ -985,7 +1060,8 @@
     "lesson": 5,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/CleibFclwoWj0lxVK4dcSDUEngh"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/CleibFclwoWj0lxVK4dcSDUEngh",
+    "meaning_id": "kelas"
   },
   {
     "id": "imported-76-个",
@@ -998,7 +1074,8 @@
     "lesson": 5,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/DUL5b59IXo3U83xASPBcwquEnBg"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/DUL5b59IXo3U83xASPBcwquEnBg",
+    "meaning_id": "(mengukur kata)"
   },
   {
     "id": "imported-77-学生",
@@ -1011,7 +1088,8 @@
     "lesson": 5,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/OIaDbav3ToleBLxoIy2cRpBAnaf"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/OIaDbav3ToleBLxoIy2cRpBAnaf",
+    "meaning_id": "pelajar"
   },
   {
     "id": "imported-78-我们",
@@ -1024,7 +1102,8 @@
     "lesson": 5,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/CpAqbJKhlomglVx4EcwcI1zgnlc"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/CpAqbJKhlomglVx4EcwcI1zgnlc",
+    "meaning_id": "kita / kita"
   },
   {
     "id": "imported-79-两",
@@ -1037,7 +1116,8 @@
     "lesson": 5,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/OJmXbwJo9o8Kn7xKZACc4hScnwf"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/OJmXbwJo9o8Kn7xKZACc4hScnwf",
+    "meaning_id": "dua (sebelum kata ukur)"
   },
   {
     "id": "imported-80-想",
@@ -1050,7 +1130,8 @@
     "lesson": 6,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/W94MbG8YUobyoMxcV0jczzownve"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/W94MbG8YUobyoMxcV0jczzownve",
+    "meaning_id": "ingin / berpikir"
   },
   {
     "id": "imported-81-买",
@@ -1063,7 +1144,8 @@
     "lesson": 6,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/UKUibMsCDogtEOx3i47cuWEInCg"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/UKUibMsCDogtEOx3i47cuWEInCg",
+    "meaning_id": "untuk membeli"
   },
   {
     "id": "imported-82-电子词典",
@@ -1076,7 +1158,8 @@
     "lesson": 6,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/GKFjbtPG3o7V8Zx7UDaco5jMnJh"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/GKFjbtPG3o7V8Zx7UDaco5jMnJh",
+    "meaning_id": "kamus elektronik"
   },
   {
     "id": "imported-83-电子",
@@ -1089,7 +1172,8 @@
     "lesson": 6,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/CtMtbWo4so5q8exokVJcWlW1nlf"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/CtMtbWo4so5q8exokVJcWlW1nlf",
+    "meaning_id": "elektronik"
   },
   {
     "id": "imported-84-词典",
@@ -1102,7 +1186,8 @@
     "lesson": 6,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/ZN5ibeZqmoUlnVxNUwVcYCaVnqc"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/ZN5ibeZqmoUlnVxNUwVcYCaVnqc",
+    "meaning_id": "kamus"
   },
   {
     "id": "imported-85-电脑",
@@ -1115,7 +1200,8 @@
     "lesson": 6,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/MUAkbHKzxonmCGxEQFycwSvhn3c"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/MUAkbHKzxonmCGxEQFycwSvhn3c",
+    "meaning_id": "komputer"
   },
   {
     "id": "imported-86-部",
@@ -1128,7 +1214,8 @@
     "lesson": 6,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/PFzPb53sQopVRgxsS2rckUk9nCc"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/PFzPb53sQopVRgxsS2rckUk9nCc",
+    "meaning_id": "(MW untuk mesin)"
   },
   {
     "id": "imported-87-百",
@@ -1141,7 +1228,8 @@
     "lesson": 6,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Jn0AbU1CJoyHLsxvC7ociE57nRd"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Jn0AbU1CJoyHLsxvC7ociE57nRd",
+    "meaning_id": "ratus"
   },
   {
     "id": "imported-88-块",
@@ -1154,7 +1242,8 @@
     "lesson": 6,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/AkpFblym6ouueWxJmrBc93rEnyb"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/AkpFblym6ouueWxJmrBc93rEnyb",
+    "meaning_id": "(MW untuk uang: yuan)"
   },
   {
     "id": "imported-89-钱",
@@ -1167,7 +1256,8 @@
     "lesson": 6,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Ich0bCQ6WofG9Dx93OfcokaMnr7"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Ich0bCQ6WofG9Dx93OfcokaMnr7",
+    "meaning_id": "uang"
   },
   {
     "id": "imported-90-台",
@@ -1180,7 +1270,8 @@
     "lesson": 6,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/SchPbmucuorHagxQlaKceEtDnfb"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/SchPbmucuorHagxQlaKceEtDnfb",
+    "meaning_id": "(MW untuk mesin)"
   },
   {
     "id": "imported-91-千",
@@ -1193,7 +1284,8 @@
     "lesson": 6,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/L1ZLbYh7Vo5bSYxQVK5c77CmnEe"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/L1ZLbYh7Vo5bSYxQVK5c77CmnEe",
+    "meaning_id": "ribu"
   },
   {
     "id": "imported-92-一共",
@@ -1206,7 +1298,8 @@
     "lesson": 6,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/RpoybZJ7FowrtPx6rsicVD5an4c"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/RpoybZJ7FowrtPx6rsicVD5an4c",
+    "meaning_id": "secara total"
   },
   {
     "id": "imported-93-需要",
@@ -1219,7 +1312,8 @@
     "lesson": 6,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/GNfzbwkZgowP7axQpqDc9fncnth"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/GNfzbwkZgowP7axQpqDc9fncnth",
+    "meaning_id": "membutuhkan"
   },
   {
     "id": "imported-94-营业员",
@@ -1232,7 +1326,8 @@
     "lesson": 6,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/LiN2bG1SHo4I8mxEWGJcDdntnKc"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/LiN2bG1SHo4I8mxEWGJcDdntnKc",
+    "meaning_id": "asisten toko"
   },
   {
     "id": "imported-95-要",
@@ -1245,7 +1340,8 @@
     "lesson": 6,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/H9rhbkeaboebuAxWMIMcT9gvnEc"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/H9rhbkeaboebuAxWMIMcT9gvnEc",
+    "meaning_id": "ingin"
   },
   {
     "id": "imported-96-面包",
@@ -1258,7 +1354,8 @@
     "lesson": 6,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/NvlJbuSPvoTwNixoCFUczYt6nAh"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/NvlJbuSPvoTwNixoCFUczYt6nAh",
+    "meaning_id": "roti"
   },
   {
     "id": "imported-97-种",
@@ -1271,7 +1368,8 @@
     "lesson": 6,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/JJoebD7O1o6jshxUpFeckZV2nfd"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/JJoebD7O1o6jshxUpFeckZV2nfd",
+    "meaning_id": "(MW: jenis / sortir)"
   },
   {
     "id": "imported-98-这",
@@ -1284,7 +1382,8 @@
     "lesson": 6,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/XiOwbbpGio8HnAxpJb4cUBrZn7e"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/XiOwbbpGio8HnAxpJb4cUBrZn7e",
+    "meaning_id": "ini"
   },
   {
     "id": "imported-99-谢谢",
@@ -1297,7 +1396,8 @@
     "lesson": 6,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/VilBbTDLao0gImxHclUcPAmpnkg"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/VilBbTDLao0gImxHclUcPAmpnkg",
+    "meaning_id": "terima kasih"
   },
   {
     "id": "imported-100-不客气",
@@ -1310,7 +1410,8 @@
     "lesson": 6,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Xx9ebPk56orsz9xgOA9cRDgLnFh"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Xx9ebPk56orsz9xgOA9cRDgLnFh",
+    "meaning_id": "sama-sama"
   },
   {
     "id": "imported-101-客气",
@@ -1323,7 +1424,8 @@
     "lesson": 6,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/JGi6bFuw6oXnmAxQlPSceQYanQb"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/JGi6bFuw6oXnmAxQlPSceQYanQb",
+    "meaning_id": "sopan / seremonial"
   },
   {
     "id": "imported-102-香蕉",
@@ -1336,7 +1438,8 @@
     "lesson": 6,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/NR2mbMqM9oizkixrNbZcYYcRnVh"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/NR2mbMqM9oizkixrNbZcYYcRnVh",
+    "meaning_id": "pisang"
   },
   {
     "id": "imported-103-斤",
@@ -1349,7 +1452,8 @@
     "lesson": 6,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/CvlKb3E6aoxGeYxZ5VOcl7wJnbe"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/CvlKb3E6aoxGeYxZ5VOcl7wJnbe",
+    "meaning_id": "(MW: setengah kilo/kati)"
   },
   {
     "id": "imported-104-苹果",
@@ -1362,7 +1466,8 @@
     "lesson": 6,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Yz7obTGraoktsZxNGuhcuv1sn9f"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Yz7obTGraoktsZxNGuhcuv1sn9f",
+    "meaning_id": "apel"
   },
   {
     "id": "imported-105-再",
@@ -1375,7 +1480,8 @@
     "lesson": 6,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/CIdob4R3Tobwa0x446Ac3CP4nBh"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/CIdob4R3Tobwa0x446Ac3CP4nBh",
+    "meaning_id": "lagi"
   },
   {
     "id": "imported-106-毛",
@@ -1388,7 +1494,8 @@
     "lesson": 6,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Ww7Lb1cauoLJ8PxwmQicfcmnnUg"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Ww7Lb1cauoLJ8PxwmQicfcmnnUg",
+    "meaning_id": "(MW: 0,1 yuan / 10 fen)"
   },
   {
     "id": "imported-107-教学楼",
@@ -1401,7 +1508,8 @@
     "lesson": 7,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/KaZGbL6DVoza5hx1pz8chWyJned"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/KaZGbL6DVoza5hx1pz8chWyJned",
+    "meaning_id": "ruang kelas/gedung pengajaran"
   },
   {
     "id": "imported-108-教学",
@@ -1414,7 +1522,8 @@
     "lesson": 7,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/KzlDbWFphoQ43cxPKxDcOHawnOe"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/KzlDbWFphoQ43cxPKxDcOHawnOe",
+    "meaning_id": "mengajar"
   },
   {
     "id": "imported-109-楼",
@@ -1427,7 +1536,8 @@
     "lesson": 7,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/PaVkbLy9poXGlfxkgPTcA4A7nxc"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/PaVkbLy9poXGlfxkgPTcA4A7nxc",
+    "meaning_id": "bangunan"
   },
   {
     "id": "imported-110-在",
@@ -1440,7 +1550,8 @@
     "lesson": 7,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/JzI2bhMRcoCwsQxByoIc42F0nIb"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/JzI2bhMRcoCwsQxByoIc42F0nIb",
+    "meaning_id": "di / di; untuk berada di"
   },
   {
     "id": "imported-111-这儿",
@@ -1453,7 +1564,8 @@
     "lesson": 7,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/PO5fbvWj6opQwnx2FiPcn87fnMe"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/PO5fbvWj6opQwnx2FiPcn87fnMe",
+    "meaning_id": "di sini"
   },
   {
     "id": "imported-112-图书馆",
@@ -1466,7 +1578,8 @@
     "lesson": 7,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/UMvib31pWo5Ix2x8LlfcPeqAnZd"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/UMvib31pWo5Ix2x8LlfcPeqAnZd",
+    "meaning_id": "perpustakaan"
   },
   {
     "id": "imported-113-……边",
@@ -1479,7 +1592,8 @@
     "lesson": 7,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/W5pAbd8J2oAflcx9LedcdCMNnPf"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/W5pAbd8J2oAflcx9LedcdCMNnPf",
+    "meaning_id": "(akhiran: samping)"
   },
   {
     "id": "imported-114-北边",
@@ -1492,7 +1606,8 @@
     "lesson": 7,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/IaCYbBkrFop5Zlx52GMcTjhQn9b"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/IaCYbBkrFop5Zlx52GMcTjhQn9b",
+    "meaning_id": "sisi utara"
   },
   {
     "id": "imported-115-西边",
@@ -1505,7 +1620,8 @@
     "lesson": 7,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/LvB5bLgMqowzN6xsDwCcZ0KKn4c"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/LvB5bLgMqowzN6xsDwCcZ0KKn4c",
+    "meaning_id": "sisi barat"
   },
   {
     "id": "imported-116-南边",
@@ -1518,7 +1634,8 @@
     "lesson": 7,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/TpE8bX6T4oBlFEx3UpYcM01BnX4"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/TpE8bX6T4oBlFEx3UpYcM01BnX4",
+    "meaning_id": "sisi selatan"
   },
   {
     "id": "imported-117-运动场",
@@ -1531,7 +1648,8 @@
     "lesson": 7,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/TkFGbJBvQo5SIPxmUhVcL30enhg"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/TkFGbJBvQo5SIPxmUhVcL30enhg",
+    "meaning_id": "lapangan olahraga"
   },
   {
     "id": "imported-118-体育馆",
@@ -1544,7 +1662,8 @@
     "lesson": 7,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/GtGTbaPhMoAwtJxlBTycljmTnZc"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/GtGTbaPhMoAwtJxlBTycljmTnZc",
+    "meaning_id": "gimnasium/gedung olah raga"
   },
   {
     "id": "imported-119-饭馆",
@@ -1557,7 +1676,8 @@
     "lesson": 7,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/ZxfJbm9UQokXOexQhsCc05yUn9e"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/ZxfJbm9UQokXOexQhsCc05yUn9e",
+    "meaning_id": "restoran"
   },
   {
     "id": "imported-120-还",
@@ -1570,7 +1690,8 @@
     "lesson": 7,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/HQupbkMhmo3jnBx2pQKcMtZgnCb"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/HQupbkMhmo3jnBx2pQKcMtZgnCb",
+    "meaning_id": "masih / juga"
   },
   {
     "id": "imported-121-超市",
@@ -1583,7 +1704,8 @@
     "lesson": 7,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/XD46bF0ELohDkLxoYLzcZapJndP"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/XD46bF0ELohDkLxoYLzcZapJndP",
+    "meaning_id": "supermarket"
   },
   {
     "id": "imported-122-去",
@@ -1596,7 +1718,8 @@
     "lesson": 7,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Ns4Rbf3K8ozjQ1xDDKGcSrBQnnf"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Ns4Rbf3K8ozjQ1xDDKGcSrBQnnf",
+    "meaning_id": "untuk pergi"
   },
   {
     "id": "imported-123-哪儿",
@@ -1609,7 +1732,8 @@
     "lesson": 7,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/E6FHbfQToo2O0ix1JXDcJVV1nBd"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/E6FHbfQToo2O0ix1JXDcJVV1nBd",
+    "meaning_id": "dimana"
   },
   {
     "id": "imported-124-银行",
@@ -1622,7 +1746,8 @@
     "lesson": 7,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/L1yKbbA8No2E2MxNrnicfWIYnfe"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/L1yKbbA8No2E2MxNrnicfWIYnfe",
+    "meaning_id": "bank"
   },
   {
     "id": "imported-125-知道",
@@ -1635,7 +1760,8 @@
     "lesson": 7,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/DcWkbGkLooX533xsedfcpKztnQd"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/DcWkbGkLooX533xsedfcpKztnQd",
+    "meaning_id": "untuk mengetahui"
   },
   {
     "id": "imported-126-东边",
@@ -1648,7 +1774,8 @@
     "lesson": 7,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/StVvbFJ1rohzrtxFevScbsCfndg"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/StVvbFJ1rohzrtxFevScbsCfndg",
+    "meaning_id": "sisi timur"
   },
   {
     "id": "imported-127-跟",
@@ -1661,7 +1788,8 @@
     "lesson": 7,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Gvvxbk5bJoNqNCxVeBFcpY7jn5f"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Gvvxbk5bJoNqNCxVeBFcpY7jn5f",
+    "meaning_id": "dengan"
   },
   {
     "id": "imported-128-太……了",
@@ -1674,7 +1802,8 @@
     "lesson": 7,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/JzltbM7Kgoznivx6F6nc09vHnLe"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/JzltbM7Kgoznivx6F6nc09vHnLe",
+    "meaning_id": "juga..."
   },
   {
     "id": "imported-129-卫生间",
@@ -1687,7 +1816,8 @@
     "lesson": 7,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/DJIWb82zUobbzJxA9iCczh68nth"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/DJIWb82zUobbzJxA9iCczh68nth",
+    "meaning_id": "kamar kecil/toilet"
   },
   {
     "id": "imported-130-对不起",
@@ -1700,7 +1830,8 @@
     "lesson": 7,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/SCBMbIgnZoa56AxNbK3cJmwenqg"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/SCBMbIgnZoa56AxNbK3cJmwenqg",
+    "meaning_id": "maaf"
   },
   {
     "id": "imported-131-没关系",
@@ -1713,7 +1844,8 @@
     "lesson": 7,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/NROxbqe50oN8fYxCkhCcxTFfnXg"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/NROxbqe50oN8fYxCkhCcxTFfnXg",
+    "meaning_id": "sudahlah"
   },
   {
     "id": "imported-132-商店",
@@ -1726,7 +1858,8 @@
     "lesson": 7,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/FEAjbB359oAb9CxGrVjcH8dpnkg"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/FEAjbB359oAb9CxGrVjcH8dpnkg",
+    "meaning_id": "toko / toko"
   },
   {
     "id": "imported-133-里边",
@@ -1739,7 +1872,8 @@
     "lesson": 7,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/QfZZbEh5ToytZHx2cCac50M2nbb"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/QfZZbEh5ToytZHx2cCac50M2nbb",
+    "meaning_id": "di dalam"
   },
   {
     "id": "imported-134-地方",
@@ -1752,7 +1886,8 @@
     "lesson": 7,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/ODSibvCdxoCB3KxDyDNcEZpLnee"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/ODSibvCdxoCB3KxDyDNcEZpLnee",
+    "meaning_id": "tempat"
   },
   {
     "id": "imported-135-前边",
@@ -1765,7 +1900,8 @@
     "lesson": 7,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/JUCdbJwjxoqVqRxc9PecBtihnHf"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/JUCdbJwjxoqVqRxc9PecBtihnHf",
+    "meaning_id": "di depan"
   },
   {
     "id": "imported-136-看",
@@ -1778,7 +1914,8 @@
     "lesson": 7,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/L3hVbx3bhokIfNxe4nscmlJqnud"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/L3hVbx3bhokIfNxe4nscmlJqnud",
+    "meaning_id": "untuk melihat / melihat"
   },
   {
     "id": "imported-137-那儿",
@@ -1791,7 +1928,8 @@
     "lesson": 7,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/P5Whbj9MqoFrUsxPAPrcJnL2nyh"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/P5Whbj9MqoFrUsxPAPrcJnL2nyh",
+    "meaning_id": "di sana"
   },
   {
     "id": "imported-138-就",
@@ -1804,7 +1942,8 @@
     "lesson": 7,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Oq4Eb7gyhovDSbxtjO2cTiWznch"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Oq4Eb7gyhovDSbxtjO2cTiWznch",
+    "meaning_id": "hanya / kemudian"
   },
   {
     "id": "imported-139-今天",
@@ -1817,7 +1956,8 @@
     "lesson": 8,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/TJw5bgVzTo775wxYqm3cjnrLnEc"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/TJw5bgVzTo775wxYqm3cjnrLnEc",
+    "meaning_id": "hari ini"
   },
   {
     "id": "imported-140-月",
@@ -1830,7 +1970,8 @@
     "lesson": 8,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/P4jWbN6y2ojtbUx5CEvcdxY2nJd"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/P4jWbN6y2ojtbUx5CEvcdxY2nJd",
+    "meaning_id": "bulan"
   },
   {
     "id": "imported-141-日",
@@ -1843,7 +1984,8 @@
     "lesson": 8,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/NH6sb5fJpoCneqxhLIYcwX8PnKh"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/NH6sb5fJpoCneqxhLIYcwX8PnKh",
+    "meaning_id": "hari/tanggal"
   },
   {
     "id": "imported-142-星期",
@@ -1856,7 +1998,8 @@
     "lesson": 8,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Hh5xbVEjloavN9xtBFGc6CUUnYf"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Hh5xbVEjloavN9xtBFGc6CUUnYf",
+    "meaning_id": "minggu"
   },
   {
     "id": "imported-143-星期一",
@@ -1869,7 +2012,8 @@
     "lesson": 8,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/NTbUbVCoMoTcuLxBWPFcyWm3nFb"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/NTbUbVCoMoTcuLxBWPFcyWm3nFb",
+    "meaning_id": "Senin"
   },
   {
     "id": "imported-144-星期二",
@@ -1882,7 +2026,8 @@
     "lesson": 8,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/EDB1baTfZoPLgsx08ntcEff4nAh"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/EDB1baTfZoPLgsx08ntcEff4nAh",
+    "meaning_id": "Selasa"
   },
   {
     "id": "imported-145-星期三",
@@ -1895,7 +2040,8 @@
     "lesson": 8,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/JSpkb3ZT2osr8SxMku3cXuYTnQg"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/JSpkb3ZT2osr8SxMku3cXuYTnQg",
+    "meaning_id": "Rabu"
   },
   {
     "id": "imported-146-星期四",
@@ -1908,7 +2054,8 @@
     "lesson": 8,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/RpOIb8p1PoIXK1xTeIzctPKdndd"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/RpOIb8p1PoIXK1xTeIzctPKdndd",
+    "meaning_id": "Kamis"
   },
   {
     "id": "imported-147-星期五",
@@ -1921,7 +2068,8 @@
     "lesson": 8,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/MNDmbYpsPoMZU3xS9RJclqxgn1e"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/MNDmbYpsPoMZU3xS9RJclqxgn1e",
+    "meaning_id": "Jumat"
   },
   {
     "id": "imported-148-星期六",
@@ -1934,7 +2082,8 @@
     "lesson": 8,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Zs39bvXWSoR1z5xtFLlcCQhUnAb"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Zs39bvXWSoR1z5xtFLlcCQhUnAb",
+    "meaning_id": "Sabtu"
   },
   {
     "id": "imported-149-星期日/天",
@@ -1947,7 +2096,8 @@
     "lesson": 8,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/ScbXbB1GMoq78pxxByPc6NUunje"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/ScbXbB1GMoq78pxxByPc6NUunje",
+    "meaning_id": "Minggu"
   },
   {
     "id": "imported-150-的",
@@ -1960,7 +2110,8 @@
     "lesson": 8,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Cu6CbKCRaoiBfaxLdp6cyEKJnDd"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Cu6CbKCRaoiBfaxLdp6cyEKJnDd",
+    "meaning_id": "(partikel posesif)"
   },
   {
     "id": "imported-151-生日",
@@ -1973,7 +2124,8 @@
     "lesson": 8,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/BHWObSoFEoVBa3xgz33cIW7Jnxb"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/BHWObSoFEoVBa3xgz33cIW7Jnxb",
+    "meaning_id": "ulang tahun"
   },
   {
     "id": "imported-152-下课",
@@ -1986,7 +2138,8 @@
     "lesson": 8,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/FrF0btOTSoYiyhxWQNJc6O4inN0"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/FrF0btOTSoYiyhxWQNJc6O4inN0",
+    "meaning_id": "untuk menyelesaikan kelas"
   },
   {
     "id": "imported-153-以后",
@@ -1999,7 +2152,8 @@
     "lesson": 8,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/CTJZbwL5joz9p6x3jBvcOLo7nih"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/CTJZbwL5joz9p6x3jBvcOLo7nih",
+    "meaning_id": "setelah / nanti"
   },
   {
     "id": "imported-154-准备",
@@ -2012,7 +2166,8 @@
     "lesson": 8,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/PcX0bhM5WoPTdHxBPC9cltBRnod"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/PcX0bhM5WoPTdHxBPC9cltBRnod",
+    "meaning_id": "untuk mempersiapkan"
   },
   {
     "id": "imported-155-吃",
@@ -2025,7 +2180,8 @@
     "lesson": 8,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/FoNZbtJPooYsEqx2ewMcfXLunVM"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/FoNZbtJPooYsEqx2ewMcfXLunVM",
+    "meaning_id": "untuk makan"
   },
   {
     "id": "imported-156-饭",
@@ -2038,7 +2194,8 @@
     "lesson": 8,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/YvRvbpks3o1fqUxqYPUc2OVPnUg"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/YvRvbpks3o1fqUxqYPUc2OVPnUg",
+    "meaning_id": "makan/nasi"
   },
   {
     "id": "imported-157-对",
@@ -2051,7 +2208,8 @@
     "lesson": 8,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/FHLDbKcUjoA0gjxfiYncpG5fnQg"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/FHLDbKcUjoA0gjxfiYncpG5fnQg",
+    "meaning_id": "benar / benar"
   },
   {
     "id": "imported-158-号",
@@ -2064,7 +2222,8 @@
     "lesson": 8,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/AT8Eb5XeKo725MxfZVhc9Mrfnhe"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/AT8Eb5XeKo725MxfZVhc9Mrfnhe",
+    "meaning_id": "nomor/tanggal"
   },
   {
     "id": "imported-159-怎么样",
@@ -2077,7 +2236,8 @@
     "lesson": 8,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/T7QUbENOQoogKNxhiUlcofdzn5d"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/T7QUbENOQoogKNxhiUlcofdzn5d",
+    "meaning_id": "bagaimana dengan / bagaimana dengan"
   },
   {
     "id": "imported-160-祝",
@@ -2090,7 +2250,8 @@
     "lesson": 8,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Dk2fbVM0Hoj3n2xVLXWc4tG6n0d"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Dk2fbVM0Hoj3n2xVLXWc4tG6n0d",
+    "meaning_id": "berharap"
   },
   {
     "id": "imported-161-快乐",
@@ -2103,7 +2264,8 @@
     "lesson": 8,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/RaNYbewsqoctRxx4ylIcKqZ9nef"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/RaNYbewsqoctRxx4ylIcKqZ9nef",
+    "meaning_id": "senang"
   },
   {
     "id": "imported-162-礼物",
@@ -2116,7 +2278,8 @@
     "lesson": 8,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Pw0mbzweRoOoasx9WFhcgVgtnyh"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Pw0mbzweRoOoasx9WFhcgVgtnyh",
+    "meaning_id": "hadiah / hadiah"
   },
   {
     "id": "imported-163-本",
@@ -2129,7 +2292,8 @@
     "lesson": 8,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/UgfSbt5uyoHfr9xhJw0cMBz3n8e"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/UgfSbt5uyoHfr9xhJw0cMBz3n8e",
+    "meaning_id": "(MW untuk buku)"
   },
   {
     "id": "imported-164-书",
@@ -2142,7 +2306,8 @@
     "lesson": 8,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/VvdabcU7soPmXGxtsCec1ozCnme"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/VvdabcU7soPmXGxtsCec1ozCnme",
+    "meaning_id": "buku"
   },
   {
     "id": "imported-165-支",
@@ -2155,7 +2320,8 @@
     "lesson": 8,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/KVuxbuaY7oh0GGxYYPtcsuLynIa"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/KVuxbuaY7oh0GGxYYPtcsuLynIa",
+    "meaning_id": "(MW untuk pena)"
   },
   {
     "id": "imported-166-笔",
@@ -2168,7 +2334,8 @@
     "lesson": 8,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/VIfJbseJxovRbjxlPrCcI673niw"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/VIfJbseJxovRbjxlPrCcI673niw",
+    "meaning_id": "pena"
   },
   {
     "id": "imported-167-时间",
@@ -2181,7 +2348,8 @@
     "lesson": 8,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/DLWpbSsncoqnF4xpAB2cqDSZnzc"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/DLWpbSsncoqnF4xpAB2cqDSZnzc",
+    "meaning_id": "waktu"
   },
   {
     "id": "imported-168-没问题",
@@ -2194,7 +2362,8 @@
     "lesson": 8,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Rz0obzaCMoYZ1vxXSRJcopmvnmg"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Rz0obzaCMoYZ1vxXSRJcopmvnmg",
+    "meaning_id": "tidak masalah"
   },
   {
     "id": "imported-169-问题",
@@ -2207,7 +2376,8 @@
     "lesson": 8,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Fs0PbVOtNoBYJoxezlDcs4Q6nPb"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Fs0PbVOtNoBYJoxezlDcs4Q6nPb",
+    "meaning_id": "masalah/pertanyaan"
   },
   {
     "id": "imported-170-每天",
@@ -2220,7 +2390,8 @@
     "lesson": 9,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/ZK9ibuB01oy0awxKToAcr7m6nse"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/ZK9ibuB01oy0awxKToAcr7m6nse",
+    "meaning_id": "setiap hari"
   },
   {
     "id": "imported-171-点",
@@ -2233,7 +2404,8 @@
     "lesson": 9,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/MbW6bCQThokiL8xyVMpc8iZqnrc"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/MbW6bCQThokiL8xyVMpc8iZqnrc",
+    "meaning_id": "jam"
   },
   {
     "id": "imported-172-半",
@@ -2246,7 +2418,8 @@
     "lesson": 9,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/ZYb1bcckXo0Bg4xXb4NcM6jKnUb"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/ZYb1bcckXo0Bg4xXb4NcM6jKnUb",
+    "meaning_id": "setengah"
   },
   {
     "id": "imported-173-起床",
@@ -2259,7 +2432,8 @@
     "lesson": 9,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/UyNjbIt50oKsa8xYNf1cCStynlc"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/UyNjbIt50oKsa8xYNf1cCStynlc",
+    "meaning_id": "untuk bangun"
   },
   {
     "id": "imported-174-起",
@@ -2272,7 +2446,8 @@
     "lesson": 9,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/LAZIbA8UQokjTzxdY1Ccxh2HnJd"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/LAZIbA8UQokjTzxdY1Ccxh2HnJd",
+    "meaning_id": "untuk bangun / bangkit"
   },
   {
     "id": "imported-175-床",
@@ -2285,7 +2460,8 @@
     "lesson": 9,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/HSJnbGkSXoXB39xH5i0cFovEnYX"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/HSJnbGkSXoXB39xH5i0cFovEnYX",
+    "meaning_id": "tempat tidur"
   },
   {
     "id": "imported-176-先",
@@ -2298,7 +2474,8 @@
     "lesson": 9,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/AT9rb6nPwoiNi5xhCK4cFIQYnSy"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/AT9rb6nPwoiNi5xhCK4cFIQYnSy",
+    "meaning_id": "pertama"
   },
   {
     "id": "imported-177-洗澡",
@@ -2311,7 +2488,8 @@
     "lesson": 9,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/M17VbLeJooIHCzxh3rncLmsXnrc"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/M17VbLeJooIHCzxh3rncLmsXnrc",
+    "meaning_id": "untuk mandi"
   },
   {
     "id": "imported-178-洗",
@@ -2324,7 +2502,8 @@
     "lesson": 9,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/CbiUbj8THob5hyxRfTKcSjKDnLc"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/CbiUbj8THob5hyxRfTKcSjKDnLc",
+    "meaning_id": "untuk mencuci"
   },
   {
     "id": "imported-179-然后",
@@ -2337,7 +2516,8 @@
     "lesson": 9,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/NQuvbA1iSoRYL6xlnZXc7scUnOm"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/NQuvbA1iSoRYL6xlnZXc7scUnOm",
+    "meaning_id": "lalu / setelah itu"
   },
   {
     "id": "imported-180-早饭",
@@ -2350,7 +2530,8 @@
     "lesson": 9,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/D8N0b19hwobOPYxefNtc42h2n8g"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/D8N0b19hwobOPYxefNtc42h2n8g",
+    "meaning_id": "sarapan"
   },
   {
     "id": "imported-181-差",
@@ -2363,7 +2544,8 @@
     "lesson": 9,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/QH4jbQVFroxDC9xB3sFcJfYinaf"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/QH4jbQVFroxDC9xB3sFcJfYinaf",
+    "meaning_id": "pendek / sebelum (waktu)"
   },
   {
     "id": "imported-182-刻",
@@ -2376,7 +2558,8 @@
     "lesson": 9,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Qhkrb09ZioZ8wtx0ElAcG5Q7n8b"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Qhkrb09ZioZ8wtx0ElAcG5Q7n8b",
+    "meaning_id": "seperempat (satu jam)"
   },
   {
     "id": "imported-183-教室",
@@ -2389,7 +2572,8 @@
     "lesson": 9,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/BX0TbQanGoay6Axo6fwcJFR5ntd"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/BX0TbQanGoay6Axo6fwcJFR5ntd",
+    "meaning_id": "kelas"
   },
   {
     "id": "imported-184-开始",
@@ -2402,7 +2586,8 @@
     "lesson": 9,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/GDmGbr6p1o0V9xx89eucmdffnMg"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/GDmGbr6p1o0V9xx89eucmdffnMg",
+    "meaning_id": "untuk memulai / memulai"
   },
   {
     "id": "imported-185-下午",
@@ -2415,7 +2600,8 @@
     "lesson": 9,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/M80Kb69j0owLm3x36dyc5oXknDd"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/M80Kb69j0owLm3x36dyc5oXknDd",
+    "meaning_id": "sore hari"
   },
   {
     "id": "imported-186-常常",
@@ -2428,7 +2614,8 @@
     "lesson": 9,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/N9hRbcizEo7x7UxPUxwcv0NsnPe"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/N9hRbcizEo7x7UxPUxwcv0NsnPe",
+    "meaning_id": "sering"
   },
   {
     "id": "imported-187-晚上",
@@ -2441,7 +2628,8 @@
     "lesson": 9,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Q0Jjb6VWGotqBdxLnc7c6scpn8g"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Q0Jjb6VWGotqBdxLnc7c6scpn8g",
+    "meaning_id": "sore / malam"
   },
   {
     "id": "imported-188-有时候",
@@ -2454,7 +2642,8 @@
     "lesson": 9,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Mqr4beNKWouqeDxVAEhcgxfNnGc"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Mqr4beNKWouqeDxVAEhcgxfNnGc",
+    "meaning_id": "kadang-kadang"
   },
   {
     "id": "imported-189-电视",
@@ -2467,7 +2656,8 @@
     "lesson": 9,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/B5Vtbk5qioXr77x4Q5Jc2oPLnsd"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/B5Vtbk5qioXr77x4Q5Jc2oPLnsd",
+    "meaning_id": "televisi"
   },
   {
     "id": "imported-190-上网",
@@ -2480,7 +2670,8 @@
     "lesson": 9,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/D2NLbY8s7oVj1zx6M1scGO5pngX"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/D2NLbY8s7oVj1zx6M1scGO5pngX",
+    "meaning_id": "untuk berselancar di internet"
   },
   {
     "id": "imported-191-现在",
@@ -2493,7 +2684,8 @@
     "lesson": 9,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/F0uHbTxh8oCKbLxban2cyaCbnrh"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/F0uHbTxh8oCKbLxban2cyaCbnrh",
+    "meaning_id": "sekarang"
   },
   {
     "id": "imported-192-事",
@@ -2506,7 +2698,8 @@
     "lesson": 9,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/ZTEUbPFtcoQGMyxoAi2crzKSnuh"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/ZTEUbPFtcoQGMyxoAi2crzKSnuh",
+    "meaning_id": "urusan/perselingkuhan"
   },
   {
     "id": "imported-193-开",
@@ -2519,7 +2712,8 @@
     "lesson": 9,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/JLcbbRiBdokW3dxFC6ccJcq1nHe"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/JLcbbRiBdokW3dxFC6ccJcq1nHe",
+    "meaning_id": "untuk membuka"
   },
   {
     "id": "imported-194-门",
@@ -2532,7 +2726,8 @@
     "lesson": 9,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/J9EobP3tNolbUpx4NsLcFJvdnUf"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/J9EobP3tNolbUpx4NsLcFJvdnUf",
+    "meaning_id": "pintu"
   },
   {
     "id": "imported-195-关",
@@ -2545,7 +2740,8 @@
     "lesson": 9,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/ISXJbnQLRoRNI2xW0elc8Mghnsh"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/ISXJbnQLRoRNI2xW0elc8Mghnsh",
+    "meaning_id": "untuk menutup/menutup"
   },
   {
     "id": "imported-196-明天",
@@ -2558,7 +2754,8 @@
     "lesson": 9,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Lsi1biZWDoCRg3xArXrcMqSCnTh"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Lsi1biZWDoCRg3xArXrcMqSCnTh",
+    "meaning_id": "besok"
   },
   {
     "id": "imported-197-安排",
@@ -2571,7 +2768,8 @@
     "lesson": 9,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/E5gkbB7FzofulbxSiegc8w5onbb"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/E5gkbB7FzofulbxSiegc8w5onbb",
+    "meaning_id": "untuk menyusun/mengatur"
   },
   {
     "id": "imported-198-上午",
@@ -2584,7 +2782,8 @@
     "lesson": 9,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/EfiAbkKQjo1KPMxrqxTcig8NnBg"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/EfiAbkKQjo1KPMxrqxTcig8NnBg",
+    "meaning_id": "pagi (siang hari)"
   },
   {
     "id": "imported-199-朋友",
@@ -2597,7 +2796,8 @@
     "lesson": 9,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/WFEHbiDHaoSWo5xKZBMcUmJunke"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/WFEHbiDHaoSWo5xKZBMcUmJunke",
+    "meaning_id": "teman"
   },
   {
     "id": "imported-200-见面",
@@ -2610,7 +2810,8 @@
     "lesson": 9,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/SVFTbrJSgoYLhTx8jmPcoIhtnMa"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/SVFTbrJSgoYLhTx8jmPcoIhtnMa",
+    "meaning_id": "untuk bertemu"
   },
   {
     "id": "imported-201-电影",
@@ -2623,7 +2824,8 @@
     "lesson": 9,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/MfcMbfTOuoBxwdxutDzcCk6rnge"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/MfcMbfTOuoBxwdxutDzcCk6rnge",
+    "meaning_id": "film / film"
   },
   {
     "id": "imported-202-再见",
@@ -2636,7 +2838,8 @@
     "lesson": 9,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/VhcxbgN4aoRMW5xZvhGcG5KHnad"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/VhcxbgN4aoRMW5xZvhGcG5KHnad",
+    "meaning_id": "selamat tinggal"
   },
   {
     "id": "imported-203-城市",
@@ -2649,7 +2852,8 @@
     "lesson": 10,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/AxyGbXZVWohqBcxw0UpcsKZDnif"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/AxyGbXZVWohqBcxw0UpcsKZDnif",
+    "meaning_id": "kota"
   },
   {
     "id": "imported-204-公园",
@@ -2662,7 +2866,8 @@
     "lesson": 10,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/PL7XbOxFCo4CuPxS2iZcikaUnJb"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/PL7XbOxFCo4CuPxS2iZcikaUnJb",
+    "meaning_id": "taman"
   },
   {
     "id": "imported-205-那里",
@@ -2675,7 +2880,8 @@
     "lesson": 10,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Rf4Nb5rkWoa1Cpx4ibVcG1J8n22"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Rf4Nb5rkWoa1Cpx4ibVcG1J8n22",
+    "meaning_id": "di sana"
   },
   {
     "id": "imported-206-山",
@@ -2688,7 +2894,8 @@
     "lesson": 10,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/TqWob4lf4oSSv0xSxtNcPNRhnUf"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/TqWob4lf4oSSv0xSxtNcPNRhnUf",
+    "meaning_id": "gunung"
   },
   {
     "id": "imported-207-水",
@@ -2701,7 +2908,8 @@
     "lesson": 10,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/ILe8bGx48oCMsBx6enOcFgtinmd"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/ILe8bGx48oCMsBx6enOcFgtinmd",
+    "meaning_id": "air"
   },
   {
     "id": "imported-208-树",
@@ -2714,7 +2922,8 @@
     "lesson": 10,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/KyX3byvnCo1gKXxX8tScmBK6nXd"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/KyX3byvnCo1gKXxX8tScmBK6nXd",
+    "meaning_id": "pohon"
   },
   {
     "id": "imported-209-花",
@@ -2727,7 +2936,8 @@
     "lesson": 10,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/YBMPbJj39o9CIKxIFDdckrFKnLd"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/YBMPbJj39o9CIKxIFDdckrFKnLd",
+    "meaning_id": "bunga"
   },
   {
     "id": "imported-210-风景",
@@ -2740,7 +2950,8 @@
     "lesson": 10,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/BqEVbd0t2oXmchxiQvGcH616nmd"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/BqEVbd0t2oXmchxiQvGcH616nmd",
+    "meaning_id": "pemandangan / lanskap"
   },
   {
     "id": "imported-211-非常",
@@ -2753,7 +2964,8 @@
     "lesson": 10,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/F4UIbJIQQob3gXxm4YZc290NnOd"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/F4UIbJIQQob3gXxm4YZc290NnOd",
+    "meaning_id": "sangat / sangat"
   },
   {
     "id": "imported-212-漂亮",
@@ -2766,7 +2978,8 @@
     "lesson": 10,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Yi04bpi7uoqxCxxvv8xcdRtLngg"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Yi04bpi7uoqxCxxvv8xcdRtLngg",
+    "meaning_id": "cantik / cantik"
   },
   {
     "id": "imported-213-空气",
@@ -2779,7 +2992,8 @@
     "lesson": 10,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Sz3NbFhKIoTRttxkladcfVP2nAh"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Sz3NbFhKIoTRttxkladcfVP2nAh",
+    "meaning_id": "udara"
   },
   {
     "id": "imported-214-新鲜",
@@ -2792,7 +3006,8 @@
     "lesson": 10,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/YIpab26a5offhqxbvnccq7dIngd"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/YIpab26a5offhqxbvnccq7dIngd",
+    "meaning_id": "segar"
   },
   {
     "id": "imported-215-多",
@@ -2805,7 +3020,8 @@
     "lesson": 10,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/CQrZbJHzmoutirxKoVUcv9SZnfc"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/CQrZbJHzmoutirxKoVUcv9SZnfc",
+    "meaning_id": "banyak / banyak"
   },
   {
     "id": "imported-216-爬山",
@@ -2818,7 +3034,8 @@
     "lesson": 10,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/UMX6b559woeykhx1kK6cuCwPnOg"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/UMX6b559woeykhx1kK6cuCwPnOg",
+    "meaning_id": "untuk mendaki gunung"
   },
   {
     "id": "imported-217-爬",
@@ -2831,7 +3048,8 @@
     "lesson": 10,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/E9PAbij6wosZwJx1LtXcg7lXnRe"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/E9PAbij6wosZwJx1LtXcg7lXnRe",
+    "meaning_id": "untuk mendaki"
   },
   {
     "id": "imported-218-呼吸",
@@ -2844,7 +3062,8 @@
     "lesson": 10,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/AVQWb9oxMosSeGxvdq2cj0mwnTd"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/AVQWb9oxMosSeGxvdq2cj0mwnTd",
+    "meaning_id": "untuk bernapas"
   },
   {
     "id": "imported-219-忙",
@@ -2857,7 +3076,8 @@
     "lesson": 10,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/PnDhb8i9eoJ0EBxwTSwcQHJnnVe"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/PnDhb8i9eoJ0EBxwTSwcQHJnnVe",
+    "meaning_id": "sibuk"
   },
   {
     "id": "imported-220-听说",
@@ -2870,7 +3090,8 @@
     "lesson": 10,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/MFtqbdEtgovZSoxzHvCceGV2nIe"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/MFtqbdEtgovZSoxzHvCceGV2nIe",
+    "meaning_id": "dikatakan / didengar"
   },
   {
     "id": "imported-221-出发",
@@ -2883,7 +3104,8 @@
     "lesson": 10,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/A3t1bpqd5oapYaxmNiUcNid3nzb"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/A3t1bpqd5oapYaxmNiUcNid3nzb",
+    "meaning_id": "untuk berangkat"
   },
   {
     "id": "imported-222-找",
@@ -2896,7 +3118,8 @@
     "lesson": 10,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/EsMibFHLTo2A9Gx2VQYc7Ny0nfb"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/EsMibFHLTo2A9Gx2VQYc7Ny0nfb",
+    "meaning_id": "untuk mencari"
   },
   {
     "id": "imported-223-大家",
@@ -2909,7 +3132,8 @@
     "lesson": 10,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/UGxgbn6h8oZq0Axl4H9c8ne5nsf"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/UGxgbn6h8oZq0Axl4H9c8ne5nsf",
+    "meaning_id": "semuanya"
   },
   {
     "id": "imported-224-累",
@@ -2922,7 +3146,8 @@
     "lesson": 10,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/HmFsbkwtpos49Bxu2pjciRGLnnh"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/HmFsbkwtpos49Bxu2pjciRGLnnh",
+    "meaning_id": "lelah"
   },
   {
     "id": "imported-225-觉得",
@@ -2935,7 +3160,8 @@
     "lesson": 10,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/VAPnbjZFZofs2Ix4MuPcaf8ynJh"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/VAPnbjZFZofs2Ix4MuPcaf8ynJh",
+    "meaning_id": "merasakan/berpikir"
   },
   {
     "id": "imported-226-休息",
@@ -2948,7 +3174,8 @@
     "lesson": 10,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/LJF9bTx2voAgb9xnPeWcxiIwnFd"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/LJF9bTx2voAgb9xnPeWcxiIwnFd",
+    "meaning_id": "untuk beristirahat"
   },
   {
     "id": "imported-227-一下",
@@ -2961,7 +3188,8 @@
     "lesson": 10,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/C0j1babP2ourRGxOeCYcZUeznHb"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/C0j1babP2ourRGxOeCYcZUeznHb",
+    "meaning_id": "(sebentar/sebentar)"
   },
   {
     "id": "imported-228-小",
@@ -2974,7 +3202,8 @@
     "lesson": 10,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/DxrEbll3yo9zUgxD7YYcPPwMn6D"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/DxrEbll3yo9zUgxD7YYcPPwMn6D",
+    "meaning_id": "kecil"
   },
   {
     "id": "imported-229-茶馆",
@@ -2987,7 +3216,8 @@
     "lesson": 10,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/AT4hbKjjXo1bHoxZYDlcx1K0nYc"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/AT4hbKjjXo1bHoxZYDlcx1K0nYc",
+    "meaning_id": "kedai teh"
   },
   {
     "id": "imported-230-茶",
@@ -3000,7 +3230,8 @@
     "lesson": 10,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Pwo5bvHWxozjjvxwLUEcjIQcngb"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Pwo5bvHWxozjjvxwLUEcjIQcngb",
+    "meaning_id": "teh"
   },
   {
     "id": "imported-231-喝",
@@ -3013,7 +3244,8 @@
     "lesson": 10,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/FnIjbhfgKo5ClFxT9zVcm7gtnAQ"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/FnIjbhfgKo5ClFxT9zVcm7gtnAQ",
+    "meaning_id": "untuk minum"
   },
   {
     "id": "imported-232-一点儿",
@@ -3026,7 +3258,8 @@
     "lesson": 10,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/WDzhbjwukojFmmxeM2Ac2BJNnZb"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/WDzhbjwukojFmmxeM2Ac2BJNnZb",
+    "meaning_id": "sedikit / sedikit"
   },
   {
     "id": "imported-233-同屋",
@@ -3039,7 +3272,8 @@
     "lesson": 11,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/R5Chbs0LIo6Fnox8TbYckzINnSh"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/R5Chbs0LIo6Fnox8TbYckzINnSh",
+    "meaning_id": "teman sekamar"
   },
   {
     "id": "imported-234-在",
@@ -3052,7 +3286,8 @@
     "lesson": 11,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/DbERbVhvjoOEMqxVvkRcdEVnnrh"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/DbERbVhvjoOEMqxVvkRcdEVnnrh",
+    "meaning_id": "di / berada di"
   },
   {
     "id": "imported-235-家",
@@ -3065,7 +3300,8 @@
     "lesson": 11,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/VkHmbjafOowRSWx1V58cETfjnIh"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/VkHmbjafOowRSWx1V58cETfjnIh",
+    "meaning_id": "rumah"
   },
   {
     "id": "imported-236-汽车",
@@ -3078,7 +3314,8 @@
     "lesson": 11,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/HNRNbF2g2oOIXexXGM9c6mpXnIf"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/HNRNbF2g2oOIXexXGM9c6mpXnIf",
+    "meaning_id": "mobil / mobil"
   },
   {
     "id": "imported-237-公司",
@@ -3091,7 +3328,8 @@
     "lesson": 11,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/HViibmyzqohxqMxVqTgcYfNMnrf"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/HViibmyzqohxqMxVqTgcYfNMnrf",
+    "meaning_id": "perusahaan"
   },
   {
     "id": "imported-238-工作",
@@ -3104,7 +3342,8 @@
     "lesson": 11,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/IhGJbEeVTomvdgxaWylcPssOnOh"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/IhGJbEeVTomvdgxaWylcPssOnOh",
+    "meaning_id": "untuk bekerja/bekerja"
   },
   {
     "id": "imported-239-从",
@@ -3117,7 +3356,8 @@
     "lesson": 11,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/YG1qbZlkno4oJ7x6J7Qcnw58nJb"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/YG1qbZlkno4oJ7x6J7Qcnw58nJb",
+    "meaning_id": "dari"
   },
   {
     "id": "imported-240-到",
@@ -3130,7 +3370,8 @@
     "lesson": 11,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/W0dobD2HIomLJTxqGxacC1eOnph"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/W0dobD2HIomLJTxqGxacC1eOnph",
+    "meaning_id": "ke / tiba di"
   },
   {
     "id": "imported-241-上班",
@@ -3143,7 +3384,8 @@
     "lesson": 11,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/TXiwbC6q3o7FEmxfKdiclyaNnIb"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/TXiwbC6q3o7FEmxfKdiclyaNnIb",
+    "meaning_id": "untuk pergi bekerja"
   },
   {
     "id": "imported-242-周末",
@@ -3156,7 +3398,8 @@
     "lesson": 11,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/XdhHb8GJVolZoHxaWksc0GYznmh"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/XdhHb8GJVolZoHxaWksc0GYznmh",
+    "meaning_id": "akhir pekan"
   },
   {
     "id": "imported-243-平时",
@@ -3169,7 +3412,8 @@
     "lesson": 11,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/XUBqb7nf3oWkB0xrR5QcCChwnxh"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/XUBqb7nf3oWkB0xrR5QcCChwnxh",
+    "meaning_id": "biasanya"
   },
   {
     "id": "imported-244-学校",
@@ -3182,7 +3426,8 @@
     "lesson": 11,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/D1hVbPOKRoVm5wxtpsjcTyyfnRh"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/D1hVbPOKRoVm5wxtpsjcTyyfnRh",
+    "meaning_id": "sekolah"
   },
   {
     "id": "imported-245-食堂",
@@ -3195,7 +3440,8 @@
     "lesson": 11,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/MaNVbj91ioh1zfx603wcztljnkb"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/MaNVbj91ioh1zfx603wcztljnkb",
+    "meaning_id": "kantin/ruang makan"
   },
   {
     "id": "imported-246-菜",
@@ -3208,7 +3454,8 @@
     "lesson": 11,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Lakzbl6VCoOm1nxpl6Sc6sc7nDe"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Lakzbl6VCoOm1nxpl6Sc6sc7nDe",
+    "meaning_id": "hidangan/sayur"
   },
   {
     "id": "imported-247-做饭",
@@ -3221,7 +3468,8 @@
     "lesson": 11,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/KyQjbt31poWJhYxfnDbcCxadnXf"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/KyQjbt31poWJhYxfnDbcCxadnXf",
+    "meaning_id": "untuk memasak"
   },
   {
     "id": "imported-248-聊天儿",
@@ -3234,7 +3482,8 @@
     "lesson": 11,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/TvbxbHwvYorIdQxbu1Oc1qZJn6d"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/TvbxbHwvYorIdQxbu1Oc1qZJn6d",
+    "meaning_id": "untuk mengobrol"
   },
   {
     "id": "imported-249-……的时候",
@@ -3247,7 +3496,8 @@
     "lesson": 11,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Lg0JbrisToGmMoxnpfTcWRx3noc"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Lg0JbrisToGmMoxnpfTcWRx3noc",
+    "meaning_id": "kapan... / pada saat..."
   },
   {
     "id": "imported-250-学期",
@@ -3260,7 +3510,8 @@
     "lesson": 12,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/E7Xbbpb0qoczqsxOvKUcUlWdnpd"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/E7Xbbpb0qoczqsxOvKUcUlWdnpd",
+    "meaning_id": "semester/istilah"
   },
   {
     "id": "imported-251-门",
@@ -3273,7 +3524,8 @@
     "lesson": 12,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/CUIdbcqnboHICox9Qujc2jTmnEb"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/CUIdbcqnboHICox9Qujc2jTmnEb",
+    "meaning_id": "(MW untuk kursus)"
   },
   {
     "id": "imported-252-对……感兴趣",
@@ -3286,7 +3538,8 @@
     "lesson": 12,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/TzWHbxfWyo04TYxbBNdc3plJnIc"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/TzWHbxfWyo04TYxbBNdc3plJnIc",
+    "meaning_id": "agar tertarik..."
   },
   {
     "id": "imported-253-对……有兴趣",
@@ -3299,7 +3552,8 @@
     "lesson": 12,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Ytr4bROAdomqTfxmACVcXOU2nid"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Ytr4bROAdomqTfxmACVcXOU2nid",
+    "meaning_id": "untuk memiliki minat pada..."
   },
   {
     "id": "imported-254-书法",
@@ -3312,7 +3566,8 @@
     "lesson": 12,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/AgWjbFz4ooNycWxBvMscM965nSh"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/AgWjbFz4ooNycWxBvMscM965nSh",
+    "meaning_id": "kaligrafi"
   },
   {
     "id": "imported-255-太极拳",
@@ -3325,7 +3580,8 @@
     "lesson": 12,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/FIPRbRc5Vos0CnxUWSXcpETBnye"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/FIPRbRc5Vos0CnxUWSXcpETBnye",
+    "meaning_id": "tai chi"
   },
   {
     "id": "imported-256-可是",
@@ -3338,7 +3594,8 @@
     "lesson": 12,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/DMKkb3CTYoYeVyxsnbLcg6lrnWg"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/DMKkb3CTYoYeVyxsnbLcg6lrnWg",
+    "meaning_id": "tapi"
   },
   {
     "id": "imported-257-一样",
@@ -3351,7 +3608,8 @@
     "lesson": 12,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/ORQYbYCIgozpJgxpPqIcym5rn4f"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/ORQYbYCIgozpJgxpPqIcym5rn4f",
+    "meaning_id": "sama"
   },
   {
     "id": "imported-258-不一样",
@@ -3364,7 +3622,8 @@
     "lesson": 12,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/QWxKbXM70ott0lxzBYOc8Z1ineg"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/QWxKbXM70ott0lxzBYOc8Z1ineg",
+    "meaning_id": "berbeda/tidak sama"
   },
   {
     "id": "imported-259-选",
@@ -3377,7 +3636,8 @@
     "lesson": 12,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/SagrbVyHOornGvx1SSiceNyVnpc"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/SagrbVyHOornGvx1SSiceNyVnpc",
+    "meaning_id": "untuk memilih / memilih"
   },
   {
     "id": "imported-260-还是",
@@ -3390,7 +3650,8 @@
     "lesson": 12,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/QwgfbhoPWocoLaxVtBEcEuyQn0f"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/QwgfbhoPWocoLaxVtBEcEuyQn0f",
+    "meaning_id": "atau (dalam pertanyaan)"
   },
   {
     "id": "imported-261-或者",
@@ -3403,7 +3664,8 @@
     "lesson": 12,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/XefcbX7B5oa09mxbRwZcM5yFnpd"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/XefcbX7B5oa09mxbRwZcM5yFnpd",
+    "meaning_id": "atau"
   },
   {
     "id": "imported-262-咖啡",
@@ -3416,7 +3678,8 @@
     "lesson": 12,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/QOPYbBNasoinJ7x8IAZcodmFnDD"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/QOPYbBNasoinJ7x8IAZcodmFnDD",
+    "meaning_id": "kopi"
   },
   {
     "id": "imported-263-红茶",
@@ -3429,7 +3692,8 @@
     "lesson": 12,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/HkxCboTpdoaehnx1bDWcB9PnnBc"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/HkxCboTpdoaehnx1bDWcB9PnnBc",
+    "meaning_id": "teh hitam"
   },
   {
     "id": "imported-264-绿茶",
@@ -3442,7 +3706,8 @@
     "lesson": 12,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/HHxubipNzozqaHxFfTAcy20DnXg"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/HHxubipNzozqaHxFfTAcy20DnXg",
+    "meaning_id": "teh hijau"
   },
   {
     "id": "imported-265-杯",
@@ -3455,7 +3720,8 @@
     "lesson": 12,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/NzDCb8RcIo7XOnxpXdJckcX6nIc"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/NzDCb8RcIo7XOnxpXdJckcX6nIc",
+    "meaning_id": "(MW: cangkir)"
   },
   {
     "id": "imported-266-没错儿",
@@ -3468,7 +3734,8 @@
     "lesson": 12,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/WgQQbVqREo2ca7xHQNqci53snbf"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/WgQQbVqREo2ca7xHQNqci53snbf",
+    "meaning_id": "itu benar/benar"
   },
   {
     "id": "imported-267-租",
@@ -3481,7 +3748,8 @@
     "lesson": 13,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/VFY2bb9HcoVSKOx1B7Hcy0tunfe"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/VFY2bb9HcoVSKOx1B7Hcy0tunfe",
+    "meaning_id": "untuk menyewa"
   },
   {
     "id": "imported-268-房子",
@@ -3494,7 +3762,8 @@
     "lesson": 13,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Gs3Hb0ovtog7UGxy3bQcgPwLnth"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Gs3Hb0ovtog7UGxy3bQcgPwLnth",
+    "meaning_id": "rumah / apartemen"
   },
   {
     "id": "imported-269-套",
@@ -3507,7 +3776,8 @@
     "lesson": 13,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/SmycbmsKboaEo5xDlKzclnVdnwb"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/SmycbmsKboaEo5xDlKzclnVdnwb",
+    "meaning_id": "(MW untuk rumah)"
   },
   {
     "id": "imported-270-那",
@@ -3520,7 +3790,8 @@
     "lesson": 13,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/UrvrbKSBAoSYpyxWa2Cc9wMRnFh"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/UrvrbKSBAoSYpyxWa2Cc9wMRnFh",
+    "meaning_id": "itu"
   },
   {
     "id": "imported-271-房租",
@@ -3533,7 +3804,8 @@
     "lesson": 13,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/VpUgb2e1UoF0lwxUVbocgu6jnVg"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/VpUgb2e1UoF0lwxUVbocgu6jnVg",
+    "meaning_id": "sewa (untuk perumahan)"
   },
   {
     "id": "imported-272-上",
@@ -3546,7 +3818,8 @@
     "lesson": 13,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/FcwGbNApBoRPp0x0A9Ac0uaMnjg"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/FcwGbNApBoRPp0x0A9Ac0uaMnjg",
+    "meaning_id": "(akhiran, misalnya di lantai atas)"
   },
   {
     "id": "imported-273-每",
@@ -3559,7 +3832,8 @@
     "lesson": 13,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/FqovbJpNfoTmnaxJFeJcvqfdnnc"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/FqovbJpNfoTmnaxJFeJcvqfdnnc",
+    "meaning_id": "setiap / masing-masing"
   },
   {
     "id": "imported-274-了",
@@ -3572,7 +3846,8 @@
     "lesson": 13,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/X6m6bBSemoPdmAxwsdncGO9tnFf"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/X6m6bBSemoPdmAxwsdncGO9tnFf",
+    "meaning_id": "(partikel aspek)"
   },
   {
     "id": "imported-275-旁边",
@@ -3585,7 +3860,8 @@
     "lesson": 13,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/MJOwbwvlyoPrkoxT5cucA5LQncc"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/MJOwbwvlyoPrkoxT5cucA5LQncc",
+    "meaning_id": "di samping / di samping"
   },
   {
     "id": "imported-276-方便",
@@ -3598,7 +3874,8 @@
     "lesson": 13,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/O7wAbHnd0omgBQxl1eHc8bAAnQg"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/O7wAbHnd0omgBQxl1eHc8bAAnQg",
+    "meaning_id": "nyaman"
   },
   {
     "id": "imported-277-大",
@@ -3611,7 +3888,8 @@
     "lesson": 13,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/RXMNbGxddoCF6yx9Rnacac2anEc"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/RXMNbGxddoCF6yx9Rnacac2anEc",
+    "meaning_id": "besar / besar"
   },
   {
     "id": "imported-278-贵",
@@ -3624,7 +3902,8 @@
     "lesson": 13,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/WOkpbqmHIoLUx7xPOP0cMnRIn8f"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/WOkpbqmHIoLUx7xPOP0cMnRIn8f",
+    "meaning_id": "mahal"
   },
   {
     "id": "imported-279-满意",
@@ -3637,7 +3916,8 @@
     "lesson": 13,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/OF1xbe19ho4W8Dx4HrVcKTxynab"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/OF1xbe19ho4W8Dx4HrVcKTxynab",
+    "meaning_id": "untuk merasa puas"
   },
   {
     "id": "imported-280-又",
@@ -3650,7 +3930,8 @@
     "lesson": 13,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/J5BYbd3pjoLInGxXHRXcjIY5nve"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/J5BYbd3pjoLInGxXHRXcjIY5nve",
+    "meaning_id": "lagi / juga"
   },
   {
     "id": "imported-281-最后",
@@ -3663,7 +3944,8 @@
     "lesson": 13,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Io0BbmcS7ovuXmxDsUTcQ8AZnnc"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Io0BbmcS7ovuXmxDsUTcQ8AZnnc",
+    "meaning_id": "akhirnya / akhirnya"
   },
   {
     "id": "imported-282-今年",
@@ -3676,7 +3958,8 @@
     "lesson": 14,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/ACuub6ZfHoGH0CxqipSciwVinze"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/ACuub6ZfHoGH0CxqipSciwVinze",
+    "meaning_id": "tahun ini"
   },
   {
     "id": "imported-283-冬天",
@@ -3689,7 +3972,8 @@
     "lesson": 14,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/U61rbylnJolCuWx4n78cvZQgnPf"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/U61rbylnJolCuWx4n78cvZQgnPf",
+    "meaning_id": "musim dingin"
   },
   {
     "id": "imported-284-特别",
@@ -3702,7 +3986,8 @@
     "lesson": 14,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/BQERbLeI4oReVWxNeBRcZ66pnjh"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/BQERbLeI4oReVWxNeBRcZ66pnjh",
+    "meaning_id": "khususnya/khususnya"
   },
   {
     "id": "imported-285-冷",
@@ -3715,7 +4000,8 @@
     "lesson": 14,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/HBdKbhAiBoV4FCxa5KnckUjxnMg"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/HBdKbhAiBoV4FCxa5KnckUjxnMg",
+    "meaning_id": "dingin"
   },
   {
     "id": "imported-286-穿",
@@ -3728,7 +4014,8 @@
     "lesson": 14,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/MqSybvkB6oWJIXxHCNVcvEzFnrh"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/MqSybvkB6oWJIXxHCNVcvEzFnrh",
+    "meaning_id": "untuk dipakai"
   },
   {
     "id": "imported-287-衣服",
@@ -3741,7 +4028,8 @@
     "lesson": 14,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/ZEwWbYgCYoa6DcxH2rYcLIKSnxd"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/ZEwWbYgCYoa6DcxH2rYcLIKSnxd",
+    "meaning_id": "pakaian"
   },
   {
     "id": "imported-288-毛衣",
@@ -3754,7 +4042,8 @@
     "lesson": 14,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/XyNgbZquro0udgx9vlvcn4SHnQb"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/XyNgbZquro0udgx9vlvcn4SHnQb",
+    "meaning_id": "sweter"
   },
   {
     "id": "imported-289-羽绒服",
@@ -3767,7 +4056,8 @@
     "lesson": 14,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/BdZKbxnMRolWebxt0STcL7GUnuf"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/BdZKbxnMRolWebxt0STcL7GUnuf",
+    "meaning_id": "jaket bawah"
   },
   {
     "id": "imported-290-件",
@@ -3780,7 +4070,8 @@
     "lesson": 14,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/BSHPbbv2YoRIeVxP4wrcOgNMnIf"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/BSHPbbv2YoRIeVxP4wrcOgNMnIf",
+    "meaning_id": "(MW untuk pakaian)"
   },
   {
     "id": "imported-291-感冒",
@@ -3793,7 +4084,8 @@
     "lesson": 14,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/JctNbjBeUo1rvaxtMtSccuClnzg"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/JctNbjBeUo1rvaxtMtSccuClnzg",
+    "meaning_id": "untuk masuk angin"
   },
   {
     "id": "imported-292-厚",
@@ -3806,7 +4098,8 @@
     "lesson": 14,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/MRuEb6IzJoasC6x6lhuc6oYhnYb"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/MRuEb6IzJoasC6x6lhuc6oYhnYb",
+    "meaning_id": "tebal"
   },
   {
     "id": "imported-293-趟",
@@ -3819,7 +4112,8 @@
     "lesson": 14,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Wydjbr0xhoxqRFxldZqcjnDcnoe"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Wydjbr0xhoxqRFxldZqcjnDcnoe",
+    "meaning_id": "(MW untuk perjalanan)"
   },
   {
     "id": "imported-294-商场",
@@ -3832,7 +4126,8 @@
     "lesson": 14,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/WE7jbq6mMoMNIHxLaBncE0sFnjd"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/WE7jbq6mMoMNIHxLaBncE0sFnjd",
+    "meaning_id": "mal/pusat perbelanjaan"
   },
   {
     "id": "imported-295-里",
@@ -3845,7 +4140,8 @@
     "lesson": 14,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/OFHUbt1NwoRdMkxDS7ac8krhnuD"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/OFHUbt1NwoRdMkxDS7ac8krhnuD",
+    "meaning_id": "di dalam"
   },
   {
     "id": "imported-296-真",
@@ -3858,7 +4154,8 @@
     "lesson": 14,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Tk0JbnqdzoKCk2xjXjHcfNixnYd"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Tk0JbnqdzoKCk2xjXjHcfNixnYd",
+    "meaning_id": "sungguh / sungguh"
   },
   {
     "id": "imported-297-就",
@@ -3871,7 +4168,8 @@
     "lesson": 14,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/X3k9bhMtKoKiETxoC8lcc3QWnle"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/X3k9bhMtKoKiETxoC8lcc3QWnle",
+    "meaning_id": "lalu / adil"
   },
   {
     "id": "imported-298-还",
@@ -3884,7 +4182,8 @@
     "lesson": 14,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/BAPrbMCl9o76sdxmucTcSnXvnkh"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/BAPrbMCl9o76sdxmucTcSnXvnkh",
+    "meaning_id": "masih / juga"
   },
   {
     "id": "imported-299-但是",
@@ -3897,7 +4196,8 @@
     "lesson": 14,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/B2x4bV7BFoP14nxPiGpc0CKvnef"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/B2x4bV7BFoP14nxPiGpc0CKvnef",
+    "meaning_id": "tapi"
   },
   {
     "id": "imported-300-打工",
@@ -3910,7 +4210,8 @@
     "lesson": 15,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/NKONbB6aNoVL4ixtFeWcVDS6nph"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/NKONbB6aNoVL4ixtFeWcVDS6nph",
+    "meaning_id": "untuk bekerja paruh waktu"
   },
   {
     "id": "imported-301-挣钱",
@@ -3923,7 +4224,8 @@
     "lesson": 15,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/DtRmbaifDod4BPxl5HAcLobonlJ"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/DtRmbaifDod4BPxl5HAcLobonlJ",
+    "meaning_id": "untuk mendapatkan uang"
   },
   {
     "id": "imported-302-告诉",
@@ -3936,7 +4238,8 @@
     "lesson": 15,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/TiTrbT5Fjo74MkxJi46cckbcnse"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/TiTrbT5Fjo74MkxJi46cckbcnse",
+    "meaning_id": "untuk memberitahu"
   },
   {
     "id": "imported-303-要",
@@ -3949,7 +4252,8 @@
     "lesson": 15,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/ZNGFbQcv0oc9U1xdCcMc0QIlnkh"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/ZNGFbQcv0oc9U1xdCcMc0QIlnkh",
+    "meaning_id": "ingin/membutuhkan"
   },
   {
     "id": "imported-304-会",
@@ -3962,7 +4266,8 @@
     "lesson": 15,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/PqjpbvDCGo0pFFxMwcGceC2Tnpb"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/PqjpbvDCGo0pFFxMwcGceC2Tnpb",
+    "meaning_id": "untuk mengetahui caranya"
   },
   {
     "id": "imported-305-可以",
@@ -3975,7 +4280,8 @@
     "lesson": 15,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/IkmPb87UAoPT5nxP6JucRe6Enkl"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/IkmPb87UAoPT5nxP6JucRe6Enkl",
+    "meaning_id": "bisa / mungkin"
   },
   {
     "id": "imported-306-能",
@@ -3988,7 +4294,8 @@
     "lesson": 15,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/ApPDbcOVLoqGZkx2HzOcDg0dnqd"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/ApPDbcOVLoqGZkx2HzOcDg0dnqd",
+    "meaning_id": "bisa / mampu"
   },
   {
     "id": "imported-307-当",
@@ -4001,7 +4308,8 @@
     "lesson": 15,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/WxvYbkmT3oQamNxPHbbcZuUbnQh"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/WxvYbkmT3oQamNxPHbbcZuUbnQh",
+    "meaning_id": "untuk melayani sebagai / bekerja sebagai"
   },
   {
     "id": "imported-308-合适",
@@ -4014,7 +4322,8 @@
     "lesson": 15,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/QQG2bOU0jochcxxAqyZclSnPndP"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/QQG2bOU0jochcxxAqyZclSnPndP",
+    "meaning_id": "cocok/sesuai"
   },
   {
     "id": "imported-309-辅导",
@@ -4027,7 +4336,8 @@
     "lesson": 15,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/MvtXbg2TSotlZ1xaApuc56n7nTh"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/MvtXbg2TSotlZ1xaApuc56n7nTh",
+    "meaning_id": "untuk mengajar"
   },
   {
     "id": "imported-310-互相",
@@ -4040,7 +4350,8 @@
     "lesson": 15,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/NjBhbfUYHosRYUxviimc7awynML"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/NjBhbfUYHosRYUxviimc7awynML",
+    "meaning_id": "satu sama lain / saling"
   },
   {
     "id": "imported-311-帮",
@@ -4053,7 +4364,8 @@
     "lesson": 15,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/NtNwbvYDsotTtbxK0qUcbNUTnLd"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/NtNwbvYDsotTtbxK0qUcbNUTnLd",
+    "meaning_id": "untuk membantu"
   },
   {
     "id": "imported-312-帮忙",
@@ -4066,7 +4378,8 @@
     "lesson": 15,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/DNo5beo0ToSCcXxu3aXcyEC8nug"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/DNo5beo0ToSCcXxu3aXcyEC8nug",
+    "meaning_id": "untuk membantu"
   },
   {
     "id": "imported-313-陪",
@@ -4079,7 +4392,8 @@
     "lesson": 15,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/VztGbmOnKoWKILxqw9acRGpQnie"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/VztGbmOnKoWKILxqw9acRGpQnie",
+    "meaning_id": "untuk menemani"
   },
   {
     "id": "imported-314-大学",
@@ -4092,7 +4406,8 @@
     "lesson": 15,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/BzlDbuhfWoucNAx7k0JcjsM6nVd"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/BzlDbuhfWoucNAx7k0JcjsM6nVd",
+    "meaning_id": "universitas"
   },
   {
     "id": "imported-315-餐厅",
@@ -4105,7 +4420,8 @@
     "lesson": 15,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/MfxVbVbalog3Wvxi3U4cLNQanih"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/MfxVbVbalog3Wvxi3U4cLNQanih",
+    "meaning_id": "restoran/ruang makan"
   },
   {
     "id": "imported-316-办公室",
@@ -4118,7 +4434,8 @@
     "lesson": 15,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/AqQ8b8tmDoN2bcxpq7Gc45HfnXd"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/AqQ8b8tmDoN2bcxpq7Gc45HfnXd",
+    "meaning_id": "kantor"
   },
   {
     "id": "imported-317-放假",
@@ -4131,7 +4448,8 @@
     "lesson": 15,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/ExXab3POqoyNz0x89bacr9ZCnGb"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/ExXab3POqoyNz0x89bacr9ZCnGb",
+    "meaning_id": "untuk berlibur"
   },
   {
     "id": "imported-318-旅游",
@@ -4144,7 +4462,8 @@
     "lesson": 15,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/QzgIb7OaTo6Izyxwvokc9vNJnob"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/QzgIb7OaTo6Izyxwvokc9vNJnob",
+    "meaning_id": "untuk bepergian"
   },
   {
     "id": "imported-319-假期",
@@ -4157,7 +4476,8 @@
     "lesson": 15,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/BQQob89ZloIBpfxIfO9c0idmnGh"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/BQQob89ZloIBpfxIfO9c0idmnGh",
+    "meaning_id": "liburan / liburan"
   },
   {
     "id": "imported-320-回",
@@ -4170,7 +4490,8 @@
     "lesson": 15,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/CcMqbQswcoZuv5x7k05c3urUnMb"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/CcMqbQswcoZuv5x7k05c3urUnMb",
+    "meaning_id": "untuk kembali"
   },
   {
     "id": "imported-321-开",
@@ -4183,7 +4504,8 @@
     "lesson": 15,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/XwTxbAPDxokrtEx58Xac1Ternbg"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/XwTxbAPDxokrtEx58Xac1Ternbg",
+    "meaning_id": "untuk mengemudi"
   },
   {
     "id": "imported-322-车",
@@ -4196,7 +4518,8 @@
     "lesson": 15,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/M81Rb2rUFoSlepx6OiHcY6Ldnad"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/M81Rb2rUFoSlepx6OiHcY6Ldnad",
+    "meaning_id": "mobil/kendaraan"
   },
   {
     "id": "imported-323-辆",
@@ -4209,7 +4532,8 @@
     "lesson": 15,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/BrclbMFAVoIgHYxFrEHcbJFunbg"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/BrclbMFAVoIgHYxFrEHcbJFunbg",
+    "meaning_id": "(MW untuk kendaraan)"
   },
   {
     "id": "imported-324-比较",
@@ -4222,7 +4546,8 @@
     "lesson": 15,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/JPs0bh83Go8dFAxrA8vclcLonH0"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/JPs0bh83Go8dFAxrA8vclcLonH0",
+    "meaning_id": "secara relatif/komparatif"
   },
   {
     "id": "imported-325-感谢",
@@ -4235,7 +4560,8 @@
     "lesson": 15,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/XkeZbI5qsoWzYdxaUHZcaEKHnYe"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/XkeZbI5qsoWzYdxaUHZcaEKHnYe",
+    "meaning_id": "untuk berterima kasih"
   },
   {
     "id": "imported-326-结婚",
@@ -4248,7 +4574,8 @@
     "lesson": 16,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/PyGEb04rMoix7ZxY8QkckODYnOf"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/PyGEb04rMoix7ZxY8QkckODYnOf",
+    "meaning_id": "untuk menikah"
   },
   {
     "id": "imported-327-送",
@@ -4261,7 +4588,8 @@
     "lesson": 16,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/L8HTbkiPQoqWRTxJ3ttcMlZxn9e"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/L8HTbkiPQoqWRTxJ3ttcMlZxn9e",
+    "meaning_id": "untuk memberi / hadiah (sebagai hadiah)"
   },
   {
     "id": "imported-328-份",
@@ -4274,7 +4602,8 @@
     "lesson": 16,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/TgqSb9f0Douoyyx6E5Wc4df1n9d"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/TgqSb9f0Douoyyx6E5Wc4df1n9d",
+    "meaning_id": "(MW: porsi)"
   },
   {
     "id": "imported-329-少",
@@ -4287,7 +4616,8 @@
     "lesson": 16,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/QD9jbwLJ9oTfwBxfVnAc8STMnmd"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/QD9jbwLJ9oTfwBxfVnAc8STMnmd",
+    "meaning_id": "sedikit / sedikit"
   },
   {
     "id": "imported-330-应该",
@@ -4300,7 +4630,8 @@
     "lesson": 16,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/CoGgbiiD1o0gloxhA5UcGu2nnKf"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/CoGgbiiD1o0gloxhA5UcGu2nnKf",
+    "meaning_id": "seharusnya"
   },
   {
     "id": "imported-331-希望",
@@ -4313,7 +4644,8 @@
     "lesson": 16,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/IAVybO5F1oFH1FxrXZ6cEUZhnig"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/IAVybO5F1oFH1FxrXZ6cEUZhnig",
+    "meaning_id": "untuk berharap / berharap"
   },
   {
     "id": "imported-332-参加",
@@ -4326,7 +4658,8 @@
     "lesson": 16,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/VSRabX1w9o5S6Ixzbc0cKT9fn2b"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/VSRabX1w9o5S6Ixzbc0cKT9fn2b",
+    "meaning_id": "untuk berpartisipasi/menghadiri"
   },
   {
     "id": "imported-333-婚礼",
@@ -4339,7 +4672,8 @@
     "lesson": 16,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/VMoAbBnYIoENg7xv2J2cvkeRnub"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/VMoAbBnYIoENg7xv2J2cvkeRnub",
+    "meaning_id": "pernikahan"
   },
   {
     "id": "imported-334-重要",
@@ -4352,7 +4686,8 @@
     "lesson": 16,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/NBSzbYXBto7oRExkS27cv5Exn8e"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/NBSzbYXBto7oRExkS27cv5Exn8e",
+    "meaning_id": "penting"
   },
   {
     "id": "imported-335-事情",
@@ -4365,7 +4700,8 @@
     "lesson": 16,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/YQz1bFGZqoyWe1xNMUzcB4bfnbh"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/YQz1bFGZqoyWe1xNMUzcB4bfnbh",
+    "meaning_id": "masalah / hal"
   },
   {
     "id": "imported-336-特殊",
@@ -4378,7 +4714,8 @@
     "lesson": 16,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/EtQSbBPXeo0SN4x9Aqxc9GEenuf"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/EtQSbBPXeo0SN4x9Aqxc9GEenuf",
+    "meaning_id": "istimewa"
   },
   {
     "id": "imported-337-到时候",
@@ -4391,7 +4728,8 @@
     "lesson": 16,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/U8vXbg0aOoUqpwxVn5PcWOGGnQh"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/U8vXbg0aOoUqpwxVn5PcWOGGnQh",
+    "meaning_id": "pada saat itu"
   },
   {
     "id": "imported-338-照相",
@@ -4404,7 +4742,8 @@
     "lesson": 16,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/G3FdbxIuhot5XOxMlI4cupofnre"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/G3FdbxIuhot5XOxMlI4cupofnre",
+    "meaning_id": "untuk mengambil foto"
   },
   {
     "id": "imported-339-照片",
@@ -4417,7 +4756,8 @@
     "lesson": 16,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/P83VbbHAJoyvHax758ncD0H6nmf"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/P83VbbHAJoyvHax758ncD0H6nmf",
+    "meaning_id": "foto / gambar"
   },
   {
     "id": "imported-340-有意思",
@@ -4430,7 +4770,8 @@
     "lesson": 16,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/HuYhbPBQboYywaxSlVZcSAvvnMf"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/HuYhbPBQboYywaxSlVZcSAvvnMf",
+    "meaning_id": "menarik"
   },
   {
     "id": "imported-341-一定",
@@ -4443,7 +4784,8 @@
     "lesson": 16,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/EvcwbbtN8oSUFExVUApcw43rnGd"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/EvcwbbtN8oSUFExVUApcw43rnGd",
+    "meaning_id": "tentu / pasti"
   },
   {
     "id": "imported-342-亲戚",
@@ -4456,7 +4798,8 @@
     "lesson": 16,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/UidUbaQfkogVOJxQgz8croAKnRd"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/UidUbaQfkogVOJxQgz8croAKnRd",
+    "meaning_id": "saudara/saudara"
   },
   {
     "id": "imported-343-麻烦",
@@ -4469,7 +4812,8 @@
     "lesson": 16,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/EPpIb9luboT3UYxqeIbcQHx0n0b"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/EPpIb9luboT3UYxqeIbcQHx0n0b",
+    "meaning_id": "menyusahkan / mengganggu"
   },
   {
     "id": "imported-344-给",
@@ -4482,7 +4826,8 @@
     "lesson": 16,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/U3KRbh42XoAqktxVHFOc0yFXnMh"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/U3KRbh42XoAqktxVHFOc0yFXnMh",
+    "meaning_id": "untuk memberi"
   },
   {
     "id": "imported-345-简单",
@@ -4495,7 +4840,8 @@
     "lesson": 16,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/CRkCbSxeroYqNnxjw9DcnU2tnuh"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/CRkCbSxeroYqNnxjw9DcnU2tnuh",
+    "meaning_id": "sederhana"
   },
   {
     "id": "imported-346-办法",
@@ -4508,7 +4854,8 @@
     "lesson": 16,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/OGFTbzOJIoSPWmxFnVgcz8UPn3g"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/OGFTbzOJIoSPWmxFnVgcz8UPn3g",
+    "meaning_id": "metode / cara"
   },
   {
     "id": "imported-347-节日",
@@ -4521,7 +4868,8 @@
     "lesson": 16,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/SkG5b3u2toAs3FxNTM1ci50Sn7Z"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/SkG5b3u2toAs3FxNTM1ci50Sn7Z",
+    "meaning_id": "hari raya / hari libur"
   },
   {
     "id": "imported-348-过",
@@ -4534,7 +4882,8 @@
     "lesson": 16,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/WnsUbLqEgoGnlrxgDf6csDzknAh"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/WnsUbLqEgoGnlrxgDf6csDzknAh",
+    "meaning_id": "untuk merayakan / melewati (liburan)"
   },
   {
     "id": "imported-349-带",
@@ -4547,7 +4896,8 @@
     "lesson": 16,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Q0grbUWy6oUSPqxsk8mcMTKanl5"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Q0grbUWy6oUSPqxsk8mcMTKanl5",
+    "meaning_id": "untuk membawa / mengambil / membawa"
   },
   {
     "id": "imported-350-束",
@@ -4560,7 +4910,8 @@
     "lesson": 16,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/MlgDbtgP0oxj0Bx1t6acYOUYnlf"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/MlgDbtgP0oxj0Bx1t6acYOUYnlf",
+    "meaning_id": "(MW: banyak)"
   },
   {
     "id": "imported-351-好吃",
@@ -4573,7 +4924,8 @@
     "lesson": 16,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/P2ECbVg39orUc2xssh3cySA9nbe"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/P2ECbVg39orUc2xssh3cySA9nbe",
+    "meaning_id": "enak/enak"
   },
   {
     "id": "imported-352-酒",
@@ -4586,7 +4938,8 @@
     "lesson": 16,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/EYI6b0WC4o164hxs8OqczcCsnBg"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/EYI6b0WC4o164hxs8OqczcCsnBg",
+    "meaning_id": "anggur / alkohol"
   },
   {
     "id": "imported-353-当然",
@@ -4599,7 +4952,8 @@
     "lesson": 16,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/USiRbUmqeoBTryxtpz6cYLDVnwe"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/USiRbUmqeoBTryxtpz6cYLDVnwe",
+    "meaning_id": "tentu saja"
   },
   {
     "id": "imported-354-做客",
@@ -4612,7 +4966,8 @@
     "lesson": 17,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/SGYBbS1gvockQxxkKfVcUj61nFb"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/SGYBbS1gvockQxxkKfVcUj61nFb",
+    "meaning_id": "untuk menjadi tamu"
   },
   {
     "id": "imported-355-爱人",
@@ -4625,7 +4980,8 @@
     "lesson": 17,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/X6hNbuCx5ohHkhxkU33cq3ONnWe"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/X6hNbuCx5ohHkhxkU33cq3ONnWe",
+    "meaning_id": "pasangan (suami/istri)"
   },
   {
     "id": "imported-356-教",
@@ -4638,7 +4994,8 @@
     "lesson": 17,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/FdOGbhg5ooLAxoxdRyCc7NvmnUe"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/FdOGbhg5ooLAxoxdRyCc7NvmnUe",
+    "meaning_id": "untuk mengajar"
   },
   {
     "id": "imported-357-包",
@@ -4651,7 +5008,8 @@
     "lesson": 17,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/PUOhbOzeAou4G7xsq7pceCidnPc"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/PUOhbOzeAou4G7xsq7pceCidnPc",
+    "meaning_id": "untuk membungkus"
   },
   {
     "id": "imported-358-饺子",
@@ -4664,7 +5022,8 @@
     "lesson": 17,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/ESjVbElPRoPYS1xlW6Rc6YFUnAg"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/ESjVbElPRoPYS1xlW6Rc6YFUnAg",
+    "meaning_id": "pangsit"
   },
   {
     "id": "imported-359-葡萄酒",
@@ -4677,7 +5036,8 @@
     "lesson": 17,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Qww7bNbaBoBfaCx8MQac5DwlnHe"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Qww7bNbaBoBfaCx8MQac5DwlnHe",
+    "meaning_id": "anggur"
   },
   {
     "id": "imported-360-啤酒",
@@ -4690,7 +5050,8 @@
     "lesson": 17,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/ZrFLbVSkYoecWCx5RUYcbx7cnqh"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/ZrFLbVSkYoecWCx5RUYcbx7cnqh",
+    "meaning_id": "bir"
   },
   {
     "id": "imported-361-才",
@@ -4703,7 +5064,8 @@
     "lesson": 17,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/SJcFbawNvonPu1xS3MYcTke9nIg"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/SJcFbawNvonPu1xS3MYcTke9nIg",
+    "meaning_id": "hanya / kemudian"
   },
   {
     "id": "imported-362-热闹",
@@ -4716,7 +5078,8 @@
     "lesson": 17,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Gp5BbGzqqoCPx4xrBxtcVc4UnDe"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Gp5BbGzqqoCPx4xrBxtcVc4UnDe",
+    "meaning_id": "ramai/ramai"
   },
   {
     "id": "imported-363-最近",
@@ -4729,7 +5092,8 @@
     "lesson": 17,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/OGKabxMfsoS9LwxJgnmcXTZsnJg"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/OGKabxMfsoS9LwxJgnmcXTZsnJg",
+    "meaning_id": "baru-baru ini"
   },
   {
     "id": "imported-364-说话",
@@ -4742,7 +5106,8 @@
     "lesson": 17,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Aa7kbNXTXo5nJyxmBxrcGEUynEc"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Aa7kbNXTXo5nJyxmBxrcGEUynEc",
+    "meaning_id": "untuk berbicara/berbicara"
   },
   {
     "id": "imported-365-第一",
@@ -4755,7 +5120,8 @@
     "lesson": 17,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Vp1Ebam2AogyynxMy9tcvPfnnsM"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Vp1Ebam2AogyynxMy9tcvPfnnsM",
+    "meaning_id": "pertama"
   },
   {
     "id": "imported-366-第",
@@ -4768,7 +5134,8 @@
     "lesson": 17,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/W3dubEPk7oSD5QxdZvwcww2ynBf"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/W3dubEPk7oSD5QxdZvwcww2ynBf",
+    "meaning_id": "(awalan ordinal)"
   },
   {
     "id": "imported-367-次",
@@ -4781,7 +5148,8 @@
     "lesson": 17,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Etaobwvk8onuzCxYvzpctn4RnKd"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Etaobwvk8onuzCxYvzpctn4RnKd",
+    "meaning_id": "(MW untuk kali)"
   },
   {
     "id": "imported-368-进步",
@@ -4794,7 +5162,8 @@
     "lesson": 17,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/DX3jbsNoxoFuyHxo7e0cHNEznhf"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/DX3jbsNoxoFuyHxo7e0cHNEznhf",
+    "meaning_id": "kemajuan / untuk meningkatkan"
   },
   {
     "id": "imported-369-努力",
@@ -4807,7 +5176,8 @@
     "lesson": 17,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/R3rUblxx3oKsWWxiAflc5ZYQnTc"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/R3rUblxx3oKsWWxiAflc5ZYQnTc",
+    "meaning_id": "pekerja keras / berusaha"
   },
   {
     "id": "imported-370-总是",
@@ -4820,7 +5190,8 @@
     "lesson": 17,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/M8bWbz9wjo0ntYxjeEQcNuZsnyh"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/M8bWbz9wjo0ntYxjeEQcNuZsnyh",
+    "meaning_id": "selalu"
   },
   {
     "id": "imported-371-最少",
@@ -4833,7 +5204,8 @@
     "lesson": 18,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Gp3QbevCCoIzEPxkS5ZcjqWSnJg"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Gp3QbevCCoIzEPxkS5ZcjqWSnJg",
+    "meaning_id": "setidaknya / minimal"
   },
   {
     "id": "imported-372-小时",
@@ -4846,7 +5218,8 @@
     "lesson": 18,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Tzqbb5O9boWHNhx5i05cXyCtn6c"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Tzqbb5O9boWHNhx5i05cXyCtn6c",
+    "meaning_id": "jam"
   },
   {
     "id": "imported-373-网",
@@ -4859,7 +5232,8 @@
     "lesson": 18,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/LIrEbauHOoqxqPxMUkUcjUn7nig"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/LIrEbauHOoqxqPxMUkUcjUn7nig",
+    "meaning_id": "internet/jaringan"
   },
   {
     "id": "imported-374-不常",
@@ -4872,7 +5246,8 @@
     "lesson": 18,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/HaOibUqoRooFyFxNKoUcg8N5nue"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/HaOibUqoRooFyFxNKoUcg8N5nue",
+    "meaning_id": "tidak sering"
   },
   {
     "id": "imported-375-上",
@@ -4885,7 +5260,8 @@
     "lesson": 18,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Fnn2bGlmOoyhLKxYWMBccA1cnEd"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Fnn2bGlmOoyhLKxYWMBccA1cnEd",
+    "meaning_id": "(pergi) daring"
   },
   {
     "id": "imported-376-新闻",
@@ -4898,7 +5274,8 @@
     "lesson": 18,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/PjcmbtwiKoXITdxM2vMcfhGZnpf"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/PjcmbtwiKoXITdxM2vMcfhGZnpf",
+    "meaning_id": "berita"
   },
   {
     "id": "imported-377-另外",
@@ -4911,7 +5288,8 @@
     "lesson": 18,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/NxxTbOWskoe4L2xznwYcPE55nBc"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/NxxTbOWskoe4L2xznwYcPE55nBc",
+    "meaning_id": "sebagai tambahan / selain itu"
   },
   {
     "id": "imported-378-查",
@@ -4924,7 +5302,8 @@
     "lesson": 18,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/QCSxbxBrLoNWFUxVnN5cacjtn7f"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/QCSxbxBrLoNWFUxVnN5cacjtn7f",
+    "meaning_id": "untuk memeriksa / mencari"
   },
   {
     "id": "imported-379-邮件",
@@ -4937,7 +5316,8 @@
     "lesson": 18,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/KS6Hb3to5otofqxqGv9crFA0nlf"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/KS6Hb3to5otofqxqGv9crFA0nlf",
+    "meaning_id": "email/surat"
   },
   {
     "id": "imported-380-聊",
@@ -4950,7 +5330,8 @@
     "lesson": 18,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/XFwBbt2ZOokJHmxQaIacZdpxnob"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/XFwBbt2ZOokJHmxQaIacZdpxnob",
+    "meaning_id": "untuk mengobrol"
   },
   {
     "id": "imported-381-长",
@@ -4963,7 +5344,8 @@
     "lesson": 18,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/EfzDbeqOEopX3uxUyM9cyqbpnEI"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/EfzDbeqOEopX3uxUyM9cyqbpnEI",
+    "meaning_id": "panjang"
   },
   {
     "id": "imported-382-都",
@@ -4976,7 +5358,8 @@
     "lesson": 18,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/MyIJb0npeoAVzHx0R1jcs5zln9f"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/MyIJb0npeoAVzHx0R1jcs5zln9f",
+    "meaning_id": "semua / keduanya"
   },
   {
     "id": "imported-383-一直",
@@ -4989,7 +5372,8 @@
     "lesson": 18,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/PhksbcgdtocQwVxiuHacKG2Gnhh"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/PhksbcgdtocQwVxiuHacKG2Gnhh",
+    "meaning_id": "sepanjang / selalu"
   },
   {
     "id": "imported-384-忘",
@@ -5002,7 +5386,8 @@
     "lesson": 18,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Fgnqb1SYJohLYmxk5Pvc0pPmnUb"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Fgnqb1SYJohLYmxk5Pvc0pPmnUb",
+    "meaning_id": "untuk melupakan"
   },
   {
     "id": "imported-385-多长时间",
@@ -5015,7 +5400,8 @@
     "lesson": 18,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/FRfvbHKChoygsjx0qV0cYANhnRg"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/FRfvbHKChoygsjx0qV0cYANhnRg",
+    "meaning_id": "berapa lama"
   },
   {
     "id": "imported-386-邮箱",
@@ -5028,7 +5414,8 @@
     "lesson": 18,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Ua5Fb3jVEord1wxkgSRc6q1anGe"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Ua5Fb3jVEord1wxkgSRc6q1anGe",
+    "meaning_id": "kotak surat/alamat email"
   },
   {
     "id": "imported-387-发",
@@ -5041,7 +5428,8 @@
     "lesson": 18,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/DGC2b6TQvoD5YfxAPm1cSCs8nPh"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/DGC2b6TQvoD5YfxAPm1cSCs8nPh",
+    "meaning_id": "untuk mengirim"
   },
   {
     "id": "imported-388-网站",
@@ -5054,7 +5442,8 @@
     "lesson": 18,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/FtqvbeXIPot7zpxZ7sCcd00an0c"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/FtqvbeXIPot7zpxZ7sCcd00an0c",
+    "meaning_id": "situs web"
   },
   {
     "id": "imported-389-一会儿",
@@ -5067,7 +5456,8 @@
     "lesson": 18,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/BIQIbvs7Yo8EoYx6xqocPRo2neb"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/BIQIbvs7Yo8EoYx6xqocPRo2neb",
+    "meaning_id": "sebentar / sesaat"
   },
   {
     "id": "imported-390-给",
@@ -5080,7 +5470,8 @@
     "lesson": 18,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/AfEXbZoEjoyCRNxafDXcR86YnEd"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/AfEXbZoEjoyCRNxafDXcR86YnEd",
+    "meaning_id": "untuk memberi"
   },
   {
     "id": "imported-391-暖气",
@@ -5093,7 +5484,8 @@
     "lesson": 19,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/EhQjbxiQOoQORHxLYlwcunGxn0V"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/EhQjbxiQOoQORHxLYlwcunGxn0V",
+    "meaning_id": "pemanas/radiator"
   },
   {
     "id": "imported-392-修",
@@ -5106,7 +5498,8 @@
     "lesson": 19,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Pwn5bmmdyob6xdxX81EcvbSwnMg"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Pwn5bmmdyob6xdxX81EcvbSwnMg",
+    "meaning_id": "untuk memperbaiki"
   },
   {
     "id": "imported-393-手套",
@@ -5119,7 +5512,8 @@
     "lesson": 19,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/HdZ0bZY9OoCyohxkyxjcZswHnjc"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/HdZ0bZY9OoCyohxkyxjcZswHnjc",
+    "meaning_id": "sarung tangan"
   },
   {
     "id": "imported-394-空调",
@@ -5132,7 +5526,8 @@
     "lesson": 19,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/JvUabQ9VRohR2AxbO6WcNeH9nWc"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/JvUabQ9VRohR2AxbO6WcNeH9nWc",
+    "meaning_id": "AC"
   },
   {
     "id": "imported-395-房东",
@@ -5145,7 +5540,8 @@
     "lesson": 19,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/FIfhb9QmvoixWnx2fFmcwbGGnsb"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/FIfhb9QmvoixWnx2fFmcwbGGnsb",
+    "meaning_id": "tuan tanah/induk semang"
   },
   {
     "id": "imported-396-戴",
@@ -5158,7 +5554,8 @@
     "lesson": 19,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/AfngbFu2LodHroxKrmvcT0ujnVd"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/AfngbFu2LodHroxKrmvcT0ujnVd",
+    "meaning_id": "untuk dipakai (sarung tangan/topi)"
   },
   {
     "id": "imported-397-后来",
@@ -5171,7 +5568,8 @@
     "lesson": 19,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/AmuobM5LFoX9dCxxmjKcshJFn5c"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/AmuobM5LFoX9dCxxmjKcshJFn5c",
+    "meaning_id": "nanti / sesudahnya"
   },
   {
     "id": "imported-398-只好",
@@ -5184,7 +5582,8 @@
     "lesson": 19,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/PteXb5JXOogjHOxFESEczGrDnjd"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/PteXb5JXOogjHOxFESEczGrDnjd",
+    "meaning_id": "harus/hanya bisa"
   },
   {
     "id": "imported-399-打开",
@@ -5197,7 +5596,8 @@
     "lesson": 19,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/YcDvbLfIvofZixxqmDYcugjwnJg"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/YcDvbLfIvofZixxqmDYcugjwnJg",
+    "meaning_id": "untuk membuka/menghidupkan"
   },
   {
     "id": "imported-400-看见",
@@ -5210,7 +5610,8 @@
     "lesson": 19,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/GIxkbqfUuoVo5Exi56rc0IXrnsb"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/GIxkbqfUuoVo5Exi56rc0IXrnsb",
+    "meaning_id": "untuk melihat"
   },
   {
     "id": "imported-401-过去",
@@ -5223,7 +5624,8 @@
     "lesson": 19,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/FPt9bmqhnoDDnKx9amqcXe32nUh"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/FPt9bmqhnoDDnKx9amqcXe32nUh",
+    "meaning_id": "untuk pergi"
   },
   {
     "id": "imported-402-要",
@@ -5236,7 +5638,8 @@
     "lesson": 19,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/GnqCbegWrocscnxoH0kc8jVvnRb"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/GnqCbegWrocscnxoH0kc8jVvnRb",
+    "meaning_id": "ingin/membutuhkan"
   },
   {
     "id": "imported-403-玩",
@@ -5249,7 +5652,8 @@
     "lesson": 19,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/II5IbkArToaoxYx4lOgcrfXOnZe"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/II5IbkArToaoxYx4lOgcrfXOnZe",
+    "meaning_id": "untuk bermain"
   },
   {
     "id": "imported-404-遍",
@@ -5262,7 +5666,8 @@
     "lesson": 19,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/ZQ3qbfVD7oNNQoxqmbacZarXn2g"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/ZQ3qbfVD7oNNQoxqmbacZarXn2g",
+    "meaning_id": "(MW untuk kali: sampai)"
   },
   {
     "id": "imported-405-保证",
@@ -5275,7 +5680,8 @@
     "lesson": 19,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/VGTQbXH7QopawjxZCMBcanu7nRf"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/VGTQbXH7QopawjxZCMBcanu7nRf",
+    "meaning_id": "untuk menjamin"
   },
   {
     "id": "imported-406-坏",
@@ -5288,7 +5694,8 @@
     "lesson": 19,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/CvbZbkZ16o6NBix3QQpc3Xw4n0b"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/CvbZbkZ16o6NBix3QQpc3Xw4n0b",
+    "meaning_id": "rusak/buruk"
   },
   {
     "id": "imported-407-棉袄",
@@ -5301,7 +5708,8 @@
     "lesson": 19,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/XJNsbD7teod1yUxXCrcc36rGn7f"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/XJNsbD7teod1yUxXCrcc36rGn7f",
+    "meaning_id": "jaket berlapis kapas"
   },
   {
     "id": "imported-408-经常",
@@ -5314,7 +5722,8 @@
     "lesson": 20,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/XxsubQGzzooMjxxI88mcWlFonAf"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/XxsubQGzzooMjxxI88mcWlFonAf",
+    "meaning_id": "sering / sering"
   },
   {
     "id": "imported-409-一些",
@@ -5327,7 +5736,8 @@
     "lesson": 20,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/QA0GbKEbGohfzex85pFcMu11nPc"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/QA0GbKEbGohfzex85pFcMu11nPc",
+    "meaning_id": "beberapa / beberapa"
   },
   {
     "id": "imported-410-快餐",
@@ -5340,7 +5750,8 @@
     "lesson": 20,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Tc4BbAfjCoWarKxAVbLcej9AnTe"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Tc4BbAfjCoWarKxAVbLcej9AnTe",
+    "meaning_id": "makanan cepat saji"
   },
   {
     "id": "imported-411-快餐店",
@@ -5353,7 +5764,8 @@
     "lesson": 20,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/W36AbI5waoqKpPxnd9Xc0UjXnqe"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/W36AbI5waoqKpPxnd9Xc0UjXnqe",
+    "meaning_id": "restoran cepat saji"
   },
   {
     "id": "imported-412-卖",
@@ -5366,7 +5778,8 @@
     "lesson": 20,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Ci4Xb9DPEownmSxeQSvcvVVfnkn"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Ci4Xb9DPEownmSxeQSvcvVVfnkn",
+    "meaning_id": "untuk menjual"
   },
   {
     "id": "imported-413-外卖",
@@ -5379,7 +5792,8 @@
     "lesson": 20,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/EErGbtX4oohUjOxbWogcN16Cn1e"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/EErGbtX4oohUjOxbWogcN16Cn1e",
+    "meaning_id": "bawa pulang / pengantaran"
   },
   {
     "id": "imported-414-有名",
@@ -5392,7 +5806,8 @@
     "lesson": 20,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/WqYxbGOYoor46yxG1wxcmPcUnve"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/WqYxbGOYoor46yxG1wxcmPcUnve",
+    "meaning_id": "terkenal/terkenal"
   },
   {
     "id": "imported-415-外国",
@@ -5405,7 +5820,8 @@
     "lesson": 20,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/ZEUsb0kdroXOolxrIRvcOsPXnfh"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/ZEUsb0kdroXOolxrIRvcOsPXnfh",
+    "meaning_id": "asing (negara)"
   },
   {
     "id": "imported-416-坐",
@@ -5418,7 +5834,8 @@
     "lesson": 20,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Tq8rbAaIJoLpG0xXDG3cnO7enzg"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Tq8rbAaIJoLpG0xXDG3cnO7enzg",
+    "meaning_id": "untuk duduk"
   },
   {
     "id": "imported-417-热",
@@ -5431,7 +5848,8 @@
     "lesson": 20,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/UIcKbdQnfoQ1SyxvIjgcrqCinkb"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/UIcKbdQnfoQ1SyxvIjgcrqCinkb",
+    "meaning_id": "panas"
   },
   {
     "id": "imported-418-舒服",
@@ -5444,7 +5862,8 @@
     "lesson": 20,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/PAlhbp9oAoto1GxShPqc6XeLnJc"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/PAlhbp9oAoto1GxShPqc6XeLnJc",
+    "meaning_id": "nyaman"
   },
   {
     "id": "imported-419-服务员",
@@ -5457,7 +5876,8 @@
     "lesson": 20,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Jb7wbXVUso2Wc7xicVnc4VKBnDc"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Jb7wbXVUso2Wc7xicVnc4VKBnDc",
+    "meaning_id": "pelayan/pelayan/pelayan"
   },
   {
     "id": "imported-420-欢迎",
@@ -5470,7 +5890,8 @@
     "lesson": 20,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/UtfgbmcdVokBmmxfrF7cjaWcnUu"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/UtfgbmcdVokBmmxfrF7cjaWcnUu",
+    "meaning_id": "selamat datang"
   },
   {
     "id": "imported-421-光临",
@@ -5483,7 +5904,8 @@
     "lesson": 20,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Q6cAbhK89ou6KixbvcBcSIZJngg"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Q6cAbhK89ou6KixbvcBcSIZJngg",
+    "meaning_id": "kedatangan / patronase Anda (sopan)"
   },
   {
     "id": "imported-422-外边",
@@ -5496,7 +5918,8 @@
     "lesson": 20,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/EkxJb4cxioqxX5xT06ZctMkon9c"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/EkxJb4cxioqxX5xT06ZctMkon9c",
+    "meaning_id": "di luar"
   },
   {
     "id": "imported-423-满",
@@ -5509,7 +5932,8 @@
     "lesson": 20,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/N4BrbLFJXoILLqxjyYlcwKIwnKh"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/N4BrbLFJXoILLqxjyYlcwKIwnKh",
+    "meaning_id": "penuh"
   },
   {
     "id": "imported-424-比萨饼",
@@ -5522,7 +5946,8 @@
     "lesson": 20,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/EvsMbQB9UoefWGx0dpycnk8gni6"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/EvsMbQB9UoefWGx0dpycnk8gni6",
+    "meaning_id": "pizza"
   },
   {
     "id": "imported-425-别的",
@@ -5535,7 +5960,8 @@
     "lesson": 20,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/GD7wb1wVjo1mMmxPB31c2U16nIc"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/GD7wb1wVjo1mMmxPB31c2U16nIc",
+    "meaning_id": "lainnya / yang lain"
   },
   {
     "id": "imported-426-来",
@@ -5548,7 +5974,8 @@
     "lesson": 20,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/RpeebNCmVoMGqKxUrE6cqBb1nNe"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/RpeebNCmVoMGqKxUrE6cqBb1nNe",
+    "meaning_id": "untuk datang"
   },
   {
     "id": "imported-427-面条",
@@ -5561,7 +5988,8 @@
     "lesson": 20,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/SkqAbakfRoAqRLxWR1kcoboanhg"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/SkqAbakfRoAqRLxWR1kcoboanhg",
+    "meaning_id": "mie"
   },
   {
     "id": "imported-428-可乐",
@@ -5574,7 +6002,8 @@
     "lesson": 20,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/UGNAbmmvQoubvcxjmqGcY5ornuh"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/UGNAbmmvQoubvcxjmqGcY5ornuh",
+    "meaning_id": "kola"
   },
   {
     "id": "imported-429-走",
@@ -5587,7 +6016,8 @@
     "lesson": 20,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/SwchbjqEvoyyAgxyO35cGak8n8e"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/SwchbjqEvoyyAgxyO35cGak8n8e",
+    "meaning_id": "untuk berjalan/pergi"
   },
   {
     "id": "imported-430-好的",
@@ -5600,7 +6030,8 @@
     "lesson": 20,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/KhORbax3Jo7HuQxDcWIceSLSn0d"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/KhORbax3Jo7HuQxDcWIceSLSn0d",
+    "meaning_id": "oke / baiklah"
   },
   {
     "id": "imported-431-意大利",
@@ -5613,7 +6044,8 @@
     "lesson": 20,
     "properNoun": true,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/VYhjbVRy5o2INgxTnrqcvs41nwb"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/VYhjbVRy5o2INgxTnrqcvs41nwb",
+    "meaning_id": "Italia"
   },
   {
     "id": "imported-432-比赛",
@@ -5626,7 +6058,8 @@
     "lesson": 20,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/CQCzbtiohojEHyxMHd5c01AYnkb"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/CQCzbtiohojEHyxMHd5c01AYnkb",
+    "meaning_id": "pertandingan/permainan/kompetisi"
   },
   {
     "id": "imported-433-收音机",
@@ -5639,6 +6072,7 @@
     "lesson": 20,
     "properNoun": false,
     "hskLevel": null,
-    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/G4Tnb4bP3ob3ymxcBG9c6YPlnhd"
+    "imageUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/G4Tnb4bP3ob3ymxcBG9c6YPlnhd",
+    "meaning_id": "radio"
   }
 ]

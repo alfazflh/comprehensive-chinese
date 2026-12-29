@@ -11,6 +11,7 @@ import type { TranslationKey } from '@/lib/i18n'
 import { supabaseBrowser } from '@/lib/supabase/client'
 import {
   COMMON_CHINESE_CHARACTERS,
+  getLocalizedMeaning,
   HSK_VOCABULARY,
   type VocabularyItem,
 } from '@/lib/mandarin-vocabulary'
@@ -130,7 +131,7 @@ export default function HskPractice({
     if (item.hskLevel !== level) return false
     const query = hskSearch.trim().toLocaleLowerCase()
     if (!query) return true
-    return `${item.hanzi} ${item.pinyin} ${item.meaning} ${item.partOfSpeech}`.toLocaleLowerCase().includes(query)
+    return `${item.hanzi} ${item.pinyin} ${item.meaning} ${item.meaning_id ?? ''} ${item.partOfSpeech}`.toLocaleLowerCase().includes(query)
   })
   const bankGrammarQuestions = HSK_GRAMMAR_QUESTIONS.filter((item) => {
     if (item.hskLevel !== level) return false
@@ -142,7 +143,7 @@ export default function HskPractice({
   const bankPageCount = Math.ceil(bankWords.length / BANK_PAGE_SIZE)
   const options = useMemo(() => {
     if (!currentWord || mode === 'grammar') return []
-    const optionValue = (item: VocabularyItem) => mode === 'matching' ? item.pinyin : item.meaning
+    const optionValue = (item: VocabularyItem) => mode === 'matching' ? item.pinyin : getLocalizedMeaning(item, language)
     const seenValues = new Set([optionValue(currentWord)])
     const otherOptions: VocabularyItem[] = []
     for (const item of shuffle(levelWords)) {
@@ -153,7 +154,7 @@ export default function HskPractice({
       if (otherOptions.length === 3) break
     }
     return shuffle([...otherOptions, currentWord])
-  }, [currentWord, levelWords, mode])
+  }, [currentWord, language, levelWords, mode])
   const answerOptions = mode === 'grammar' && currentGrammarQuestion
     ? currentGrammarQuestion.options.map((label) => ({
         id: label,
@@ -163,7 +164,7 @@ export default function HskPractice({
       }))
     : options.map((option) => ({
         id: option.id,
-        label: mode === 'matching' ? option.pinyin : option.meaning,
+        label: mode === 'matching' ? option.pinyin : getLocalizedMeaning(option, language),
         value: mode === 'matching' ? option.pinyin : option.meaning,
         isCorrect: mode === 'matching'
           ? option.pinyin === currentWord?.pinyin
@@ -489,7 +490,7 @@ export default function HskPractice({
                   <p className="text-sm text-slate-500">{t(writingMode === 'word' ? 'dashboard.writePrompt' : 'dashboard.writeHanziPrompt')}</p>
                   {writingMode === 'word' ? (
                     <>
-                      <p className="mt-3 text-lg text-emerald-950">{currentWord.meaning} · {currentWord.pinyin}</p>
+                      <p className="mt-3 text-lg text-emerald-950">{getLocalizedMeaning(currentWord, language)} · {currentWord.pinyin}</p>
                       <div className="mt-5 flex min-h-14 flex-wrap justify-center gap-2 rounded-xl border border-dashed border-emerald-900/20 p-3">
                         {wordTiles.filter((tile) => pickedTileKeys.includes(tile.key)).map((tile) => (
                           <button key={tile.key} type="button" onClick={() => setPickedTileKeys((keys) => keys.filter((key) => key !== tile.key))} className="rounded-lg bg-emerald-100 px-3 py-2 font-serif text-lg text-emerald-950">{tile.value}</button>
@@ -505,7 +506,7 @@ export default function HskPractice({
                   ) : (
                     <>
                       <p className="mt-3 font-serif text-2xl text-emerald-950">{currentWord.pinyin}</p>
-                      <p className="mt-1 text-slate-600">{currentWord.meaning}</p>
+                      <p className="mt-1 text-slate-600">{getLocalizedMeaning(currentWord, language)}</p>
                       <input value={answer} onChange={(event) => setAnswer(event.target.value)} disabled={Boolean(feedback)} placeholder={t('dashboard.typeHanzi')} className="mt-5 w-full rounded-xl border border-slate-200 px-4 py-3 text-center font-serif text-2xl outline-none focus:border-emerald-700" />
                       <p className="mt-2 text-xs text-slate-500">{t('dashboard.strokeNote')}</p>
                     </>
@@ -571,10 +572,14 @@ export default function HskPractice({
                 <p className="mt-1 text-sm">
                   {feedback.correct
                     ? t('dashboard.feedbackCorrect')
-                    : t('dashboard.wrongAnswer', { answer: feedback.expected })}
+                    : t('dashboard.wrongAnswer', {
+                        answer: mode === 'choice' || mode === 'listening'
+                          ? getLocalizedMeaning({ meaning: feedback.expected }, language)
+                          : feedback.expected,
+                      })}
                 </p>
                 {mode === 'matching' && currentWord && (
-                  <p className="mt-2 text-sm">{t('dashboard.meaning')} {currentWord.meaning}</p>
+                  <p className="mt-2 text-sm">{t('dashboard.meaning')} {getLocalizedMeaning(currentWord, language)}</p>
                 )}
                 {mode === 'grammar' && currentGrammarQuestion && (
                   <div className="mt-4 border-t border-emerald-900/10 pt-4">
@@ -627,7 +632,7 @@ export default function HskPractice({
                 <span className="block text-xs font-bold text-slate-400">#{character.rank}</span>
                 <p className="mt-2 font-serif text-4xl text-emerald-950">{character.hanzi}</p>
                 <p className="mt-2 text-xs font-medium text-[#b44b35]">{character.pinyin}</p>
-                <p className="mt-1 line-clamp-2 text-xs leading-4 text-slate-500">{character.meaning}</p>
+                <p className="mt-1 line-clamp-2 text-xs leading-4 text-slate-500">{getLocalizedMeaning(character, language)}</p>
                 <MandarinAudioButton text={character.hanzi} className="mt-3 rounded-full bg-emerald-50 px-3 py-1.5 text-xs font-semibold text-emerald-900" />
               </article>
             ))}
@@ -672,7 +677,7 @@ export default function HskPractice({
                   </div>
                   <MandarinAudioButton text={item.hanzi} className="rounded-full bg-emerald-50 px-3 py-2 text-xs font-semibold text-emerald-900 hover:bg-emerald-100" />
                 </div>
-                <p className="mt-3 text-sm font-semibold text-slate-800">{item.meaning}</p>
+                <p className="mt-3 text-sm font-semibold text-slate-800">{getLocalizedMeaning(item, language)}</p>
                 <p className="mt-1 text-xs text-slate-500">{t('dashboard.partOfSpeech')} {item.partOfSpeech || t('dashboard.notProvided')}</p>
                 {item.example && <p className="mt-3 rounded-xl bg-slate-50 p-3 font-serif text-sm text-slate-700">{item.example}</p>}
               </article>

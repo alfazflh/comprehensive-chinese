@@ -5,7 +5,7 @@ import Link from 'next/link'
 import LanguageSwitcher from '@/components/LanguageSwitcher'
 import { useLanguage } from '@/components/LanguageProvider'
 import MandarinAudioButton from '@/components/MandarinAudioButton'
-import { DEVELOPING_CHINESE_VOCABULARY, type VocabularyItem } from '@/lib/mandarin-vocabulary'
+import { DEVELOPING_CHINESE_VOCABULARY, getLocalizedMeaning, type VocabularyItem } from '@/lib/mandarin-vocabulary'
 
 export default function FlashcardLibrary({ isSignedIn }: { isSignedIn: boolean }) {
   const { language, t } = useLanguage()
@@ -21,7 +21,7 @@ export default function FlashcardLibrary({ isSignedIn }: { isSignedIn: boolean }
       if (lesson !== 'all' && item.lesson !== lesson) return false
       if (properOnly && !item.properNoun) return false
       if (!query) return true
-      return `${item.hanzi} ${item.pinyin} ${item.meaning}`.toLocaleLowerCase().includes(query)
+      return `${item.hanzi} ${item.pinyin} ${item.meaning} ${item.meaning_id ?? ''}`.toLocaleLowerCase().includes(query)
     })
   }, [lesson, properOnly, search, vocabulary])
 
@@ -147,7 +147,7 @@ export default function FlashcardLibrary({ isSignedIn }: { isSignedIn: boolean }
                     </span>
                   </div>
                   <p className="mt-3 text-sm font-medium tracking-wide text-[#b44b35]">{item.pinyin}</p>
-                  <p className="mt-2 line-clamp-2 text-sm text-slate-600">{item.meaning}</p>
+                  <p className="mt-2 line-clamp-2 text-sm text-slate-600">{getLocalizedMeaning(item, language)}</p>
                   <p className="mt-5 text-xs font-semibold text-emerald-900 opacity-0 transition group-hover:opacity-100">{t('home.details')} →</p>
                 </button>
               ))}
@@ -187,7 +187,7 @@ export default function FlashcardLibrary({ isSignedIn }: { isSignedIn: boolean }
             )}
             <h2 id="flashcard-title" className="mt-5 font-serif text-7xl font-semibold text-emerald-950">{selected.hanzi}</h2>
             <p className="mt-3 text-xl font-medium text-[#b44b35]">{selected.pinyin}</p>
-            <p className="mt-2 text-lg text-slate-700">{selected.meaning}</p>
+            <p className="mt-2 text-lg text-slate-700">{getLocalizedMeaning(selected, language)}</p>
             {selected.partOfSpeech && <p className="mt-5 text-sm text-slate-500">{t('home.partOfSpeech')} {selected.partOfSpeech}</p>}
             {selected.example && <p className="mt-5 rounded-2xl bg-emerald-50 p-4 font-serif text-lg text-emerald-950">{selected.example}</p>}
             <MandarinAudioButton text={selected.hanzi} className="mt-6 rounded-full bg-emerald-900 px-5 py-3 text-sm font-semibold text-white hover:bg-emerald-800" />
