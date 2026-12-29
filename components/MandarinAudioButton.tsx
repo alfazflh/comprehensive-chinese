@@ -1,6 +1,7 @@
 'use client'
 
 import { useState } from 'react'
+import { useLanguage } from '@/components/LanguageProvider'
 
 export default function MandarinAudioButton({
   text,
@@ -10,6 +11,7 @@ export default function MandarinAudioButton({
   className?: string
 }) {
   const [unavailable, setUnavailable] = useState(false)
+  const { t } = useLanguage()
 
   const play = () => {
     if (!('speechSynthesis' in window)) {
@@ -29,10 +31,10 @@ export default function MandarinAudioButton({
       type="button"
       onClick={play}
       className={className}
-      aria-label={unavailable ? 'Audio tidak didukung browser ini' : `Dengarkan ${text}`}
-      title={unavailable ? 'Browser tidak mendukung Web Speech API' : 'Dengarkan pengucapan'}
+      aria-label={unavailable ? t('audio.unsupported') : t('audio.listenText', { text })}
+      title={unavailable ? t('audio.unsupportedTitle') : t('audio.title')}
     >
-      {unavailable ? 'Audio tidak tersedia' : '🔊 Dengarkan'}
+      {unavailable ? t('audio.unsupported') : `🔊 ${t('audio.listen')}`}
     </button>
   )
 }

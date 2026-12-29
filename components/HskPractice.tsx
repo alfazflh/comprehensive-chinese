@@ -5,6 +5,9 @@ import { useMemo, useState } from 'react'
 import LogoutButton from '@/components/LogoutButton'
 import MandarinAudioButton from '@/components/MandarinAudioButton'
 import HskDrillSession from '@/components/HskDrillSession'
+import LanguageSwitcher from '@/components/LanguageSwitcher'
+import { useLanguage } from '@/components/LanguageProvider'
+import type { TranslationKey } from '@/lib/i18n'
 import { supabaseBrowser } from '@/lib/supabase/client'
 import {
   COMMON_CHINESE_CHARACTERS,
@@ -32,27 +35,27 @@ type SessionResult = {
   lesson_topic: string
   drill_type: string
 }
-type Feedback = { correct: boolean; message: string }
+type Feedback = { correct: boolean; expected: string }
 type Tile = { key: string; value: string }
-const MODE_DETAILS: { id: PracticeMode; title: string; description: string; icon: string }[] = [
-  { id: 'choice', title: 'Pilihan ganda', description: 'Pilih arti yang tepat dari Hanzi.', icon: '字' },
-  { id: 'matching', title: 'Pencocokan', description: 'Pasangkan Hanzi dengan Pinyin. Arti muncul setelah menjawab.', icon: '对' },
-  { id: 'listening', title: 'Listening', description: 'Dengarkan kata lalu pilih maknanya.', icon: '听' },
-  { id: 'writing', title: 'Writing & Hanzi', description: 'Susun Hanzi atau latih ingatan karakter.', icon: '写' },
-  { id: 'grammar', title: 'Kalimat & Grammar', description: 'Lengkapi kalimat dan pahami polanya.', icon: '句' },
+const MODE_DETAILS: { id: PracticeMode; titleKey: TranslationKey; descriptionKey: TranslationKey; icon: string }[] = [
+  { id: 'choice', titleKey: 'dashboard.mode.choice', descriptionKey: 'dashboard.mode.choiceDescription', icon: '字' },
+  { id: 'matching', titleKey: 'dashboard.mode.matching', descriptionKey: 'dashboard.mode.matchingDescription', icon: '对' },
+  { id: 'listening', titleKey: 'dashboard.mode.listening', descriptionKey: 'dashboard.mode.listeningDescription', icon: '听' },
+  { id: 'writing', titleKey: 'dashboard.mode.writing', descriptionKey: 'dashboard.mode.writingDescription', icon: '写' },
+  { id: 'grammar', titleKey: 'dashboard.mode.grammar', descriptionKey: 'dashboard.mode.grammarDescription', icon: '句' },
 ]
 const BANK_PAGE_SIZE = 60
 
-const MODE_TITLES: Record<string, string> = {
-  choice: 'Pilihan ganda',
-  matching: 'Pencocokan',
-  listening: 'Listening',
-  speaking: 'Speaking (riwayat lama)',
-  writing: 'Writing & Hanzi',
-  grammar: 'Kalimat & Grammar',
-  mixed: 'Campuran',
-  'multiple-choice': 'Pilihan ganda',
-  'sentence-builder': 'Susun kalimat',
+const MODE_TITLE_KEYS: Record<string, TranslationKey> = {
+  choice: 'dashboard.mode.choice',
+  matching: 'dashboard.mode.matching',
+  listening: 'dashboard.mode.listening',
+  speaking: 'dashboard.mode.speakingLegacy',
+  writing: 'dashboard.mode.writing',
+  grammar: 'dashboard.mode.grammar',
+  mixed: 'drill.mode.mixed',
+  'multiple-choice': 'drill.mode.choice',
+  'sentence-builder': 'drill.mode.sentence',
 }
 
 function shuffle<T,>(items: T[]): T[] {
@@ -93,6 +96,7 @@ export default function HskPractice({
   initialProgress: ProgressRecord[]
   progressError: string | null
 }) {
+  const { language, t } = useLanguage()
   const [records, setRecords] = useState(initialProgress)
   const [level, setLevel] = useState<1 | 2 | 3 | 4 | 5>(1)
   const [hskSearch, setHskSearch] = useState('')
@@ -173,6 +177,10 @@ export default function HskPractice({
   const correctAnswers = score
   const questionCount = mode === 'grammar' ? grammarQuestions.length : questions.length
   const progressPercent = questionCount ? Math.round((questionIndex / questionCount) * 100) : 0
+  const modeTitle = (value: string) => {
+    const key = MODE_TITLE_KEYS[value]
+    return key ? t(key) : value
+  }
 
   const unusedTiles = useMemo(
     () => wordTiles.filter((tile) => !pickedTileKeys.includes(tile.key)),
@@ -210,7 +218,7 @@ export default function HskPractice({
       xp: correctAnswers * 10,
       completed_at: new Date().toISOString(),
       hsk_level: level,
-      lesson_topic: `HSK ${level} · ${MODE_TITLES[mode]}`,
+      lesson_topic: t('dashboard.savedTopic', { level, mode: modeTitle(mode) }),
       drill_type: mode,
     }
     setResult(session)
@@ -231,7 +239,7 @@ export default function HskPractice({
             .map((item) => ({ ...item, options: shuffle(item.options) }))
         : []
     } catch (error) {
-      setQuestionBankError(error instanceof Error ? error.message : 'Soal belum bisa disiapkan.')
+      setQuestionBankError(error instanceof Error ? error.message : t('dashboard.questionsUnavailable'))
       return
     }
     setMode(selectedMode)
@@ -258,12 +266,7 @@ export default function HskPractice({
     if (feedback || (!currentWord && !currentGrammarQuestion)) return
     const correct = submitted.trim().toLocaleLowerCase() === expected.trim().toLocaleLowerCase()
     setAnswer(submitted)
-    setFeedback({
-      correct,
-      message: correct
-        ? 'Tepat! Bagus sekali.'
-        : `Belum tepat. Jawaban: ${expected}`,
-    })
+    setFeedback({ correct, expected })
     if (correct) setScore((current) => current + 1)
     else setHearts((current) => Math.max(0, current - 1))
   }
@@ -308,13 +311,16 @@ export default function HskPractice({
       <header className="border-b border-emerald-950/10 bg-white/80">
         <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4 px-4 py-4 sm:px-6">
           <div>
-            <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#b44b35]">HSK 3.0 · ruang belajar</p>
-            <h1 className="mt-1 font-serif text-2xl font-bold text-emerald-950">你好{email ? `, ${email.split('@')[0]}` : ''}</h1>
+            <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#b44b35]">{t('dashboard.eyebrow')}</p>
+            <h1 className="mt-1 font-serif text-2xl font-bold text-emerald-950">
+              {t('dashboard.greeting', { suffix: email ? `, ${email.split('@')[0]}` : '' })}
+            </h1>
           </div>
           <div className="flex items-center gap-2">
             <Link href="/" className="rounded-full border border-emerald-900/20 px-4 py-2.5 text-sm font-semibold text-emerald-950 transition hover:bg-emerald-50">
-              ← Kartu Kosakata 发展汉语
+              ← {t('dashboard.backHome')}
             </Link>
+            <LanguageSwitcher />
             <LogoutButton />
           </div>
         </div>
@@ -323,16 +329,21 @@ export default function HskPractice({
       <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6">
         {progressError && (
           <p role="alert" className="mb-6 rounded-2xl border border-amber-300 bg-amber-50 px-4 py-3 text-sm text-amber-900">
-            Progres belum dapat dimuat: {progressError}. Jalankan <code>supabase/schema.sql</code> di SQL Editor Supabase.
+            {t('dashboard.progressLoadError', { error: progressError })}
+          </p>
+        )}
+        {language === 'id' && (
+          <p className="mb-6 rounded-xl border border-amber-200 bg-amber-50 px-4 py-3 text-sm text-amber-900">
+            {t('dashboard.meaningSource')}
           </p>
         )}
 
         <section className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {[
-            { label: 'Total XP', value: totalXp.toLocaleString(), icon: '⚡', color: 'bg-amber-50 text-amber-800' },
-            { label: 'Streak hari', value: `${streak} hari`, icon: '🔥', color: 'bg-orange-50 text-orange-800' },
-            { label: 'Sesi selesai', value: String(records.length), icon: '✓', color: 'bg-emerald-50 text-emerald-800' },
-            { label: 'Rata-rata skor', value: `${averageScore}%`, icon: '◎', color: 'bg-indigo-50 text-indigo-800' },
+            { label: t('dashboard.totalXp'), value: totalXp.toLocaleString(language === 'id' ? 'id-ID' : 'en-US'), icon: '⚡', color: 'bg-amber-50 text-amber-800' },
+            { label: t('dashboard.streak'), value: t('dashboard.days', { count: streak }), icon: '🔥', color: 'bg-orange-50 text-orange-800' },
+            { label: t('dashboard.completedSessions'), value: String(records.length), icon: '✓', color: 'bg-emerald-50 text-emerald-800' },
+            { label: t('dashboard.averageScore'), value: `${averageScore}%`, icon: '◎', color: 'bg-indigo-50 text-indigo-800' },
           ].map((stat) => (
             <article key={stat.label} className="rounded-2xl border border-emerald-950/10 bg-white p-5 shadow-sm">
               <span className={`grid size-10 place-items-center rounded-xl text-lg ${stat.color}`}>{stat.icon}</span>
@@ -345,11 +356,11 @@ export default function HskPractice({
         {!isPracticing && !result && !showDynamicDrill && (
           <section className="mt-8 flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-emerald-950/10 bg-white p-5 shadow-sm">
             <div>
-              <h2 className="font-serif text-xl font-bold text-emerald-950">Generator latihan dinamis</h2>
-              <p className="mt-1 text-sm text-slate-600">10 soal acak dari bank HSK level terpilih.</p>
+              <h2 className="font-serif text-xl font-bold text-emerald-950">{t('dashboard.dynamicTitle')}</h2>
+              <p className="mt-1 text-sm text-slate-600">{t('dashboard.dynamicBody')}</p>
             </div>
             <button type="button" onClick={() => setShowDynamicDrill(true)} className="min-h-11 rounded-xl bg-emerald-950 px-5 py-2.5 font-semibold text-white transition hover:bg-emerald-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-800">
-              Atur sesi
+              {t('dashboard.configureSession')}
             </button>
           </section>
         )}
@@ -368,12 +379,12 @@ export default function HskPractice({
             <div className="rounded-3xl border border-emerald-950/10 bg-white p-5 shadow-sm sm:p-8">
               <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
                 <div>
-                  <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#b44b35]">Rencana belajar</p>
-                  <h2 className="mt-2 font-serif text-3xl font-bold text-emerald-950">Pilih level dan mulai</h2>
-                  <p className="mt-2 text-sm text-slate-600">Satu sesi berisi lima soal. Jawaban benar memberi 10 XP.</p>
+                  <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#b44b35]">{t('dashboard.planEyebrow')}</p>
+                  <h2 className="mt-2 font-serif text-3xl font-bold text-emerald-950">{t('dashboard.planTitle')}</h2>
+                  <p className="mt-2 text-sm text-slate-600">{t('dashboard.planNote')}</p>
                 </div>
                 <label className="text-sm font-semibold text-slate-600">
-                  Level HSK
+                  {t('dashboard.level')}
                   <select
                     value={level}
                     onChange={(event) => {
@@ -387,7 +398,10 @@ export default function HskPractice({
                   >
                     {[1, 2, 3, 4, 5].map((itemLevel) => (
                       <option key={itemLevel} value={itemLevel}>
-                        Level {itemLevel} · {HSK_VOCABULARY.filter((item) => item.hskLevel === itemLevel).length + HSK_GRAMMAR_QUESTIONS.filter((item) => item.hskLevel === itemLevel).length} soal
+                        {t('dashboard.levelOption', {
+                          level: itemLevel,
+                          count: HSK_VOCABULARY.filter((item) => item.hskLevel === itemLevel).length + HSK_GRAMMAR_QUESTIONS.filter((item) => item.hskLevel === itemLevel).length,
+                        })}
                       </option>
                     ))}
                   </select>
@@ -403,21 +417,21 @@ export default function HskPractice({
                     className={`cursor-pointer rounded-2xl border p-4 text-left transition duration-200 hover:-translate-y-1 hover:border-emerald-700/50 hover:bg-emerald-50/50 hover:shadow-md active:translate-y-0 active:scale-[0.99] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-800 motion-reduce:transform-none motion-reduce:transition-none ${mode === practiceMode.id ? 'border-emerald-800 bg-emerald-50/60' : 'border-slate-200 bg-white'}`}
                   >
                     <span className="grid size-10 place-items-center rounded-xl bg-emerald-900 font-serif text-xl text-white">{practiceMode.icon}</span>
-                    <span className="mt-3 block font-bold text-emerald-950">{practiceMode.title}</span>
-                    <span className="mt-1 block text-sm leading-5 text-slate-500">{practiceMode.description}</span>
+                    <span className="mt-3 block font-bold text-emerald-950">{t(practiceMode.titleKey)}</span>
+                    <span className="mt-1 block text-sm leading-5 text-slate-500">{t(practiceMode.descriptionKey)}</span>
                   </button>
                 ))}
               </div>
               {questionBankError && (
                 <p role="alert" className="mt-4 rounded-xl bg-rose-50 p-3 text-sm text-rose-900">
-                  Soal belum dapat dimulai: {questionBankError}
+                  {questionBankError}
                 </p>
               )}
             </div>
 
             <aside className="rounded-3xl bg-emerald-950 p-6 text-white shadow-sm">
-              <p className="text-xs font-bold uppercase tracking-[0.2em] text-emerald-200">Jalur belajar</p>
-              <h2 className="mt-3 font-serif text-2xl font-bold">Dari dasar ke lancar</h2>
+              <p className="text-xs font-bold uppercase tracking-[0.2em] text-emerald-200">{t('dashboard.routeEyebrow')}</p>
+              <h2 className="mt-3 font-serif text-2xl font-bold">{t('dashboard.routeTitle')}</h2>
               <div className="mt-6 space-y-4">
                 {[1, 2, 3, 4, 5].map((itemLevel) => (
                   <div key={itemLevel} className="flex items-center gap-3">
@@ -433,7 +447,7 @@ export default function HskPractice({
                 ))}
               </div>
               <p className="mt-6 border-t border-white/15 pt-5 text-xs leading-5 text-emerald-100/80">
-                Kosakata Level 1–5 dimuat lengkap dari daftar HSK 3.0. Level 6–9 siap ditambah ke struktur data yang sama.
+                {t('dashboard.routeDescription')}
               </p>
             </aside>
           </section>
@@ -443,11 +457,11 @@ export default function HskPractice({
           <section className="mx-auto mt-8 max-w-3xl rounded-3xl border border-emerald-950/10 bg-white p-5 shadow-sm sm:p-8">
             <div className="flex flex-wrap items-center justify-between gap-4">
               <div>
-                <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#b44b35]">HSK {level} · {MODE_TITLES[mode]}</p>
-                <p className="mt-1 text-sm text-slate-500">Soal {questionIndex + 1} dari {questionCount}</p>
+                <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#b44b35]">HSK {level} · {modeTitle(mode)}</p>
+                <p className="mt-1 text-sm text-slate-500">{t('dashboard.questionOf', { index: questionIndex + 1, count: questionCount })}</p>
               </div>
               <div className="flex items-center gap-4">
-                <div aria-label={`${hearts} nyawa tersisa`} className="text-lg tracking-widest text-[#c44d30]">
+                <div aria-label={t('dashboard.heartsRemaining', { count: hearts })} className="text-lg tracking-widest text-[#c44d30]">
                   {'♥'.repeat(hearts)}<span className="text-slate-200">{'♥'.repeat(3 - hearts)}</span>
                 </div>
                 <button
@@ -466,13 +480,13 @@ export default function HskPractice({
             <div className="py-9 text-center">
               {mode === 'listening' ? (
                 <>
-                  <p className="text-sm text-slate-500">Dengarkan lalu pilih arti yang cocok</p>
+                  <p className="text-sm text-slate-500">{t('dashboard.listeningPrompt')}</p>
                   <MandarinAudioButton text={currentWord.hanzi} className="mx-auto mt-5 rounded-2xl bg-emerald-900 px-7 py-4 text-base font-semibold text-white hover:bg-emerald-800" />
                   <p className="mt-3 text-lg text-[#b44b35]">{currentWord.pinyin}</p>
                 </>
               ) : mode === 'writing' ? (
                 <>
-                  <p className="text-sm text-slate-500">{writingMode === 'word' ? 'Susun karakter menjadi Hanzi yang benar' : 'Ingat dan tulis karakter dari Pinyin dan arti'}</p>
+                  <p className="text-sm text-slate-500">{t(writingMode === 'word' ? 'dashboard.writePrompt' : 'dashboard.writeHanziPrompt')}</p>
                   {writingMode === 'word' ? (
                     <>
                       <p className="mt-3 text-lg text-emerald-950">{currentWord.meaning} · {currentWord.pinyin}</p>
@@ -480,7 +494,7 @@ export default function HskPractice({
                         {wordTiles.filter((tile) => pickedTileKeys.includes(tile.key)).map((tile) => (
                           <button key={tile.key} type="button" onClick={() => setPickedTileKeys((keys) => keys.filter((key) => key !== tile.key))} className="rounded-lg bg-emerald-100 px-3 py-2 font-serif text-lg text-emerald-950">{tile.value}</button>
                         ))}
-                        {pickedTileKeys.length === 0 && <span className="self-center text-xs text-slate-400">Pilih blok di bawah</span>}
+                        {pickedTileKeys.length === 0 && <span className="self-center text-xs text-slate-400">{t('dashboard.chooseTiles')}</span>}
                       </div>
                       <div className="mt-4 flex flex-wrap justify-center gap-2">
                         {unusedTiles.map((tile) => (
@@ -492,18 +506,18 @@ export default function HskPractice({
                     <>
                       <p className="mt-3 font-serif text-2xl text-emerald-950">{currentWord.pinyin}</p>
                       <p className="mt-1 text-slate-600">{currentWord.meaning}</p>
-                      <input value={answer} onChange={(event) => setAnswer(event.target.value)} disabled={Boolean(feedback)} placeholder="Ketik Hanzi di sini" className="mt-5 w-full rounded-xl border border-slate-200 px-4 py-3 text-center font-serif text-2xl outline-none focus:border-emerald-700" />
-                      <p className="mt-2 text-xs text-slate-500">Kuis ini memeriksa karakter akhir; latihan urutan goresan dilakukan manual.</p>
+                      <input value={answer} onChange={(event) => setAnswer(event.target.value)} disabled={Boolean(feedback)} placeholder={t('dashboard.typeHanzi')} className="mt-5 w-full rounded-xl border border-slate-200 px-4 py-3 text-center font-serif text-2xl outline-none focus:border-emerald-700" />
+                      <p className="mt-2 text-xs text-slate-500">{t('dashboard.strokeNote')}</p>
                     </>
                   )}
                   <div className="mt-5 flex justify-center gap-2">
-                    <button type="button" onClick={() => { setWritingMode('word'); setAnswer(''); setPickedTileKeys([]) }} className={`rounded-full px-3 py-1.5 text-xs font-semibold ${writingMode === 'word' ? 'bg-emerald-900 text-white' : 'bg-slate-100 text-slate-600'}`}>Susun Hanzi</button>
-                    <button type="button" onClick={() => { setWritingMode('hanzi'); setAnswer(''); setPickedTileKeys([]) }} className={`rounded-full px-3 py-1.5 text-xs font-semibold ${writingMode === 'hanzi' ? 'bg-emerald-900 text-white' : 'bg-slate-100 text-slate-600'}`}>Kuis Hanzi</button>
+                    <button type="button" onClick={() => { setWritingMode('word'); setAnswer(''); setPickedTileKeys([]) }} className={`rounded-full px-3 py-1.5 text-xs font-semibold ${writingMode === 'word' ? 'bg-emerald-900 text-white' : 'bg-slate-100 text-slate-600'}`}>{t('dashboard.arrangeHanzi')}</button>
+                    <button type="button" onClick={() => { setWritingMode('hanzi'); setAnswer(''); setPickedTileKeys([]) }} className={`rounded-full px-3 py-1.5 text-xs font-semibold ${writingMode === 'hanzi' ? 'bg-emerald-900 text-white' : 'bg-slate-100 text-slate-600'}`}>{t('dashboard.hanziQuiz')}</button>
                   </div>
                 </>
               ) : mode === 'grammar' && currentGrammarQuestion ? (
                 <>
-                  <p className="text-sm font-semibold text-slate-500">Lengkapi bagian kosong dengan pilihan yang tepat</p>
+                  <p className="text-sm font-semibold text-slate-500">{t('dashboard.grammarPrompt')}</p>
                   <h2 className="mt-4 font-serif text-3xl font-semibold leading-relaxed text-emerald-950 sm:text-4xl">{currentGrammarQuestion.sentence}</h2>
                   <p className="mt-3 text-lg text-[#b44b35]">{currentGrammarQuestion.pinyin}</p>
                   <p className="mt-3 text-sm text-slate-600">{currentGrammarQuestion.meaning}</p>
@@ -511,11 +525,11 @@ export default function HskPractice({
               ) : (
                 <>
                   <p className="text-sm text-slate-500">
-                    {mode === 'matching' ? 'Pilih Pinyin yang sesuai dengan Hanzi' : 'Pilih arti yang sesuai'}
+                    {t(mode === 'matching' ? 'dashboard.choosePinyin' : 'dashboard.chooseMeaning')}
                   </p>
                   <h2 className="mt-3 font-serif text-6xl font-semibold text-emerald-950">{currentWord.hanzi}</h2>
                   {mode !== 'matching' && <p className="mt-2 text-lg text-[#b44b35]">{currentWord.pinyin}</p>}
-                  {mode === 'choice' && <p className="mt-2 text-xs text-slate-400">Cari arti Indonesia dari kata ini</p>}
+                  {mode === 'choice' && <p className="mt-2 text-xs text-slate-400">{t('dashboard.findIndonesianMeaning')}</p>}
                 </>
               )}
             </div>
@@ -553,10 +567,14 @@ export default function HskPractice({
 
             {feedback && (
               <div className={`mt-6 rounded-2xl p-4 ${feedback.correct ? 'bg-emerald-50 text-emerald-900' : 'bg-rose-50 text-rose-900'}`} role="status">
-                <p className="font-bold">{feedback.correct ? 'Benar! +10 XP' : 'Belum tepat'}</p>
-                <p className="mt-1 text-sm">{feedback.message}</p>
+                <p className="font-bold">{feedback.correct ? t('dashboard.correct') : t('dashboard.notCorrect')}</p>
+                <p className="mt-1 text-sm">
+                  {feedback.correct
+                    ? t('dashboard.feedbackCorrect')
+                    : t('dashboard.wrongAnswer', { answer: feedback.expected })}
+                </p>
                 {mode === 'matching' && currentWord && (
-                  <p className="mt-2 text-sm">Arti: {currentWord.meaning}</p>
+                  <p className="mt-2 text-sm">{t('dashboard.meaning')} {currentWord.meaning}</p>
                 )}
                 {mode === 'grammar' && currentGrammarQuestion && (
                   <div className="mt-4 border-t border-emerald-900/10 pt-4">
@@ -566,7 +584,7 @@ export default function HskPractice({
                   </div>
                 )}
                 <button type="button" onClick={advance} className="mt-4 rounded-full bg-emerald-900 px-5 py-2.5 text-sm font-semibold text-white hover:bg-emerald-800">
-                  {hearts <= 0 || questionIndex >= questionCount - 1 ? 'Lihat hasil' : 'Lanjut →'}
+                  {hearts <= 0 || questionIndex >= questionCount - 1 ? t('dashboard.viewResults') : t('dashboard.next')}
                 </button>
               </div>
             )}
@@ -576,28 +594,32 @@ export default function HskPractice({
         {result && (
           <section className="mx-auto mt-8 max-w-2xl rounded-3xl border border-emerald-950/10 bg-white p-7 text-center shadow-sm sm:p-10">
             <span className="mx-auto grid size-16 place-items-center rounded-2xl bg-amber-100 text-3xl">🏆</span>
-            <p className="mt-5 text-xs font-bold uppercase tracking-[0.2em] text-[#b44b35]">Sesi selesai · HSK {result.hsk_level}</p>
+            <p className="mt-5 text-xs font-bold uppercase tracking-[0.2em] text-[#b44b35]">{t('dashboard.sessionComplete', { level: result.hsk_level })}</p>
             <h2 className="mt-2 font-serif text-3xl font-bold text-emerald-950">{result.score}% · {result.xp} XP</h2>
-            <p className="mt-2 text-slate-600">{result.lesson_topic}. Progres sesi otomatis disimpan ke akun Anda.</p>
-            {saving && <p role="status" className="mt-4 text-sm text-slate-500">Menyimpan progres…</p>}
-            {saved && <p role="status" className="mt-4 rounded-xl bg-emerald-50 p-3 text-sm font-medium text-emerald-900">Tersimpan. Statistik dashboard sudah diperbarui.</p>}
+            <p className="mt-2 text-slate-600">
+              {t('dashboard.resultTopic', {
+                topic: t('dashboard.savedTopic', { level: result.hsk_level, mode: modeTitle(result.drill_type) }),
+              })}
+            </p>
+            {saving && <p role="status" className="mt-4 text-sm text-slate-500">{t('dashboard.saving')}</p>}
+            {saved && <p role="status" className="mt-4 rounded-xl bg-emerald-50 p-3 text-sm font-medium text-emerald-900">{t('dashboard.saved')}</p>}
             {saveError && (
               <div role="alert" className="mt-4 rounded-xl bg-red-50 p-4 text-left text-sm text-red-800">
-                <p>Gagal menyimpan progres: {saveError}</p>
-                <button type="button" onClick={retrySave} disabled={saving} className="mt-3 rounded-full border border-red-300 px-4 py-2 font-semibold disabled:opacity-50">Coba simpan lagi</button>
+                <p>{t('dashboard.saveFailed', { error: saveError })}</p>
+                <button type="button" onClick={retrySave} disabled={saving} className="mt-3 rounded-full border border-red-300 px-4 py-2 font-semibold disabled:opacity-50">{t('dashboard.retrySave')}</button>
               </div>
             )}
-            <button type="button" onClick={() => setResult(null)} className="mt-6 rounded-full bg-emerald-900 px-6 py-3 font-semibold text-white hover:bg-emerald-800">Pilih latihan lain</button>
+            <button type="button" onClick={() => setResult(null)} className="mt-6 rounded-full bg-emerald-900 px-6 py-3 font-semibold text-white hover:bg-emerald-800">{t('dashboard.chooseAnother')}</button>
           </section>
         )}
 
         <section className="mt-10">
           <div className="flex flex-wrap items-end justify-between gap-3">
             <div>
-              <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#b44b35]">Karakter dasar</p>
-              <h2 className="mt-1 font-serif text-2xl font-bold text-emerald-950">100 karakter Mandarin paling umum</h2>
+              <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#b44b35]">{t('dashboard.charactersEyebrow')}</p>
+              <h2 className="mt-1 font-serif text-2xl font-bold text-emerald-950">{t('dashboard.charactersTitle')}</h2>
             </div>
-            <span className="text-sm text-slate-500">{COMMON_CHINESE_CHARACTERS.length} karakter</span>
+            <span className="text-sm text-slate-500">{t('dashboard.characterCount', { count: COMMON_CHINESE_CHARACTERS.length.toLocaleString(language === 'id' ? 'id-ID' : 'en-US') })}</span>
           </div>
           <div className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-4 xl:grid-cols-5">
             {COMMON_CHINESE_CHARACTERS.map((character) => (
@@ -615,13 +637,17 @@ export default function HskPractice({
         <section className="mt-10">
           <div className="flex flex-wrap items-end justify-between gap-3">
             <div>
-              <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#b44b35]">Bank soal</p>
-              <h2 className="mt-1 font-serif text-2xl font-bold text-emerald-950">HSK {level} · soal kosakata level ini</h2>
+              <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#b44b35]">{t('dashboard.bankEyebrow')}</p>
+              <h2 className="mt-1 font-serif text-2xl font-bold text-emerald-950">{t('dashboard.bankTitle', { level })}</h2>
             </div>
-            <span className="text-sm text-slate-500">{bankWords.length} kosakata · {bankGrammarQuestions.length} grammar</span>
+            <span className="text-sm text-slate-500">
+              {t('dashboard.vocabularyCount', { count: bankWords.length.toLocaleString(language === 'id' ? 'id-ID' : 'en-US') })}
+              {' · '}
+              {t('dashboard.grammarCount', { count: bankGrammarQuestions.length.toLocaleString(language === 'id' ? 'id-ID' : 'en-US') })}
+            </span>
           </div>
           <label className="relative mt-4 block max-w-md">
-            <span className="sr-only">Cari soal HSK</span>
+            <span className="sr-only">{t('dashboard.bankSearch')}</span>
             <input
               type="search"
               value={hskSearch}
@@ -629,7 +655,7 @@ export default function HskPractice({
                 setHskSearch(event.target.value)
                 setBankPage(0)
               }}
-              placeholder="Cari Hanzi, Pinyin, arti, atau soal grammar..."
+              placeholder={t('dashboard.bankSearch')}
               className="w-full rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm outline-none focus:border-emerald-700"
             />
           </label>
@@ -639,7 +665,7 @@ export default function HskPractice({
                 <div className="flex items-start justify-between gap-3">
                   <div>
                     <p className="text-xs font-bold uppercase tracking-wide text-slate-400">
-                      Soal {bankPage * BANK_PAGE_SIZE + index + 1} · Apa arti Hanzi ini?
+                      {t('dashboard.wordQuestion', { number: bankPage * BANK_PAGE_SIZE + index + 1 })}
                     </p>
                     <h3 className="font-serif text-3xl font-semibold text-emerald-950">{item.hanzi}</h3>
                     <p className="mt-1 font-medium text-[#b44b35]">{item.pinyin}</p>
@@ -647,23 +673,27 @@ export default function HskPractice({
                   <MandarinAudioButton text={item.hanzi} className="rounded-full bg-emerald-50 px-3 py-2 text-xs font-semibold text-emerald-900 hover:bg-emerald-100" />
                 </div>
                 <p className="mt-3 text-sm font-semibold text-slate-800">{item.meaning}</p>
-                <p className="mt-1 text-xs text-slate-500">Kelas kata: {item.partOfSpeech || 'Belum diisi'}</p>
+                <p className="mt-1 text-xs text-slate-500">{t('dashboard.partOfSpeech')} {item.partOfSpeech || t('dashboard.notProvided')}</p>
                 {item.example && <p className="mt-3 rounded-xl bg-slate-50 p-3 font-serif text-sm text-slate-700">{item.example}</p>}
               </article>
             ))}
           </div>
           {bankPageCount > 1 && (
-            <nav aria-label={`Halaman bank soal HSK ${level}`} className="mt-5 flex flex-wrap items-center justify-center gap-3">
+            <nav aria-label={t('dashboard.bankPagination', { level })} className="mt-5 flex flex-wrap items-center justify-center gap-3">
               <button
                 type="button"
                 onClick={() => setBankPage((current) => Math.max(0, current - 1))}
                 disabled={bankPage === 0}
                 className="min-h-11 rounded-xl border border-slate-200 px-4 py-2 text-sm font-semibold text-emerald-950 hover:bg-emerald-50 disabled:cursor-not-allowed disabled:opacity-50"
               >
-                Sebelumnya
+                {t('dashboard.previous')}
               </button>
               <span className="text-sm text-slate-600">
-                Menampilkan {bankPage * BANK_PAGE_SIZE + 1} sampai {Math.min((bankPage + 1) * BANK_PAGE_SIZE, bankWords.length)} dari {bankWords.length}
+              {t('dashboard.showingRange', {
+                from: (bankPage * BANK_PAGE_SIZE + 1).toLocaleString(language === 'id' ? 'id-ID' : 'en-US'),
+                to: Math.min((bankPage + 1) * BANK_PAGE_SIZE, bankWords.length).toLocaleString(language === 'id' ? 'id-ID' : 'en-US'),
+                total: bankWords.length.toLocaleString(language === 'id' ? 'id-ID' : 'en-US'),
+              })}
               </span>
               <button
                 type="button"
@@ -671,27 +701,27 @@ export default function HskPractice({
                 disabled={bankPage >= bankPageCount - 1}
                 className="min-h-11 rounded-xl border border-slate-200 px-4 py-2 text-sm font-semibold text-emerald-950 hover:bg-emerald-50 disabled:cursor-not-allowed disabled:opacity-50"
               >
-                Selanjutnya
+                {t('dashboard.nextPage')}
               </button>
             </nav>
           )}
           {bankWords.length === 0 && (
-            <p className="mt-4 rounded-xl bg-slate-50 px-4 py-10 text-center text-sm text-slate-500">Tidak ada kosakata yang cocok.</p>
+            <p className="mt-4 rounded-xl bg-slate-50 px-4 py-10 text-center text-sm text-slate-500">{t('dashboard.noVocabulary')}</p>
           )}
           {bankGrammarQuestions.length > 0 && (
             <div className="mt-8">
-              <h3 className="font-serif text-xl font-bold text-emerald-950">Soal kalimat & grammar HSK {level}</h3>
+              <h3 className="font-serif text-xl font-bold text-emerald-950">{t('dashboard.grammarTitle', { level })}</h3>
               <div className="mt-3 grid gap-3 md:grid-cols-2">
                 {bankGrammarQuestions.map((question, index) => (
                   <article key={question.id} className="rounded-2xl border border-emerald-950/10 bg-white p-5">
-                    <p className="text-xs font-bold uppercase tracking-wide text-slate-400">Grammar {index + 1}</p>
+                    <p className="text-xs font-bold uppercase tracking-wide text-slate-400">{t('dashboard.grammarNumber', { number: index + 1 })}</p>
                     <h4 className="mt-2 font-serif text-xl font-semibold text-emerald-950">{question.sentence}</h4>
                     <p className="mt-2 text-sm text-[#b44b35]">{question.pinyin}</p>
                     <p className="mt-1 text-sm text-slate-600">{question.meaning}</p>
-                    <p className="mt-3 text-sm text-slate-700">Pilihan: {question.options.join(' · ')}</p>
+                    <p className="mt-3 text-sm text-slate-700">{t('dashboard.options')} {question.options.join(' · ')}</p>
                     <details className="mt-3 text-sm text-emerald-900">
-                      <summary className="font-semibold">Lihat jawaban dan penjelasan</summary>
-                      <p className="mt-2 font-semibold">Jawaban: {question.answer}</p>
+                      <summary className="font-semibold">{t('dashboard.showAnswerExplanation')}</summary>
+                      <p className="mt-2 font-semibold">{t('dashboard.answer')} {question.answer}</p>
                       <p className="mt-1">{question.explanation}</p>
                     </details>
                   </article>
@@ -704,22 +734,24 @@ export default function HskPractice({
         <section className="mt-10">
           <div className="flex items-end justify-between gap-4">
             <div>
-              <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#b44b35]">Riwayat</p>
-              <h2 className="mt-1 font-serif text-2xl font-bold text-emerald-950">Latihan terbaru</h2>
+              <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#b44b35]">{t('dashboard.historyEyebrow')}</p>
+              <h2 className="mt-1 font-serif text-2xl font-bold text-emerald-950">{t('dashboard.recentPractice')}</h2>
             </div>
-            <span className="text-sm text-slate-500">{records.length} sesi</span>
+            <span className="text-sm text-slate-500">{t('dashboard.sessionsCount', { count: records.length.toLocaleString(language === 'id' ? 'id-ID' : 'en-US') })}</span>
           </div>
           <div className="mt-4 overflow-hidden rounded-2xl border border-emerald-950/10 bg-white">
             {records.length === 0 ? (
-              <p className="px-5 py-8 text-center text-sm text-slate-500">Belum ada sesi. Pilih latihan untuk mulai mengumpulkan XP.</p>
+              <p className="px-5 py-8 text-center text-sm text-slate-500">{t('dashboard.noSessions')}</p>
             ) : (
               <ul className="divide-y divide-slate-100">
                 {records.slice(0, 8).map((record, index) => (
                   <li key={`${record.completed_at}-${index}`} className="flex flex-wrap items-center justify-between gap-3 px-5 py-4">
                     <div>
-                      <p className="font-semibold text-emerald-950">{record.lesson_topic}</p>
-                       <p className="mt-1 text-xs text-emerald-700">{MODE_TITLES[record.drill_type as PracticeMode] ?? record.drill_type}</p>
-                      <p className="mt-1 text-xs text-slate-500">{new Date(record.completed_at).toLocaleString('id-ID')}</p>
+                      <p className="font-semibold text-emerald-950">
+                        {t('dashboard.savedTopic', { level: record.hsk_level, mode: modeTitle(record.drill_type) })}
+                      </p>
+                       <p className="mt-1 text-xs text-emerald-700">{modeTitle(record.drill_type)}</p>
+                      <p className="mt-1 text-xs text-slate-500">{new Date(record.completed_at).toLocaleString(language === 'id' ? 'id-ID' : 'en-US')}</p>
                     </div>
                     <div className="text-right">
                       <p className="font-bold text-emerald-900">{record.score}%</p>
