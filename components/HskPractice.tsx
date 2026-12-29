@@ -36,7 +36,7 @@ type Feedback = { correct: boolean; message: string }
 type Tile = { key: string; value: string }
 const MODE_DETAILS: { id: PracticeMode; title: string; description: string; icon: string }[] = [
   { id: 'choice', title: 'Pilihan ganda', description: 'Pilih arti yang tepat dari Hanzi.', icon: '字' },
-  { id: 'matching', title: 'Pencocokan', description: 'Pasangkan Hanzi dengan arti, tanpa Pinyin.', icon: '对' },
+  { id: 'matching', title: 'Pencocokan', description: 'Pasangkan Hanzi dengan Pinyin. Arti muncul setelah menjawab.', icon: '对' },
   { id: 'listening', title: 'Listening', description: 'Dengarkan kata lalu pilih maknanya.', icon: '听' },
   { id: 'writing', title: 'Writing & Hanzi', description: 'Susun Hanzi atau latih ingatan karakter.', icon: '写' },
   { id: 'grammar', title: 'Kalimat & Grammar', description: 'Lengkapi kalimat dan pahami polanya.', icon: '句' },
@@ -138,11 +138,13 @@ export default function HskPractice({
   const bankPageCount = Math.ceil(bankWords.length / BANK_PAGE_SIZE)
   const options = useMemo(() => {
     if (!currentWord || mode === 'grammar') return []
-    const seenMeanings = new Set([currentWord.meaning])
+    const optionValue = (item: VocabularyItem) => mode === 'matching' ? item.pinyin : item.meaning
+    const seenValues = new Set([optionValue(currentWord)])
     const otherOptions: VocabularyItem[] = []
     for (const item of shuffle(levelWords)) {
-      if (item.id === currentWord.id || seenMeanings.has(item.meaning)) continue
-      seenMeanings.add(item.meaning)
+      const value = optionValue(item)
+      if (item.id === currentWord.id || !value || seenValues.has(value)) continue
+      seenValues.add(value)
       otherOptions.push(item)
       if (otherOptions.length === 3) break
     }
@@ -157,9 +159,11 @@ export default function HskPractice({
       }))
     : options.map((option) => ({
         id: option.id,
-        label: option.meaning,
-        value: option.meaning,
-        isCorrect: option.meaning === currentWord?.meaning,
+        label: mode === 'matching' ? option.pinyin : option.meaning,
+        value: mode === 'matching' ? option.pinyin : option.meaning,
+        isCorrect: mode === 'matching'
+          ? option.pinyin === currentWord?.pinyin
+          : option.meaning === currentWord?.meaning,
       }))
   const streak = calculateStreak(records)
   const totalXp = records.reduce((total, record) => total + record.xp, 0)
@@ -437,13 +441,22 @@ export default function HskPractice({
 
         {isPracticing && (currentWord || currentGrammarQuestion) && (
           <section className="mx-auto mt-8 max-w-3xl rounded-3xl border border-emerald-950/10 bg-white p-5 shadow-sm sm:p-8">
-            <div className="flex items-center justify-between gap-4">
+            <div className="flex flex-wrap items-center justify-between gap-4">
               <div>
                 <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#b44b35]">HSK {level} · {MODE_TITLES[mode]}</p>
                 <p className="mt-1 text-sm text-slate-500">Soal {questionIndex + 1} dari {questionCount}</p>
               </div>
-              <div aria-label={`${hearts} nyawa tersisa`} className="text-lg tracking-widest text-[#c44d30]">
-                {'♥'.repeat(hearts)}<span className="text-slate-200">{'♥'.repeat(3 - hearts)}</span>
+              <div className="flex items-center gap-4">
+                <div aria-label={`${hearts} nyawa tersisa`} className="text-lg tracking-widest text-[#c44d30]">
+                  {'♥'.repeat(hearts)}<span className="text-slate-200">{'♥'.repeat(3 - hearts)}</span>
+                </div>
+                <button
+                  type="button"
+                  onClick={() => setIsPracticing(false)}
+                  className="min-h-11 rounded-xl border border-slate-200 px-4 py-2 text-sm font-semibold text-slate-700 transition hover:border-emerald-800 hover:bg-emerald-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-800"
+                >
+                  ← Kembali
+                </button>
               </div>
             </div>
             <div className="mt-4 h-2 overflow-hidden rounded-full bg-slate-100">
@@ -497,7 +510,9 @@ export default function HskPractice({
                 </>
               ) : (
                 <>
-                  <p className="text-sm text-slate-500">Pilih arti yang sesuai</p>
+                  <p className="text-sm text-slate-500">
+                    {mode === 'matching' ? 'Pilih Pinyin yang sesuai dengan Hanzi' : 'Pilih arti yang sesuai'}
+                  </p>
                   <h2 className="mt-3 font-serif text-6xl font-semibold text-emerald-950">{currentWord.hanzi}</h2>
                   {mode !== 'matching' && <p className="mt-2 text-lg text-[#b44b35]">{currentWord.pinyin}</p>}
                   {mode === 'choice' && <p className="mt-2 text-xs text-slate-400">Cari arti Indonesia dari kata ini</p>}
@@ -515,7 +530,9 @@ export default function HskPractice({
                     onClick={() => {
                       const expected = mode === 'grammar'
                         ? currentGrammarQuestion?.answer
-                        : currentWord?.meaning
+                        : mode === 'matching'
+                          ? currentWord?.pinyin
+                          : currentWord?.meaning
                       if (expected !== undefined) evaluateAnswer(option.value, expected)
                     }}
                     className={`w-full cursor-pointer rounded-xl border px-4 py-4 text-left text-sm font-semibold transition duration-150 active:scale-[0.99] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-800 motion-reduce:transform-none motion-reduce:transition-none disabled:cursor-not-allowed ${feedback ? option.isCorrect ? 'border-emerald-500 bg-emerald-50 text-emerald-950' : answer === option.value ? 'border-rose-400 bg-rose-50 text-rose-900' : 'border-slate-100 bg-slate-50 text-slate-400' : 'border-slate-200 bg-white hover:-translate-y-0.5 hover:border-emerald-700 hover:bg-emerald-50 hover:shadow-sm'}`}
@@ -538,6 +555,9 @@ export default function HskPractice({
               <div className={`mt-6 rounded-2xl p-4 ${feedback.correct ? 'bg-emerald-50 text-emerald-900' : 'bg-rose-50 text-rose-900'}`} role="status">
                 <p className="font-bold">{feedback.correct ? 'Benar! +10 XP' : 'Belum tepat'}</p>
                 <p className="mt-1 text-sm">{feedback.message}</p>
+                {mode === 'matching' && currentWord && (
+                  <p className="mt-2 text-sm">Arti: {currentWord.meaning}</p>
+                )}
                 {mode === 'grammar' && currentGrammarQuestion && (
                   <div className="mt-4 border-t border-emerald-900/10 pt-4">
                     <p className="font-serif text-xl font-semibold">{currentGrammarQuestion.sentence.replace('___', currentGrammarQuestion.answer)}</p>

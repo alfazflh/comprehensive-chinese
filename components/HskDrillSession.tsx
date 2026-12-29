@@ -291,11 +291,24 @@ export default function HskDrillSession({
       {active && question && (
         <div className="mt-6">
           <div className="flex flex-wrap items-center justify-between gap-3">
-            <div>
-              <p className="text-xs font-bold uppercase tracking-[0.14em] text-[#b44b35]">
-                HSK {level} · {question.type === 'sentence-builder' ? 'Susun kalimat' : labelForMode(question.type)}
-              </p>
-              <p className="mt-1 text-sm text-slate-600">Soal {questionIndex + 1} dari {questions.length}</p>
+            <div className="flex min-w-0 flex-wrap items-center gap-3">
+              <button
+                type="button"
+                onClick={() => {
+                  setActive(false)
+                  setFeedback(null)
+                  setAudioNotice('')
+                }}
+                className="min-h-11 rounded-xl border border-slate-200 px-4 py-2 text-sm font-semibold text-slate-700 transition hover:border-emerald-800 hover:bg-emerald-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-800"
+              >
+                ← Kembali
+              </button>
+              <div>
+                <p className="text-xs font-bold uppercase tracking-[0.14em] text-[#b44b35]">
+                  HSK {level} · {question.type === 'sentence-builder' ? 'Susun kalimat' : labelForMode(question.type)}
+                </p>
+                <p className="mt-1 text-sm text-slate-600">Soal {questionIndex + 1} dari {questions.length}</p>
+              </div>
             </div>
             <div className="flex flex-wrap items-center gap-3 text-sm font-semibold">
               <span aria-label={`${hearts} nyawa tersisa`} className="text-rose-700">{'♥'.repeat(hearts)}<span className="text-slate-200">{'♥'.repeat(3 - hearts)}</span></span>
