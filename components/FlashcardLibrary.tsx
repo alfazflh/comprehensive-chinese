@@ -28,21 +28,23 @@ export default function FlashcardLibrary({ isSignedIn }: { isSignedIn: boolean }
   return (
     <main className="min-h-screen bg-[#f6f5ef] text-slate-800">
       <header className="sticky top-0 z-30 border-b border-emerald-950/10 bg-[#f6f5ef]/95 backdrop-blur">
-        <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3 sm:px-6">
-          <Link href="/" className="flex items-center gap-3" aria-label={t('home.ariaHome')}>
-            <span className="grid size-10 place-items-center rounded-xl bg-[#b44b35] font-serif text-2xl font-black text-white">语</span>
+        <div className="mx-auto flex max-w-7xl items-center justify-between gap-2 px-3 py-3 sm:gap-4 sm:px-6">
+          <Link href="/" className="flex items-center gap-2 sm:gap-3" aria-label={t('home.ariaHome')}>
+            <span className="grid size-9 place-items-center rounded-xl bg-[#b44b35] font-serif text-2xl font-black text-white sm:size-10">语</span>
             <span>
-              <span className="block font-serif text-lg font-bold text-emerald-950">Kartu Mandarin</span>
+              <span className="block font-serif text-sm font-bold text-emerald-950 sm:text-lg">Kartu Mandarin</span>
               <span className="hidden text-xs text-slate-500 sm:block">{t('home.brandTagline')}</span>
             </span>
           </Link>
-          <div className="flex items-center gap-2">
+          <div className="flex items-center gap-1 sm:gap-2">
             <LanguageSwitcher />
             <Link
               href={isSignedIn ? '/dashboard' : '/login'}
-              className="min-h-11 rounded-full bg-emerald-900 px-4 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-emerald-800"
+              aria-label={isSignedIn ? t('home.dashboard') : t('home.login')}
+              className="min-h-11 whitespace-nowrap rounded-full bg-emerald-900 px-3 py-2 text-xs font-semibold text-white shadow-sm transition hover:bg-emerald-800 sm:px-4 sm:py-2.5 sm:text-sm"
             >
-              {isSignedIn ? t('home.dashboard') : t('home.login')}
+              <span className="sm:hidden">{isSignedIn ? t('home.dashboardShort') : t('home.loginShort')}</span>
+              <span className="hidden sm:inline">{isSignedIn ? t('home.dashboard') : t('home.login')}</span>
             </Link>
           </div>
         </div>
